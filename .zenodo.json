@@ -1,0 +1,26 @@
+{
+  "title": "Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr / SNOMED CT AR 20260520)",
+  "version": "1.9",
+  "publication_date": "2026-12-13",
+  "upload_type": "dataset",
+  "description": "Publicación pública de Onto-Lex versión 1.9 (1.9-cierre-formal-curado) del proyecto doctoral SemantIAr (UNLP): 2554 entradas léxicas, 2759 significados (0 en estado automático sin revisar; 1528 emitibles en 1109 conceptos SNOMED CT Argentina 20260520 y 314 conceptos documentados fuera de alcance; 753 sentidos contextuales activos verificados). Incluye portal estático offline (index.html), tabla CSV, W3C OntoLex-Lemon + SKOS-XL + SHACL, HL7 FHIR R4, candidato RF2 es-AR, grafos GraphML/Cytoscape, JSON Schema Draft 2020-12 y documentación metodológica sin datos clínicos ni credenciales.",
+  "creators": [
+    {
+      "name": "Sánchez Viamonte, Julián",
+      "affiliation": "Universidad Nacional de La Plata — Proyecto SemantIAr"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": [
+    "Onto-Lex",
+    "SNOMED CT",
+    "OntoLex-Lemon",
+    "SHACL",
+    "HL7 FHIR",
+    "Clinical NLP",
+    "Rioplatense Spanish",
+    "SemantIAr"
+  ]
+}

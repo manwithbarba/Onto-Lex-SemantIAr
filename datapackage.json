@@ -1,0 +1,294 @@
+{
+  "profile": "data-package",
+  "name": "onto-lex-semantiar-v1-9",
+  "title": "Onto-Lex · Versión 1.9 — SemantIAr",
+  "version": "1.9",
+  "created": "2026-12-13",
+  "homepage": "https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
+  "snomed_edition": "http://snomed.info/sct/11000221109/version/20260520",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "counts": {
+    "total_entries": 2554,
+    "active_entries": 2488,
+    "excluded_entries": 66,
+    "retired_entries": 35,
+    "excluded_no_mark_entries": 31,
+    "total_senses": 2759,
+    "active_senses": 2680,
+    "emittable_senses": 1528,
+    "requires_context_active_senses": 753,
+    "automatico_codificado_remaining": 0,
+    "by_state": {
+      "automatico_reemplazo_snomed": 4,
+      "depende_del_contexto": 44,
+      "excluido_no_marcar": 31,
+      "expansion_canonica_sin_codigo": 784,
+      "forma_retirada": 48,
+      "fuera_de_alcance": 360,
+      "revisado_correcto": 1195,
+      "revisado_corregido": 285,
+      "revisado_no_codificable": 8
+    },
+    "by_modality": {
+      "adjudicacion_asistida_con_agente_externo_supervisada_por_investigador": 76,
+      "anotador_unico_mas_investigador_principal_asistido": 197,
+      "curacion_computacional_doble_evaluador_adjudicada_respaldada_muestreo_ciego_ronda1": 594,
+      "doble_revisor_independiente_L1_L3": 247,
+      "exclusion_editorial": 61,
+      "reemplazo_snomed_oficial": 4,
+      "regla_automatica_sin_revision": 927,
+      "revisor_unico_mas_autor": 593,
+      "validacion_humana_ciega_muestral_ronda1": 60
+    },
+    "resumen_v1_9_conteos": {
+      "cambios_registrados_v1_8_1_a_v1_9": 1417,
+      "conceptos_emitibles": 1109,
+      "conceptos_fuera_de_alcance": 314,
+      "conceptos_totales": 1423,
+      "emitibles": 1528,
+      "escrituras_entry_id": 2554,
+      "formas_activas_no_retiradas": 2485,
+      "formas_polisemicas_activas_ge2": 156,
+      "formas_unicas_totales": 2551,
+      "por_ambito_origen_hsi_mine": {
+        "Ambulatorio": 369,
+        "Ambulatorio; Internación": 758,
+        "Internación": 131,
+        "Sin registro directo": 1501
+      },
+      "por_estado": {
+        "automatico_codificado": 0,
+        "automatico_reemplazo_snomed": 4,
+        "depende_del_contexto": 44,
+        "excluido_no_marcar": 31,
+        "expansion_canonica_sin_codigo": 784,
+        "forma_retirada": 48,
+        "fuera_de_alcance": 360,
+        "revisado_correcto": 1195,
+        "revisado_corregido": 285,
+        "revisado_no_codificable": 8,
+        "revisado_otro_concepto_pendiente": 0
+      },
+      "por_modalidad_validacion": {
+        "adjudicacion_asistida_con_agente_externo_supervisada_por_investigador": 76,
+        "anotador_unico_mas_investigador_principal_asistido": 197,
+        "curacion_computacional_doble_evaluador_adjudicada_respaldada_muestreo_ciego_ronda1": 594,
+        "doble_revisor_independiente_L1_L3": 247,
+        "exclusion_editorial": 61,
+        "reemplazo_snomed_oficial": 4,
+        "regla_automatica_sin_revision": 927,
+        "revisor_unico_mas_autor": 593,
+        "validacion_humana_ciega_muestral_ronda1": 60
+      },
+      "por_origen_estrato_mineria": {
+        "Historico v1.5.3 sin ejemplo": 29,
+        "enmienda_02_nuevo_sentido": 10,
+        "enmienda_03_segundo_significado": 2,
+        "hsi_avanzado": 102,
+        "hsi_experto": 228,
+        "v1_6_base": 2370,
+        "v1_7_piloto": 18
+      },
+      "requiere_contexto_true": 764,
+      "requiere_contexto_true_activos": 753,
+      "significados_activos": 2680,
+      "significados_totales": 2759
+    }
+  },
+  "resources": [
+    {
+      "name": ".github_workflows_deploy-pages.yml",
+      "path": ".github/workflows/deploy-pages.yml",
+      "format": "yml",
+      "bytes": 759,
+      "hash": "a7919ab0d6049263df615095b2fe3f75392eace270f5a42f9a12b8003e16c4cc"
+    },
+    {
+      "name": ".gitignore",
+      "path": ".gitignore",
+      "format": "txt",
+      "bytes": 176,
+      "hash": "51b20a7ada3bea2208931a5e589a7829c3c052be5f46121b866b195dbccb7691"
+    },
+    {
+      "name": ".nojekyll",
+      "path": ".nojekyll",
+      "format": "txt",
+      "bytes": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": ".zenodo.json",
+      "path": ".zenodo.json",
+      "format": "json",
+      "bytes": 1211,
+      "hash": "29a33d34fd64f93e1cc1f46ac19a83a54a5ec68b3b785a3a2765393fdc8eaaeb"
+    },
+    {
+      "name": "changelog.md",
+      "path": "CHANGELOG.md",
+      "format": "md",
+      "bytes": 4476,
+      "hash": "aad905f86fe36d3a7d438b985f5381fce2fcb59ad6e63da6787ccc41201dce63"
+    },
+    {
+      "name": "citation.cff",
+      "path": "CITATION.cff",
+      "format": "cff",
+      "bytes": 682,
+      "hash": "ab142063c773a84c370cf88d3c389aedc300edccbf1fbbfc4f6caecafef4b77a"
+    },
+    {
+      "name": "license",
+      "path": "LICENSE",
+      "format": "txt",
+      "bytes": 1159,
+      "hash": "223330e0a1b5b966f422d28584c2348dd502350236ed1228d0cc4705305eb947"
+    },
+    {
+      "name": "readme.md",
+      "path": "README.md",
+      "format": "md",
+      "bytes": 9053,
+      "hash": "e1d9249639c2b43d2945a38d058107f3f89001ccb5fcb8aa514e8af363c8026f"
+    },
+    {
+      "name": "docs_guia_interoperabilidad_estandares.md",
+      "path": "docs/GUIA_INTEROPERABILIDAD_ESTANDARES.md",
+      "format": "md",
+      "bytes": 3053,
+      "hash": "b449bea8e7bf85e982f89a731e947dddf013dd761593ab4c86d53d59e9ef8596"
+    },
+    {
+      "name": "docs_metodologia_y_procedencia_v1_9.md",
+      "path": "docs/METODOLOGIA_Y_PROCEDENCIA_V1_9.md",
+      "format": "md",
+      "bytes": 5375,
+      "hash": "8860639d31a5fcd70f06bd96f387788a0b7f4fa9b7cf7a24924e9645c4bf2fd0"
+    },
+    {
+      "name": "docs_politica_privacidad_y_seguridad.md",
+      "path": "docs/POLITICA_PRIVACIDAD_Y_SEGURIDAD.md",
+      "format": "md",
+      "bytes": 1852,
+      "hash": "20579f63cb0e49ffb65a91b92d82a108adab18174878a3d61450e3867d20754b"
+    },
+    {
+      "name": "fhir_fhir_codesystem_semantiar_ar.json",
+      "path": "fhir/fhir_codesystem_semantiar_ar.json",
+      "format": "json",
+      "bytes": 5251712,
+      "hash": "0f9ce5942a04f25fba07f6f0ffde9b09a7ae26bc969212a68cf8540e000e73ff"
+    },
+    {
+      "name": "fhir_fhir_conceptmap_snomed_ar.json",
+      "path": "fhir/fhir_conceptmap_snomed_ar.json",
+      "format": "json",
+      "bytes": 876281,
+      "hash": "6aa792ea96c6d35f81ee3f1ca27ace85d0d8df709f49d547a6dd3248210317da"
+    },
+    {
+      "name": "graph_readme.md",
+      "path": "graph/README.md",
+      "format": "md",
+      "bytes": 1105,
+      "hash": "a83f852f31e7e2d0d66bc74851f66d07b4eed562b290ca9fee67f11191db6524"
+    },
+    {
+      "name": "graph_semantiar_grafo_conocimiento.json",
+      "path": "graph/semantiar_grafo_conocimiento.json",
+      "format": "json",
+      "bytes": 2348111,
+      "hash": "56a41477714f052ccb94bf2df80ed024bcac1d0a082af5d643a81fb31e9982a1"
+    },
+    {
+      "name": "graph_semantiar_ontolex_cytoscape.json",
+      "path": "graph/semantiar_ontolex_cytoscape.json",
+      "format": "json",
+      "bytes": 2604403,
+      "hash": "5b9152fc360176981ede069276ceb3d16eece7414a1546e2921f6b96b73b6839"
+    },
+    {
+      "name": "graph_semantiar_ontolex_grafo.graphml",
+      "path": "graph/semantiar_ontolex_grafo.graphml",
+      "format": "graphml",
+      "bytes": 1712963,
+      "hash": "cd9c8f3683d953794a75b7bd56dbe293a05c034b4976a7de5ce66df165ececf7"
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "format": "html",
+      "bytes": 7023178,
+      "hash": "5dcfcc9fb78d1e376880c8dd898c9b80d2c8e47e04f240b2124def2b85594b19"
+    },
+    {
+      "name": "ontolex_semantiar_ontolex_ar_v1_9.ttl",
+      "path": "ontolex/semantiar_ontolex_ar_v1_9.ttl",
+      "format": "ttl",
+      "bytes": 8830202,
+      "hash": "dc96aab6bae6c738e9da3c0950f6ce57c1defddfa4c57da2dd0c28f47217232c"
+    },
+    {
+      "name": "ontolex_shacl_validation_report.json",
+      "path": "ontolex/shacl_validation_report.json",
+      "format": "json",
+      "bytes": 665,
+      "hash": "b11f760338fb908eaa24e3bd4064fde52de1869c9a594ecc189d1e0b3ed68c9b"
+    },
+    {
+      "name": "ontolex_shapes_v1_9.shacl.ttl",
+      "path": "ontolex/shapes_v1_9.shacl.ttl",
+      "format": "ttl",
+      "bytes": 16733,
+      "hash": "0c6406627e944fbb5fe5723e56c9aa54fac09f9d63416670337e60fc62dafe33"
+    },
+    {
+      "name": "repertorio-lexico-rioplatense.csv",
+      "path": "repertorio-lexico-rioplatense.csv",
+      "format": "csv",
+      "bytes": 1875274,
+      "hash": "3be00c88782dd8463211679fe4e046d5809fc4bc734d64a5c1a41082f19366fc"
+    },
+    {
+      "name": "rf2_rf2_candidate_language_refset_ar.tsv",
+      "path": "rf2/rf2_candidate_language_refset_ar.tsv",
+      "format": "tsv",
+      "bytes": 276449,
+      "hash": "678e8201400ade16439526211b414a69d46f93f4ff37ba14bee9038021947d01"
+    },
+    {
+      "name": "schemas_semantiar_ontolex_v1_9.schema.json",
+      "path": "schemas/semantiar_ontolex_v1_9.schema.json",
+      "format": "json",
+      "bytes": 6217,
+      "hash": "6fd2a932557c1d25d329033cd75d92f8f63e635f3cdd6a62a74cce82c2d06ab3"
+    },
+    {
+      "name": "semantiar_ontolex_v1_9_diccionario.csv",
+      "path": "semantiar_ontolex_v1_9_diccionario.csv",
+      "format": "csv",
+      "bytes": 1897386,
+      "hash": "1efaa12fe954e5285cc663165c49bf5a840368bf22bfe56065138bb2985a3dbe"
+    },
+    {
+      "name": "semantiar_ontolex_v1_9_diccionario.json",
+      "path": "semantiar_ontolex_v1_9_diccionario.json",
+      "format": "json",
+      "bytes": 6148824,
+      "hash": "5e85432034ca566cbecaee852798ebc129018a0df8e48132f10659542969c6a1"
+    },
+    {
+      "name": "version_manifest.json",
+      "path": "version_manifest.json",
+      "format": "json",
+      "bytes": 2230,
+      "hash": "ba7fdba83c890a2da1a2f2d13f5ebc71075765fa7ab9a13421c5446fab3d41ba"
+    }
+  ]
+}

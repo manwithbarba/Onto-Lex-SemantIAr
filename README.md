@@ -1,32 +1,91 @@
-# SemantIAr · Repertorio léxico rioplatense (`OntoLex v1.5.4`)
+# Onto-Lex · Versión 1.9
 
-Repertorio interactivo de siglas y formas breves del español clínico rioplatense para docencia e investigación, con sus expansiones, variantes de escritura, pistas de contexto y vínculos verificados hacia **SNOMED CT® Edición Argentina**.
+**Recurso léxico clínico del español rioplatense (Proyecto SemantIAr — Universidad Nacional de La Plata)** vinculado a **SNOMED CT® Edición Argentina (`20260520`)**, publicado en estándares abiertos e interoperables bajo licencia **CC BY 4.0** para investigación y docencia.
 
-- **Explorar en línea (GitHub Pages):** https://manwithbarba.github.io/Onto-Lex-SemantIAr/
-- **Ejemplo directo por concepto SNOMED CT (*medición de fosfatasa alcalina*):** https://manwithbarba.github.io/Onto-Lex-SemantIAr/?sctid=88810008
-- **Ejemplo directo por sigla polisémica (`FA`):** https://manwithbarba.github.io/Onto-Lex-SemantIAr/?entry=SEM-0385
-- **Descargar repertorio completo en CSV (UTF-8):** https://manwithbarba.github.io/Onto-Lex-SemantIAr/repertorio-lexico-rioplatense.csv
+- **Portal interactivo (GitHub Pages):** [https://manwithbarba.github.io/Onto-Lex-SemantIAr/](https://manwithbarba.github.io/Onto-Lex-SemantIAr/)
+- **Descarga directa CSV (formato portal):** [`repertorio-lexico-rioplatense.csv`](https://manwithbarba.github.io/Onto-Lex-SemantIAr/repertorio-lexico-rioplatense.csv)
+- **Diccionario completo por significado:** [`semantiar_ontolex_v1_9_diccionario.csv`](semantiar_ontolex_v1_9_diccionario.csv) · [`semantiar_ontolex_v1_9_diccionario.json`](semantiar_ontolex_v1_9_diccionario.json)
+- **Repositorio fuente:** [https://github.com/manwithbarba/Onto-Lex-SemantIAr](https://github.com/manwithbarba/Onto-Lex-SemantIAr)
 
-## Alcance y cifras verificadas (`v1.5.4-depurado`, 26/11/2026)
+---
 
-Esta edición consolida la depuración terminológica y ontológica de **OntoLex v1.5.4** junto con la revisión integral de su interfaz de consulta:
+## 1. Resumen cuantitativo verificado (`v1.9` · 2026-12-13)
 
-- **`2.196` entradas curadas** de siglas y formas breves ($\ge 2$ caracteres; se excluyen entradas de una sola letra y palabras completas no abreviadas):
-  - `1.081` con código directo de SNOMED CT.
-  - `527` dependientes del contexto clínico (con pistas favorables, excluyentes y criterio de abstención ante ambigüedad).
-  - `557` conservadas como expansión léxica sin código autónomo (vías de administración, unidades y abreviaturas estructurales).
-  - `31` exclusiones editoriales explícitas.
-- **`1.341` conceptos activos de SNOMED CT** restringidos estrictamente a las tres ramas clínicas del proyecto (*Hallazgo clínico*, *Procedimiento* y *Producto farmacéutico / biológico*), acompañados por **`86` categorías superiores puente** (`snomed_ancestor`), conformando un grafo conexo y acíclico de **`3.637` nodos y `4.608` relaciones** organizado en **`14` temas clínicos**.
+| Dimensión | Conteo verificado | Alcance y aclaración |
+|---|---:|---|
+| Entradas léxicas (`ontolex:LexicalEntry`) | **2.554** | 2.488 activas + 31 excluidas (`excluido_no_marcar`) + 35 retiradas editorialmente (`forma_retirada`) |
+| Formas escritas (`ontolex:Form`) | **6.145** | Formas canónicas + variantes ortográficas registradas |
+| Significados / sentidos (`ontolex:LexicalSense`) | **2.759** | 2.680 activos; **1.528 emitibles** en 3 ramas clínicas; **0 en estado automático sin revisión** |
+| Conceptos SNOMED CT Argentina `20260520` | **1.423** | **1.109 emitibles** en 3 ramas clínicas (`Hallazgo clínico`, `Procedimiento`, `Fármaco`) + **314 documentados fuera de alcance** |
+| Significados contextuales activos | **753** | 100 % verificados en compuertas contextuales (mínimo 5 pistas positivas; exclusión cruzada en 156 formas polisémicas activas) |
+| Grafo RDF OntoLex-Lemon + SKOS-XL + SHACL | **141.414 tripletas** | Validado con `pyshacl 0.40.2` (`conforms = True`, **0 violaciones**) |
+| HL7 FHIR R4 (`CodeSystem` / `ConceptMap`) | **2.554** conceptos | **1.528** destinos emitibles (3 ramas) + **360** fuera de alcance |
+| Candidato SNOMED CT RF2 Language Refset `es-AR` | **1.039** filas | Solo formas breves unívocas emitibles con respaldo trazable |
+| Grafo de conocimiento completo (`graph/`) | **4.091 / 7.590** | Nodos / aristas (incluye 594 enlaces `snomed_is_a` sobre `20260520`) |
+| Grafo del portal interactivo (`index.html`) | **3.747 / 4.570** | 2.554 entradas, 1.109 conceptos emitibles (3 ramas) y 70 ancestros puente |
 
-## Cuatro vistas de consulta
+---
 
-1. **Concepto y significados:** separa visualmente la jerarquía ontológica (conceptos más generales arriba y más específicos abajo) de las expresiones léxicas asociadas y sus condiciones de uso (*sentido preferido*, *aceptable* o *según contexto*).
-2. **Explorar temas:** presenta un resumen navegable de los `14` temas clínicos con filtros visibles y listas paginadas sincronizadas con el lienzo.
-3. **Conectar términos:** muestra recorridos explicados paso a paso priorizando vínculos léxico-ontológicos de SNOMED CT antes de recurrir a la pertenencia temática compartida.
-4. **Probar un texto:** demostración local sobre oraciones ficticias que identifica formas escritas del repertorio y exhibe sus sentidos posibles sin enviar texto a servidores externos ni realizar interpretación clínica automática.
+## 2. Qué cambia en Onto-Lex v1.9
 
-## Uso sin conexión y estructura de archivos
+Respecto de la publicación web anterior en este repositorio (`v1.5.4-depurado`, `26/11/2026`, posteriormente rechazada en la auditoría muestral del `09/12/2026`), **Onto-Lex v1.9** introduce cuatro cambios estructurales verificados:
 
-- `index.html`: aplicación web estática autónoma. Puede descargarse y abrirse directamente en cualquier navegador moderno sin servidor ni conexión a internet (incluye embebidos tanto el grafo completo como el archivo CSV descargable).
-- `repertorio-lexico-rioplatense.csv`: tabla plana en UTF-8 con una fila por entrada (`2.196` registros); las columnas de variantes, vínculos a SNOMED CT y condiciones de contexto se expresan en JSON válido.
-- `LICENSE`: licencia **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)** para los materiales propios del proyecto SemantIAr (Universidad Nacional de La Plata) y avisos obligatorios de propiedad intelectual sobre SNOMED CT® y uso exclusivo en docencia e investigación.
+1. **Unidad por significado (sentido):** cada forma escrita se descompone en sus significados individuales (`entrada -> sentido -> concepto SNOMED CT`), incluyendo sentidos sin código autónomo y sentidos fuera de las 3 ramas clínicas.
+2. **Eliminación total de entradas automáticas sin revisar (`0` restantes):** los `913` significados automáticos heredados de `v1.8.1` (`746` conceptos) fueron revisados y adjudicados de forma exhaustiva (`150` conceptos en la Enmienda 02 + `596` conceptos en el censo integral de la Enmienda 03), dejando **0 significados en estado `automatico_codificado`**.
+3. **Actualización al catálogo oficial SNOMED CT Argentina `20260520`:** 100 % de los códigos emitibles (`1.528` sentidos en `1.109` conceptos únicos) y 100 % de los códigos documentados fuera de alcance (`314` conceptos) se encuentran verificados como activos en la edición `20260520`.
+4. **Resguardo contextual completo y depuración de retiradas:** `753` significados activos cuentan con pistas positivas y negativas verificadas (`0` palabras comodín, `0` contradicciones entre pistas) y las `35` entradas íntegramente retiradas (`forma_retirada`, incluidas palabras completas del español general retiradas en `v1.7`) quedan documentadas como inactivas y omitidas del paquete operativo (`2547` fichas operativas).
+
+Ver el historial completo desde `v1.0` hasta `v1.9` en [`CHANGELOG.md`](CHANGELOG.md).
+
+---
+
+## 3. Declaración obligatoria de procedencia y límites metodológicos
+
+- **Trazabilidad honesta por modalidad de revisión:** en **Onto-Lex v1.9** se distinguen explícitamente las modalidades aplicadas en cada sentido (`modalidad_validacion`), sin presentar tramos asistidos como doble lectura humana independiente:
+  - **Validación humana ciega muestral (Ronda 1):** `60` sentidos (`43/43 = 100 %` de validez conceptual en la muestra ciega sobre la subpoblación de `537/596` conceptos del censo).
+  - **Curación computacional doble adjudicada respaldada por muestreo ciego (Ronda 1):** `594` sentidos.
+  - **Doble revisor independiente (`L1–L3`):** `247` sentidos confirmados.
+  - **Revisor único más autor / anotador único asistido:** `593` + `197` sentidos.
+  - **Adjudicación asistida con agente externo supervisada por el investigador (Ronda 2, Enmienda 03):** `76` sentidos (`64` tarjetas focalizadas), **sin cálculo de índices de acuerdo interobservador humano ciego** (`kappa`/`AC1`).
+  - **Regla determinista de alcance o sin código (`expansion_canonica_sin_codigo` / `fuera_de_alcance`), exclusiones editoriales y reemplazos oficiales SNOMED CT:** `927` + `61` + `4` sentidos.
+- **Límite de alcance:** el léxico refleja abreviaturas y formas breves del español clínico rioplatense curadas en el marco del proyecto doctoral SemantIAr; no reemplaza un catálogo nosológico exhaustivo ni un vademécum completo.
+- **Privacidad y seguridad verificadas:** este paquete contiene **0 fragmentos de historias clínicas reales**, **0 datos identificables de pacientes o profesionales** y **0 claves, contraseñas o credenciales**. Ver [`docs/POLITICA_PRIVACIDAD_Y_SEGURIDAD.md`](docs/POLITICA_PRIVACIDAD_Y_SEGURIDAD.md).
+
+---
+
+## 4. Estructura completa del repositorio
+
+| Ruta | Descripción |
+|---|---|
+| `index.html` | Portal web editorial autocontenido offline de **Onto-Lex · Versión 1.9** (4 vistas: *Explorar y buscar*, *Panorama del léxico*, *Mapa de conexiones* y *Probar siglas*; modo claro por defecto, gráficos con etiquetas directas, filtros por categoría incluida `Multijerarquía`, modo y 14 especialidades, descarga CSV/PNG/JSON) |
+| `repertorio-lexico-rioplatense.csv` | Tabla plana UTF-8 compatible con el portal (`2.554` entradas léxicas) |
+| `semantiar_ontolex_v1_9_diccionario.csv` | Diccionario completo por significado (`2.759` filas, 27 columnas) |
+| `semantiar_ontolex_v1_9_diccionario.json` | Diccionario estructurado validado con JSON Schema Draft 2020-12 |
+| `ontolex/semantiar_ontolex_ar_v1_9.ttl` | Grafo RDF W3C OntoLex-Lemon + SKOS-XL + `skos:broader` |
+| `ontolex/shapes_v1_9.shacl.ttl` | Restricciones estructurales SHACL v1.9 (prohíbe sentidos `automatico_codificado`) |
+| `ontolex/shacl_validation_report.json` | Reporte oficial de conformidad `pyshacl` (`conforms = true`, `0` violaciones) |
+| `fhir/fhir_codesystem_semantiar_ar.json` | Recurso HL7 FHIR R4 `CodeSystem` (`2.554` conceptos) |
+| `fhir/fhir_conceptmap_snomed_ar.json` | Recurso HL7 FHIR R4 `ConceptMap` (`1.528` emitibles + `360` fuera de alcance) |
+| `rf2/rf2_candidate_language_refset_ar.tsv` | Candidato SNOMED CT RF2 Language Refset `es-AR` (`1.039` filas unívocas) |
+| `graph/` | Exportaciones de grafo (`JSON`, `GraphML`, `Cytoscape`) y `graph/README.md` |
+| `schemas/semantiar_ontolex_v1_9.schema.json` | JSON Schema Draft 2020-12 |
+| `docs/` | Documentación metodológica, guía de interoperabilidad y política de privacidad/seguridad |
+| `CHANGELOG.md`, `datapackage.json`, `version_manifest.json`, `CITATION.cff`, `.zenodo.json`, `CHECKSUMS.sha256`, `LICENSE` | Trazabilidad FAIR, citación, verificación SHA-256 y licencia |
+
+---
+
+## 5. Uso sin conexión y verificación de integridad
+
+- **Consulta offline:** descargue `index.html` y ábralo directamente en cualquier navegador moderno (no requiere servidor ni conexión a internet).
+- **Verificación de integridad SHA-256 (PowerShell / Linux / macOS):**
+  ```bash
+  sha256sum -c CHECKSUMS.sha256
+  ```
+- **Guía programática (Python, SPARQL, FHIR, RF2, GraphML):** consulte [`docs/GUIA_INTEROPERABILIDAD_ESTANDARES.md`](docs/GUIA_INTEROPERABILIDAD_ESTANDARES.md).
+
+---
+
+## 6. Citación y licencia
+
+- **Licencia dual:** los criterios editoriales, expansiones léxicas rioplatenses, pistas contextuales, esquemas OntoLex-Lemon/SHACL/FHIR/RF2, grafos, documentación y portal web se distribuyen bajo **CC BY 4.0** ([`LICENSE`](LICENSE)). **SNOMED®** y **SNOMED CT®** son marcas registradas de SNOMED International; los identificadores SCTID referenciados corresponden a SNOMED CT® Edición Argentina (`20260520`) con fines de investigación y docencia.
+- **Cómo citar:** consulte [`CITATION.cff`](CITATION.cff) o [`.zenodo.json`](.zenodo.json).

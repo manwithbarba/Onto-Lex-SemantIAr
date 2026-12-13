@@ -1,0 +1,22 @@
+{
+  "schema_version": "semantiar.shacl_report.v1.9",
+  "resource_title": "Onto-Lex v1.9",
+  "ontolex_version": "1.9-cierre-formal-curado",
+  "snomed_edition": "http://snomed.info/sct/11000221109/version/20260520",
+  "validator_engine": "rdflib+pyshacl",
+  "rdflib_version": "7.6.0",
+  "pyshacl_version": "0.40.2",
+  "conforms": true,
+  "violations": 0,
+  "missing_or_inactive_sctids": [],
+  "rdf_triples": 141414,
+  "shacl_triples": 478,
+  "checked_entries": 2554,
+  "checked_forms": 6145,
+  "checked_senses": 2759,
+  "checked_lexical_concepts": 2162,
+  "checked_skos_concepts": 1423,
+  "checked_preconditions": 753,
+  "results": [],
+  "results_text_summary": ""
+}

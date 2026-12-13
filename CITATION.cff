@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si utiliza Onto-Lex v1.9 o sus artefactos OntoLex/FHIR/RF2/SHACL, cítelo como se indica."
+title: "Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr)"
+version: "1.9"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Sánchez Viamonte"
+    given-names: "Julián"
+    affiliation: "Universidad Nacional de La Plata — Proyecto SemantIAr"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/manwithbarba/Onto-Lex-SemantIAr"
+url: "https://manwithbarba.github.io/Onto-Lex-SemantIAr/"
+keywords:
+  - "Onto-Lex"
+  - "SNOMED CT"
+  - "OntoLex-Lemon"
+  - "SHACL"
+  - "HL7 FHIR"
+  - "Rioplatense Spanish"
+  - "SemantIAr"
