@@ -102,13 +102,6 @@
   },
   "resources": [
     {
-      "name": ".github_workflows_deploy-pages.yml",
-      "path": ".github/workflows/deploy-pages.yml",
-      "format": "yml",
-      "bytes": 759,
-      "hash": "a7919ab0d6049263df615095b2fe3f75392eace270f5a42f9a12b8003e16c4cc"
-    },
-    {
       "name": ".gitignore",
       "path": ".gitignore",
       "format": "txt",
