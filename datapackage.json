@@ -217,8 +217,8 @@
       "name": "index.html",
       "path": "index.html",
       "format": "html",
-      "bytes": 7023178,
-      "hash": "5dcfcc9fb78d1e376880c8dd898c9b80d2c8e47e04f240b2124def2b85594b19"
+      "bytes": 7065536,
+      "hash": "aeed6e37dcad004855e87259b382585e2b41e329aa4b8d36b9d06b8f384b515c"
     },
     {
       "name": "ontolex_semantiar_ontolex_ar_v1_9.ttl",
@@ -281,7 +281,7 @@
       "path": "version_manifest.json",
       "format": "json",
       "bytes": 2230,
-      "hash": "ba7fdba83c890a2da1a2f2d13f5ebc71075765fa7ab9a13421c5446fab3d41ba"
+      "hash": "2adb760f6587f1f751dfb4f3292237c5bc8cdaa96edb862e378fbed6c8df2ad6"
     }
   ]
 }

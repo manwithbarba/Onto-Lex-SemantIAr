@@ -34,7 +34,7 @@
     "portal_graph_edges": 4570
   },
   "artifacts_sha256": {
-    "index.html": "5dcfcc9fb78d1e376880c8dd898c9b80d2c8e47e04f240b2124def2b85594b19",
+    "index.html": "aeed6e37dcad004855e87259b382585e2b41e329aa4b8d36b9d06b8f384b515c",
     "repertorio-lexico-rioplatense.csv": "3be00c88782dd8463211679fe4e046d5809fc4bc734d64a5c1a41082f19366fc",
     "semantiar_ontolex_v1_9_diccionario.csv": "1efaa12fe954e5285cc663165c49bf5a840368bf22bfe56065138bb2985a3dbe",
     "semantiar_ontolex_v1_9_diccionario.json": "5e85432034ca566cbecaee852798ebc129018a0df8e48132f10659542969c6a1",
