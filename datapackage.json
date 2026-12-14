@@ -126,8 +126,8 @@
       "name": "changelog.md",
       "path": "CHANGELOG.md",
       "format": "md",
-      "bytes": 4476,
-      "hash": "aad905f86fe36d3a7d438b985f5381fce2fcb59ad6e63da6787ccc41201dce63"
+      "bytes": 4829,
+      "hash": "5e4cd72e1da550f3dd40b39a89b8a34ac17c02f605a92a0583a60c26f4291f19"
     },
     {
       "name": "citation.cff",
@@ -147,8 +147,8 @@
       "name": "readme.md",
       "path": "README.md",
       "format": "md",
-      "bytes": 9053,
-      "hash": "e1d9249639c2b43d2945a38d058107f3f89001ccb5fcb8aa514e8af363c8026f"
+      "bytes": 11276,
+      "hash": "eb1b9188f3a6113ca0ce2fee747a9c2687539710caf1ad4c8bfdcb06e54a73f9"
     },
     {
       "name": "docs_guia_interoperabilidad_estandares.md",
@@ -217,8 +217,8 @@
       "name": "index.html",
       "path": "index.html",
       "format": "html",
-      "bytes": 7065536,
-      "hash": "aeed6e37dcad004855e87259b382585e2b41e329aa4b8d36b9d06b8f384b515c"
+      "bytes": 7294810,
+      "hash": "8b6f79e0553f3d7394d816ebd95ba31f1f4abbd0599f8012c7d669e1f97ec131"
     },
     {
       "name": "ontolex_semantiar_ontolex_ar_v1_9.ttl",
@@ -281,7 +281,7 @@
       "path": "version_manifest.json",
       "format": "json",
       "bytes": 2230,
-      "hash": "2adb760f6587f1f751dfb4f3292237c5bc8cdaa96edb862e378fbed6c8df2ad6"
+      "hash": "720102183f41677af611e9d9c6a1e632450c2383a4bbebc62f0041bae54b5d94"
     }
   ]
 }

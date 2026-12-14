@@ -13,27 +13,32 @@
 
 | Dimensión | Conteo verificado | Alcance y aclaración |
 |---|---:|---|
+| Fuente empírica de minería léxica | **104.249 notas** | Notas clínicas desidentificadas de la Historia de Salud Integrada (HSI, Prov. de Buenos Aires; consultas ambulatorias e internación), evaluadas por el investigador y anotadores clínicos (**0 textos clínicos en este repositorio**) |
 | Entradas léxicas (`ontolex:LexicalEntry`) | **2.554** | 2.488 activas + 31 excluidas (`excluido_no_marcar`) + 35 retiradas editorialmente (`forma_retirada`) |
 | Formas escritas (`ontolex:Form`) | **6.145** | Formas canónicas + variantes ortográficas registradas |
 | Significados / sentidos (`ontolex:LexicalSense`) | **2.759** | 2.680 activos; **1.528 emitibles** en 3 ramas clínicas; **0 en estado automático sin revisión** |
 | Conceptos SNOMED CT Argentina `20260520` | **1.423** | **1.109 emitibles** en 3 ramas clínicas (`Hallazgo clínico`, `Procedimiento`, `Fármaco`) + **314 documentados fuera de alcance** |
-| Significados contextuales activos | **753** | 100 % verificados en compuertas contextuales (mínimo 5 pistas positivas; exclusión cruzada en 156 formas polisémicas activas) |
+| Significados contextuales activos | **753** | 100 % verificados en compuertas contextuales (mínimo 5 pistas positivas; exclusión cruzada en 156 formas activas con dos o más significados) |
 | Grafo RDF OntoLex-Lemon + SKOS-XL + SHACL | **141.414 tripletas** | Validado con `pyshacl 0.40.2` (`conforms = True`, **0 violaciones**) |
 | HL7 FHIR R4 (`CodeSystem` / `ConceptMap`) | **2.554** conceptos | **1.528** destinos emitibles (3 ramas) + **360** fuera de alcance |
 | Candidato SNOMED CT RF2 Language Refset `es-AR` | **1.039** filas | Solo formas breves unívocas emitibles con respaldo trazable |
 | Grafo de conocimiento completo (`graph/`) | **4.091 / 7.590** | Nodos / aristas (incluye 594 enlaces `snomed_is_a` sobre `20260520`) |
-| Grafo del portal interactivo (`index.html`) | **3.747 / 4.570** | 2.554 entradas, 1.109 conceptos emitibles (3 ramas) y 70 ancestros puente |
+| Mapa dirigido Onto-Lex en portal (`index.html`) | **8.337 / 6.649** | Elementos / relaciones dirigidas en **17 especialidades y áreas** (sobre base embebida de 3.747 / 4.570; vista global progresiva agrupada en 17 áreas y 6.823 elementos sin capas accesorias) |
 
 ---
 
 ## 2. Qué cambia en Onto-Lex v1.9
 
-Respecto de la publicación web anterior en este repositorio (`v1.5.4-depurado`, `26/11/2026`, posteriormente rechazada en la auditoría muestral del `09/12/2026`), **Onto-Lex v1.9** introduce cuatro cambios estructurales verificados:
+Respecto de la publicación web anterior en este repositorio (`v1.5.4-depurado`, `26/11/2026`, posteriormente rechazada en la auditoría muestral del `09/12/2026`), **Onto-Lex v1.9** introduce cinco mejoras estructurales y editoriales verificadas:
 
 1. **Unidad por significado (sentido):** cada forma escrita se descompone en sus significados individuales (`entrada -> sentido -> concepto SNOMED CT`), incluyendo sentidos sin código autónomo y sentidos fuera de las 3 ramas clínicas.
 2. **Eliminación total de entradas automáticas sin revisar (`0` restantes):** los `913` significados automáticos heredados de `v1.8.1` (`746` conceptos) fueron revisados y adjudicados de forma exhaustiva (`150` conceptos en la Enmienda 02 + `596` conceptos en el censo integral de la Enmienda 03), dejando **0 significados en estado `automatico_codificado`**.
 3. **Actualización al catálogo oficial SNOMED CT Argentina `20260520`:** 100 % de los códigos emitibles (`1.528` sentidos en `1.109` conceptos únicos) y 100 % de los códigos documentados fuera de alcance (`314` conceptos) se encuentran verificados como activos en la edición `20260520`.
 4. **Resguardo contextual completo y depuración de retiradas:** `753` significados activos cuentan con pistas positivas y negativas verificadas (`0` palabras comodín, `0` contradicciones entre pistas) y las `35` entradas íntegramente retiradas (`forma_retirada`, incluidas palabras completas del español general retiradas en `v1.7`) quedan documentadas como inactivas y omitidas del paquete operativo (`2547` fichas operativas).
+5. **Portal interactivo claro y vista global Onto-Lex progresiva (`index.html`, actualización `2026-12-14`):**
+   - **Lenguaje clínico accesible y búsqueda separada:** cuatro secciones (*Buscar*, *Probar siglas*, *En cifras* y *Mapa · Avanzado*) con separación explícita entre coincidencias exactas/variantes y resultados relacionados, explicaciones llanas sobre contexto y jerarquías de **SNOMED CT®**, y declaración transparente del origen sobre **104.249 notas clínicas desidentificadas de la HSI**.
+   - **Reorganización en 17 especialidades y áreas:** separación del antiguo grupo general en *Clínica médica* (`445`), *Uso transversal y redacción clínica* (`338`), *Laboratorio* (`144`) y *Diagnóstico por imágenes* (`38`), con vista previa de ejemplos en línea en *En cifras* sin cambiar de pestaña.
+   - **Mapa dirigido Onto-Lex sin saturación visual:** el esquema por abreviatura y la **Vista global Onto-Lex** comparten la misma cadena dirigida (`abreviatura → otras escrituras / significados → pistas de contexto → concepto SNOMED CT → concepto más general`) y tripletas formales. Para reducir la carga cognitiva, la vista global inicia agrupada en **17 tarjetas de área**, suma filtros combinables por comportamiento (`166` abreviaturas con 2 o más significados, `561` dependientes del contexto) y categoría clínica, despliega en **abanico abierto** cualquier área o subconjunto de hasta `180` abreviaturas, y apaga por defecto en el lienzo las capas accesorias de *otras escrituras* (`761`) y *pistas de contexto* (`753`) sin omitirlas nunca del panel lateral (con opción de desplegar los `8.337` elementos y `6.649` relaciones dirigidas completos).
 
 Ver el historial completo desde `v1.0` hasta `v1.9` en [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -57,7 +62,7 @@ Ver el historial completo desde `v1.0` hasta `v1.9` en [`CHANGELOG.md`](CHANGELO
 
 | Ruta | Descripción |
 |---|---|
-| `index.html` | Portal web editorial autocontenido offline de **Onto-Lex · Versión 1.9** (4 vistas: *Explorar y buscar*, *Panorama del léxico*, *Mapa de conexiones* y *Probar siglas*; modo claro por defecto, gráficos con etiquetas directas, filtros por categoría incluida `Multijerarquía`, modo y 14 especialidades, descarga CSV/PNG/JSON) |
+| `index.html` | Portal web editorial autocontenido offline de **Onto-Lex · Versión 1.9** (4 vistas: *Buscar*, *Probar siglas*, *En cifras* y *Mapa · Avanzado*; modo claro por defecto, búsqueda exacta separada de relacionados, 17 especialidades y áreas con vista previa en línea, y mapa dirigido Onto-Lex con vista global progresiva agrupada, filtros clínicos/contextuales, capas opcionales y descarga CSV/PNG/JSON) |
 | `repertorio-lexico-rioplatense.csv` | Tabla plana UTF-8 compatible con el portal (`2.554` entradas léxicas) |
 | `semantiar_ontolex_v1_9_diccionario.csv` | Diccionario completo por significado (`2.759` filas, 27 columnas) |
 | `semantiar_ontolex_v1_9_diccionario.json` | Diccionario estructurado validado con JSON Schema Draft 2020-12 |
