@@ -1,13 +1,138 @@
 {
   "title": "Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr / SNOMED CT AR 20260520)",
   "version": "1.9",
-  "publication_date": "2026-12-13",
+  "publication_date": "2026-12-22",
   "upload_type": "dataset",
-  "description": "Publicación pública de Onto-Lex versión 1.9 (1.9-cierre-formal-curado) del proyecto doctoral SemantIAr (UNLP): 2554 entradas léxicas, 2759 significados (0 en estado automático sin revisar; 1528 emitibles en 1109 conceptos SNOMED CT Argentina 20260520 y 314 conceptos documentados fuera de alcance; 753 sentidos contextuales activos verificados). Incluye portal estático offline (index.html), tabla CSV, W3C OntoLex-Lemon + SKOS-XL + SHACL, HL7 FHIR R4, candidato RF2 es-AR, grafos GraphML/Cytoscape, JSON Schema Draft 2020-12 y documentación metodológica sin datos clínicos ni credenciales.",
+  "description": "Publicación abierta de Onto-Lex versión 1.9 (1.9-cierre-formal-curado) del proyecto doctoral SemantIAr (Universidad Nacional de La Plata): 2554 entradas léxicas (2488 activas, 31 excluidas y 35 retiradas editorialmente), 6145 formas escritas y 2759 significados (0 en estado automático sin revisar; 1528 emitibles en 1109 conceptos SNOMED CT Edición Argentina 20260520 y 314 conceptos documentados fuera de alcance; 753 significados contextuales activos verificados). El paquete (28 archivos, fecha de cierre curado: 2026-12-13; actualización del portal interactivo: 2026-12-14) incluye portal estático offline (index.html), tabla CSV compatible con el portal, diccionario completo por significado (CSV y JSON Schema Draft 2020-12), W3C OntoLex-Lemon + SKOS-XL + SHACL v1.9 (141.414 tripletas, 0 violaciones), HL7 FHIR R4, candidato RF2 es-AR, grafos GraphML/Cytoscape, CHECKSUMS.sha256 y documentación metodológica y de privacidad sin datos clínicos ni credenciales. Repositorio fuente: https://github.com/manwithbarba/Onto-Lex-SemantIAr · Portal interactivo: https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
   "creators": [
     {
       "name": "Sánchez Viamonte, Julián",
-      "affiliation": "Universidad Nacional de La Plata — Proyecto SemantIAr"
+      "affiliation": "Universidad Nacional de La Plata — Proyecto SemantIAr",
+      "orcid": "0000-0003-2000-0545"
+    },
+    {
+      "name": "López Osornio, Alejandro",
+      "affiliation": "Especialista SNOMED CT"
+    },
+    {
+      "name": "Alaimo, Federico",
+      "affiliation": "HIGA San Martín de La Plata"
+    },
+    {
+      "name": "Alfici, Hugo David",
+      "affiliation": "Hospital Madariaga, Posadas, Misiones"
+    },
+    {
+      "name": "Arce, Mariana Brenda",
+      "affiliation": "Médica"
+    },
+    {
+      "name": "Arcajo, Walter",
+      "affiliation": "Ministerio de Salud de Río Negro"
+    },
+    {
+      "name": "Bocanegra, Maria Florencia",
+      "affiliation": "Mediline, Mendoza, Argentina"
+    },
+    {
+      "name": "Braun, Bárbara",
+      "affiliation": "Sanatorio de la Trinidad Palermo"
+    },
+    {
+      "name": "Carral, Pilar",
+      "affiliation": "Hospital Municipal de Agudos \"Dr. Leónidas Lucero\""
+    },
+    {
+      "name": "Castelli, Juan Manuel",
+      "affiliation": "Instituto de Salud Comunitaria - Universidad Nacional de Hurlingham"
+    },
+    {
+      "name": "Dominguez, Mariangeles",
+      "affiliation": "Médica, Hospital Durand"
+    },
+    {
+      "name": "Esains, Alan Joshua",
+      "affiliation": "Lic. en Nutrición, UNMdP"
+    },
+    {
+      "name": "Farré, Micaela",
+      "affiliation": "Médica, Universidad Barceló"
+    },
+    {
+      "name": "Feldman, Carina",
+      "affiliation": "Médica, Sunchales"
+    },
+    {
+      "name": "Gómez, Daniela Soledad",
+      "affiliation": "Facultad de Medicina, UNC"
+    },
+    {
+      "name": "Gonzalez, Francisco",
+      "affiliation": "Salud Digital de la PBA"
+    },
+    {
+      "name": "Gonzalez, Rodrigo Martin",
+      "affiliation": "Médico, Hospital Paroissien"
+    },
+    {
+      "name": "Ilundain, María",
+      "affiliation": "Médica Intensivista, Uruguay"
+    },
+    {
+      "name": "Mariscal, Emiliano",
+      "affiliation": "Facultad de Medicina, UNMdP"
+    },
+    {
+      "name": "Milone, María Caterina",
+      "affiliation": "Médica, Carrera de Medicina, Universidad Nacional de la Patagonia San Juan Bosco"
+    },
+    {
+      "name": "Nafissi, Liliana",
+      "affiliation": "Farmacéutica, Dirección de Salud Digital, Mendoza"
+    },
+    {
+      "name": "Peña, María Elena",
+      "affiliation": "Sanatorio Güemes"
+    },
+    {
+      "name": "Piazza, Emilce",
+      "affiliation": "Salud pública, PAMI"
+    },
+    {
+      "name": "Ortiz, Lucia",
+      "affiliation": "Especialista en Cardiología, Doctora en Ciencias Médicas, UNLP"
+    },
+    {
+      "name": "Rey, Maria Soledad",
+      "affiliation": "Dirección Provincial de Gestión de la Información, Neuquén"
+    },
+    {
+      "name": "Sanchez Thomas, Diego",
+      "affiliation": "Hospital Italiano de Buenos Aires"
+    },
+    {
+      "name": "Skramowskyj, Luisa A.",
+      "affiliation": "Clínica y Maternidad Suizo Argentina"
+    },
+    {
+      "name": "Stagnaro, Juan Pablo",
+      "affiliation": "Facultad de Ciencias Médicas, UNLP"
+    },
+    {
+      "name": "Stavile, Rodolfo Nicolas",
+      "affiliation": "HIGA San Martín de La Plata"
+    },
+    {
+      "name": "Toledo, María",
+      "affiliation": "OSSEG"
+    },
+    {
+      "name": "Vazquez Cerro, Rocio Milagros",
+      "affiliation": "FLENI Belgrano"
+    },
+    {
+      "name": "Bitler, Julieta",
+      "affiliation": "Dirección General de Información Sanitaria (DGSISAN) Gobierno de la Ciudad de Buenos Aires"
     }
   ],
   "access_right": "open",
@@ -22,5 +147,19 @@
     "Clinical NLP",
     "Rioplatense Spanish",
     "SemantIAr"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/manwithbarba/Onto-Lex-SemantIAr",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
+      "relation": "isDocumentedBy",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
   ]
 }

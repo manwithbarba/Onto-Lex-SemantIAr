@@ -119,8 +119,8 @@
       "name": ".zenodo.json",
       "path": ".zenodo.json",
       "format": "json",
-      "bytes": 1211,
-      "hash": "29a33d34fd64f93e1cc1f46ac19a83a54a5ec68b3b785a3a2765393fdc8eaaeb"
+      "bytes": 5525,
+      "hash": "84bc6d83b06097bbcb895343229b492e0ed82f6250ef2721580180604e78aa58"
     },
     {
       "name": "changelog.md",
@@ -133,8 +133,8 @@
       "name": "citation.cff",
       "path": "CITATION.cff",
       "format": "cff",
-      "bytes": 682,
-      "hash": "ab142063c773a84c370cf88d3c389aedc300edccbf1fbbfc4f6caecafef4b77a"
+      "bytes": 4526,
+      "hash": "dda69a81a129006f86852dbb7be65500692001d04ba1a22f8eeaa684f4fcf45e"
     },
     {
       "name": "license",
@@ -147,8 +147,8 @@
       "name": "readme.md",
       "path": "README.md",
       "format": "md",
-      "bytes": 11276,
-      "hash": "eb1b9188f3a6113ca0ce2fee747a9c2687539710caf1ad4c8bfdcb06e54a73f9"
+      "bytes": 12261,
+      "hash": "6340353d7c4f913e0964b148aa2a6ce350ce3e99e4e770a44b40afec8384e3ad"
     },
     {
       "name": "docs_guia_interoperabilidad_estandares.md",

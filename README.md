@@ -1,7 +1,11 @@
 # Onto-Lex · Versión 1.9
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538829.svg)](https://doi.org/10.5281/zenodo.25538829)
+
 **Recurso léxico clínico del español rioplatense (Proyecto SemantIAr — Universidad Nacional de La Plata)** vinculado a **SNOMED CT® Edición Argentina (`20260520`)**, publicado en estándares abiertos e interoperables bajo licencia **CC BY 4.0** para investigación y docencia.
 
+- **Depósito en Zenodo (v1.9):** [https://doi.org/10.5281/zenodo.25538829](https://doi.org/10.5281/zenodo.25538829) ([registro](https://zenodo.org/records/25538829))
+- **DOI de todas las versiones (concepto):** [https://doi.org/10.5281/zenodo.25538828](https://doi.org/10.5281/zenodo.25538828)
 - **Portal interactivo (GitHub Pages):** [https://manwithbarba.github.io/Onto-Lex-SemantIAr/](https://manwithbarba.github.io/Onto-Lex-SemantIAr/)
 - **Descarga directa CSV (formato portal):** [`repertorio-lexico-rioplatense.csv`](https://manwithbarba.github.io/Onto-Lex-SemantIAr/repertorio-lexico-rioplatense.csv)
 - **Diccionario completo por significado:** [`semantiar_ontolex_v1_9_diccionario.csv`](semantiar_ontolex_v1_9_diccionario.csv) · [`semantiar_ontolex_v1_9_diccionario.json`](semantiar_ontolex_v1_9_diccionario.json)
@@ -93,4 +97,4 @@ Ver el historial completo desde `v1.0` hasta `v1.9` en [`CHANGELOG.md`](CHANGELO
 ## 6. Citación y licencia
 
 - **Licencia dual:** los criterios editoriales, expansiones léxicas rioplatenses, pistas contextuales, esquemas OntoLex-Lemon/SHACL/FHIR/RF2, grafos, documentación y portal web se distribuyen bajo **CC BY 4.0** ([`LICENSE`](LICENSE)). **SNOMED®** y **SNOMED CT®** son marcas registradas de SNOMED International; los identificadores SCTID referenciados corresponden a SNOMED CT® Edición Argentina (`20260520`) con fines de investigación y docencia.
-- **Cómo citar:** consulte [`CITATION.cff`](CITATION.cff) o [`.zenodo.json`](.zenodo.json).
+- **Cómo citar:** Sánchez Viamonte, J., López Osornio, A., et al. (2026). *Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr / SNOMED CT AR 20260520)* [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.25538829](https://doi.org/10.5281/zenodo.25538829) (DOI de todas las versiones: [10.5281/zenodo.25538828](https://doi.org/10.5281/zenodo.25538828)). El listado completo de los 32 integrantes del proyecto SemantIAr consta en [`CITATION.cff`](CITATION.cff), [`.zenodo.json`](.zenodo.json) y el registro de Zenodo. El archivo ZIP depositado en Zenodo corresponde exactamente al estado del repositorio previo a la incorporación de este DOI (`1d40e7f`).
