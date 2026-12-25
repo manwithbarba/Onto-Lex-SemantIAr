@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "concepts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "contexto_desambiguacion": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "dominio": {
+            "type": "string"
+          },
+          "estado_alcance_3j": {
+            "enum": [
+              "emitible_3j",
+              "fuera_de_alcance_3j",
+              "solo_escritura"
+            ]
+          },
+          "estados_validacion_origen": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "forma_canonica": {
+            "type": "string"
+          },
+          "formas_originales_agrupadas": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "id": {
+            "type": "string"
+          },
+          "jerarquia_snomed": {
+            "type": "string"
+          },
+          "n_filas_origen_agrupadas": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "pistas_por_variante": {
+            "type": "object"
+          },
+          "public_stable_id": {
+            "type": "string"
+          },
+          "sctid": {
+            "type": "string"
+          },
+          "sigla_estandar": {
+            "type": "string"
+          },
+          "significado": {
+            "type": "string"
+          },
+          "snomed_module_id": {
+            "type": "string"
+          },
+          "snomed_namespace_partition": {
+            "type": "string"
+          },
+          "snomed_preferred_term": {
+            "type": "string"
+          },
+          "source_ids_origen": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "stable_id": {
+            "type": "string"
+          },
+          "variantes_escritura": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "stable_id",
+          "public_stable_id",
+          "sigla_estandar",
+          "forma_canonica",
+          "significado",
+          "dominio",
+          "estado_alcance_3j",
+          "sctid",
+          "snomed_preferred_term",
+          "snomed_module_id",
+          "snomed_namespace_partition",
+          "jerarquia_snomed",
+          "variantes_escritura",
+          "formas_originales_agrupadas",
+          "n_filas_origen_agrupadas",
+          "contexto_desambiguacion",
+          "pistas_por_variante",
+          "source_ids_origen",
+          "estados_validacion_origen"
+        ],
+        "type": "object"
+      },
+      "maxItems": 2215,
+      "minItems": 2215,
+      "type": "array"
+    },
+    "contains_clinical_free_text": {
+      "const": false
+    },
+    "counts": {
+      "type": "object"
+    },
+    "development_closure_date": {
+      "type": "string"
+    },
+    "internal_packaging_revision": {
+      "const": "RC5"
+    },
+    "ontolex_version": {
+      "const": "2.0.0"
+    },
+    "packaging_prepared_date": {
+      "type": "string"
+    },
+    "public_redistribution_permitted": {
+      "const": false
+    },
+    "resource_title": {
+      "const": "Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr)"
+    },
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "snomed_edition": {
+      "const": "http://snomed.info/sct/11000221109/version/20260520"
+    }
+  },
+  "required": [
+    "resource_title",
+    "ontolex_version",
+    "schema_version",
+    "internal_packaging_revision",
+    "development_closure_date",
+    "packaging_prepared_date",
+    "snomed_edition",
+    "contains_clinical_free_text",
+    "public_redistribution_permitted",
+    "counts",
+    "concepts"
+  ],
+  "title": "Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr) — Esquema local completo",
+  "type": "object"
+}

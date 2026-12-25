@@ -1,0 +1,1887 @@
+{
+  "104139004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0329"
+    ]
+  },
+  "104814005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-604"
+    ]
+  },
+  "1052328007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0564"
+    ]
+  },
+  "106067008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0138"
+    ]
+  },
+  "10753491000119101": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000119",
+    "rule_ids": [
+      "IP-ABBR-0346"
+    ]
+  },
+  "110466009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-736"
+    ]
+  },
+  "11075005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0132"
+    ]
+  },
+  "111591002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-423"
+    ]
+  },
+  "11399002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0109"
+    ]
+  },
+  "1145530005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0398"
+    ]
+  },
+  "1148597009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0123"
+    ]
+  },
+  "1155841005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-151"
+    ]
+  },
+  "1155913007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-151"
+    ]
+  },
+  "117103007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-504"
+    ]
+  },
+  "1179627006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0228"
+    ]
+  },
+  "1179695007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0251",
+      "IP-ABBR-0252"
+    ]
+  },
+  "1186865008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-151"
+    ]
+  },
+  "1187106001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0335"
+    ]
+  },
+  "1217195001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0242",
+      "V18-VAR-066"
+    ]
+  },
+  "122366001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-H-027",
+      "V11-H-030"
+    ]
+  },
+  "122462000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0357"
+    ]
+  },
+  "125665001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0155"
+    ]
+  },
+  "1260078007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0177",
+      "IP-ABBR-0306"
+    ]
+  },
+  "1293117004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0118"
+    ]
+  },
+  "1295210009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0580"
+    ]
+  },
+  "1295517006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-151"
+    ]
+  },
+  "129890008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-716"
+    ]
+  },
+  "129907001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0304"
+    ]
+  },
+  "1338033004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-600"
+    ]
+  },
+  "133858001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-736"
+    ]
+  },
+  "133872005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0251",
+      "IP-ABBR-0252"
+    ]
+  },
+  "135818000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0677"
+    ]
+  },
+  "1376001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0506"
+    ]
+  },
+  "161048004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0672"
+    ]
+  },
+  "164883002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0399"
+    ]
+  },
+  "164896001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0072"
+    ]
+  },
+  "164909002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0570"
+    ]
+  },
+  "165196007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0158"
+    ]
+  },
+  "165997004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0322"
+    ]
+  },
+  "167028004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-674"
+    ]
+  },
+  "16740451000119109": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000119",
+    "rule_ids": [
+      "V11-INS-438"
+    ]
+  },
+  "170550007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0790"
+    ]
+  },
+  "170747006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0680"
+    ]
+  },
+  "1761006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-137"
+    ]
+  },
+  "176786003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0131"
+    ]
+  },
+  "177694006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0357"
+    ]
+  },
+  "18301000087101": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000087",
+    "rule_ids": [
+      "V11-INS-245"
+    ]
+  },
+  "189445003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-811"
+    ]
+  },
+  "194823009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0061"
+    ]
+  },
+  "195070000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0088"
+    ]
+  },
+  "195797002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-423"
+    ]
+  },
+  "196125002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0502"
+    ]
+  },
+  "197321007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-300",
+      "V11-INS-441",
+      "V11-INS-605",
+      "V11-INS-606",
+      "V11-INS-607"
+    ]
+  },
+  "200936003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0315"
+    ]
+  },
+  "21243004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0189"
+    ]
+  },
+  "22238008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0621"
+    ]
+  },
+  "22298006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0016"
+    ]
+  },
+  "225157004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0538"
+    ]
+  },
+  "225372007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0520"
+    ]
+  },
+  "22587006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-810"
+    ]
+  },
+  "22702000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0272"
+    ]
+  },
+  "230269008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0046"
+    ]
+  },
+  "232020009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0248"
+    ]
+  },
+  "232045007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0482"
+    ]
+  },
+  "232704006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-098"
+    ]
+  },
+  "233935004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0019",
+      "IP-ABBR-0292#S1"
+    ]
+  },
+  "233958001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0122"
+    ]
+  },
+  "233961000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0023"
+    ]
+  },
+  "234049002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0485"
+    ]
+  },
+  "235153008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-827"
+    ]
+  },
+  "235714007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0081"
+    ]
+  },
+  "238147009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-858"
+    ]
+  },
+  "240451000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0235"
+    ]
+  },
+  "24050008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0119"
+    ]
+  },
+  "240653009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0534"
+    ]
+  },
+  "243223007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "SEM-0795"
+    ]
+  },
+  "248631006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0138"
+    ]
+  },
+  "248921002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0684"
+    ]
+  },
+  "250220000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0282"
+    ]
+  },
+  "250514000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0642"
+    ]
+  },
+  "250746002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0247"
+    ]
+  },
+  "25102003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0322"
+    ]
+  },
+  "253745002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0492"
+    ]
+  },
+  "254582000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0259"
+    ]
+  },
+  "25704007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0617"
+    ]
+  },
+  "265642006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-634"
+    ]
+  },
+  "266071000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0152"
+    ]
+  },
+  "266739000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0349"
+    ]
+  },
+  "267258002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0953#S1",
+      "V11-INS-811"
+    ]
+  },
+  "269911007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "R4-1938"
+    ]
+  },
+  "270976003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-019"
+    ]
+  },
+  "271026005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0282"
+    ]
+  },
+  "27171005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0629"
+    ]
+  },
+  "27260001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0629"
+    ]
+  },
+  "274326000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-685"
+    ]
+  },
+  "274504000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0221"
+    ]
+  },
+  "275498002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0347"
+    ]
+  },
+  "276384002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "SEM-0933"
+    ]
+  },
+  "277404009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-933"
+    ]
+  },
+  "281794004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0265"
+    ]
+  },
+  "28317006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0329"
+    ]
+  },
+  "284014008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-699"
+    ]
+  },
+  "285384003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0677"
+    ]
+  },
+  "288008008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0269"
+    ]
+  },
+  "29322000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0061"
+    ]
+  },
+  "29717002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0399"
+    ]
+  },
+  "300552007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0295"
+    ]
+  },
+  "30729008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0518"
+    ]
+  },
+  "307771009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0090"
+    ]
+  },
+  "310256002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0223"
+    ]
+  },
+  "310294002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-026",
+      "V11-INS-056"
+    ]
+  },
+  "310813001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0573"
+    ]
+  },
+  "312225001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-716"
+    ]
+  },
+  "313826001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-043"
+    ]
+  },
+  "313829008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-043"
+    ]
+  },
+  "313849004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-045"
+    ]
+  },
+  "319810009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0034"
+    ]
+  },
+  "325781003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0083"
+    ]
+  },
+  "331000124109": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000124",
+    "rule_ids": [
+      "IP-ABBR-0049"
+    ]
+  },
+  "33449004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-937"
+    ]
+  },
+  "356844002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-481"
+    ]
+  },
+  "358427004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "SEM-0004"
+    ]
+  },
+  "36305009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-043"
+    ]
+  },
+  "365471004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "R4-1936"
+    ]
+  },
+  "365855009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0041"
+    ]
+  },
+  "365929007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-991"
+    ]
+  },
+  "367494004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0641"
+    ]
+  },
+  "36789003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0039"
+    ]
+  },
+  "371575001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0114"
+    ]
+  },
+  "371769008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0234"
+    ]
+  },
+  "37985006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-240"
+    ]
+  },
+  "386357005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0538"
+    ]
+  },
+  "386454002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0549"
+    ]
+  },
+  "386666001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0705"
+    ]
+  },
+  "386722005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0037"
+    ]
+  },
+  "387927001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0354"
+    ]
+  },
+  "38938002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0707"
+    ]
+  },
+  "391087007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0569"
+    ]
+  },
+  "392230005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "SEM-0083"
+    ]
+  },
+  "393031000119106": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000119",
+    "rule_ids": [
+      "IP-ABBR-0588"
+    ]
+  },
+  "395038003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0200"
+    ]
+  },
+  "398182006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-392"
+    ]
+  },
+  "4009004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0015"
+    ]
+  },
+  "404029005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0318"
+    ]
+  },
+  "406104003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-H-027",
+      "V11-H-030"
+    ]
+  },
+  "406617004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0577"
+    ]
+  },
+  "406867009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-474"
+    ]
+  },
+  "407704001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0184"
+    ]
+  },
+  "407931000119106": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000119",
+    "rule_ids": [
+      "IP-ABBR-0663"
+    ]
+  },
+  "408418009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-784"
+    ]
+  },
+  "410160006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0349"
+    ]
+  },
+  "410326008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-928"
+    ]
+  },
+  "410683008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0059"
+    ]
+  },
+  "413070005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-026",
+      "V11-INS-056"
+    ]
+  },
+  "413444003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0156"
+    ]
+  },
+  "413839001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0014"
+    ]
+  },
+  "418970005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0810"
+    ]
+  },
+  "419245009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0663"
+    ]
+  },
+  "420156009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-481"
+    ]
+  },
+  "420721002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0528"
+    ]
+  },
+  "421518007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0689"
+    ]
+  },
+  "422014003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0120",
+      "IP-ABBR-0137"
+    ]
+  },
+  "426761007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0045"
+    ]
+  },
+  "426783006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0138"
+    ]
+  },
+  "430272004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0588"
+    ]
+  },
+  "430824005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0538"
+    ]
+  },
+  "431309003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0015"
+    ]
+  },
+  "441959001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-080"
+    ]
+  },
+  "445118002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0245"
+    ]
+  },
+  "445141005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0690"
+    ]
+  },
+  "445211001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-426",
+      "V11-INS-454"
+    ]
+  },
+  "445945000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0528"
+    ]
+  },
+  "447755005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0146",
+      "IP-ABBR-0147"
+    ]
+  },
+  "447837008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0093"
+    ]
+  },
+  "450475007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0119"
+    ]
+  },
+  "450771002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0672"
+    ]
+  },
+  "46689006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-423"
+    ]
+  },
+  "486006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0061"
+    ]
+  },
+  "48724000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "SEM-0538"
+    ]
+  },
+  "4973001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0245"
+    ]
+  },
+  "51144003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-455"
+    ]
+  },
+  "5251000119108": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000119",
+    "rule_ids": [
+      "V11-INS-564"
+    ]
+  },
+  "53619000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0578"
+    ]
+  },
+  "536651000221107": {
+    "active": true,
+    "module_id": "11000221109",
+    "namespace_partition": "1000221",
+    "rule_ids": [
+      "IP-ABBR-0672"
+    ]
+  },
+  "56241004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0666",
+      "V11-INS-117"
+    ]
+  },
+  "56646001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0513"
+    ]
+  },
+  "57981008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0012",
+      "IP-ABBR-0624"
+    ]
+  },
+  "58574008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0902"
+    ]
+  },
+  "58718002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0052"
+    ]
+  },
+  "59694001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0310"
+    ]
+  },
+  "60484009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0213"
+    ]
+  },
+  "609437000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0480"
+    ]
+  },
+  "61301009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0357"
+    ]
+  },
+  "64915003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0559"
+    ]
+  },
+  "65946008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0200"
+    ]
+  },
+  "6611000179105": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000179",
+    "rule_ids": [
+      "V11-INS-123"
+    ]
+  },
+  "66719001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0332#S2"
+    ]
+  },
+  "67362008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0348"
+    ]
+  },
+  "6751000087102": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "1000087",
+    "rule_ids": [
+      "V11-INS-245"
+    ]
+  },
+  "697946005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-682"
+    ]
+  },
+  "708248004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-576"
+    ]
+  },
+  "709493000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0490"
+    ]
+  },
+  "710776000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-736"
+    ]
+  },
+  "713976006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-010"
+    ]
+  },
+  "714570000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-504"
+    ]
+  },
+  "715865008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0040"
+    ]
+  },
+  "71788004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0572"
+    ]
+  },
+  "718330001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0049"
+    ]
+  },
+  "723190009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0108",
+      "IP-ABBR-0543"
+    ]
+  },
+  "724160005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-369",
+      "V11-INS-906"
+    ]
+  },
+  "7246002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-685"
+    ]
+  },
+  "73342002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0487"
+    ]
+  },
+  "735573000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0226"
+    ]
+  },
+  "736770009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0549"
+    ]
+  },
+  "737300001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0067"
+    ]
+  },
+  "75469003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0645"
+    ]
+  },
+  "75549005": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0860"
+    ]
+  },
+  "771944006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-010"
+    ]
+  },
+  "781067001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0489"
+    ]
+  },
+  "786963003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-019"
+    ]
+  },
+  "81266008": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0243"
+    ]
+  },
+  "81681009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0399"
+    ]
+  },
+  "82218004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0199"
+    ]
+  },
+  "836374004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-H-029"
+    ]
+  },
+  "840580004": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0122"
+    ]
+  },
+  "86403000": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-267"
+    ]
+  },
+  "870265003": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-925"
+    ]
+  },
+  "870421009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0248"
+    ]
+  },
+  "876825002": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0520"
+    ]
+  },
+  "87991007": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "V11-INS-261"
+    ]
+  },
+  "895528006": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0063"
+    ]
+  },
+  "95618001": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0228"
+    ]
+  },
+  "95619009": {
+    "active": true,
+    "module_id": "900000000000207008",
+    "namespace_partition": "core",
+    "rule_ids": [
+      "IP-ABBR-0228"
+    ]
+  }
+}

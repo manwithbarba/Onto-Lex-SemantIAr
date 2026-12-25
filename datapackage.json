@@ -1,287 +1,543 @@
 {
-  "profile": "data-package",
-  "name": "onto-lex-semantiar-v1-9",
-  "title": "Onto-Lex · Versión 1.9 — SemantIAr",
-  "version": "1.9",
-  "created": "2026-12-13",
-  "homepage": "https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
-  "snomed_edition": "http://snomed.info/sct/11000221109/version/20260520",
-  "licenses": [
+  "contributors": [
     {
-      "name": "CC-BY-4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/"
+      "organization": "Universidad Nacional de La Plata — Proyecto SemantIAr",
+      "path": "https://orcid.org/0000-0003-2000-0545",
+      "role": "author",
+      "title": "Sánchez Viamonte, Julián"
+    },
+    {
+      "organization": "Especialista SNOMED CT",
+      "role": "author",
+      "title": "López Osornio, Alejandro"
+    },
+    {
+      "organization": "HIGA San Martín de La Plata",
+      "role": "author",
+      "title": "Alaimo, Federico"
+    },
+    {
+      "organization": "Hospital Madariaga, Posadas, Misiones",
+      "role": "author",
+      "title": "Alfici, Hugo David"
+    },
+    {
+      "organization": "Médica",
+      "role": "author",
+      "title": "Arce, Mariana Brenda"
+    },
+    {
+      "organization": "Ministerio de Salud de Río Negro",
+      "role": "author",
+      "title": "Arcajo, Walter"
+    },
+    {
+      "organization": "Mediline, Mendoza, Argentina",
+      "role": "author",
+      "title": "Bocanegra, Maria Florencia"
+    },
+    {
+      "organization": "Sanatorio de la Trinidad Palermo",
+      "role": "author",
+      "title": "Braun, Bárbara"
+    },
+    {
+      "organization": "Hospital Municipal de Agudos \"Dr. Leónidas Lucero\"",
+      "role": "author",
+      "title": "Carral, Pilar"
+    },
+    {
+      "organization": "Instituto de Salud Comunitaria - Universidad Nacional de Hurlingham",
+      "role": "author",
+      "title": "Castelli, Juan Manuel"
+    },
+    {
+      "organization": "Médica, Hospital Durand",
+      "role": "author",
+      "title": "Dominguez, Mariangeles"
+    },
+    {
+      "organization": "Lic. en Nutrición, UNMdP",
+      "role": "author",
+      "title": "Esains, Alan Joshua"
+    },
+    {
+      "organization": "Médica, Universidad Barceló",
+      "role": "author",
+      "title": "Farré, Micaela"
+    },
+    {
+      "organization": "Médica, Sunchales",
+      "role": "author",
+      "title": "Feldman, Carina"
+    },
+    {
+      "organization": "Facultad de Medicina, UNC",
+      "role": "author",
+      "title": "Gómez, Daniela Soledad"
+    },
+    {
+      "organization": "Salud Digital de la PBA",
+      "role": "author",
+      "title": "Gonzalez, Francisco"
+    },
+    {
+      "organization": "Médico, Hospital Paroissien",
+      "role": "author",
+      "title": "Gonzalez, Rodrigo Martin"
+    },
+    {
+      "organization": "Médica Intensivista, Uruguay",
+      "role": "author",
+      "title": "Ilundain, María"
+    },
+    {
+      "organization": "Facultad de Medicina, UNMdP",
+      "role": "author",
+      "title": "Mariscal, Emiliano"
+    },
+    {
+      "organization": "Médica, Carrera de Medicina, Universidad Nacional de la Patagonia San Juan Bosco",
+      "role": "author",
+      "title": "Milone, María Caterina"
+    },
+    {
+      "organization": "Farmacéutica, Dirección de Salud Digital, Mendoza",
+      "role": "author",
+      "title": "Nafissi, Liliana"
+    },
+    {
+      "organization": "Sanatorio Güemes",
+      "role": "author",
+      "title": "Peña, María Elena"
+    },
+    {
+      "organization": "Salud pública, PAMI",
+      "role": "author",
+      "title": "Piazza, Emilce"
+    },
+    {
+      "organization": "Especialista en Cardiología, Doctora en Ciencias Médicas, UNLP",
+      "role": "author",
+      "title": "Ortiz, Lucia"
+    },
+    {
+      "organization": "Dirección Provincial de Gestión de la Información, Neuquén",
+      "role": "author",
+      "title": "Rey, Maria Soledad"
+    },
+    {
+      "organization": "Hospital Italiano de Buenos Aires",
+      "role": "author",
+      "title": "Sanchez Thomas, Diego"
+    },
+    {
+      "organization": "Clínica y Maternidad Suizo Argentina",
+      "role": "author",
+      "title": "Skramowskyj, Luisa A."
+    },
+    {
+      "organization": "Facultad de Ciencias Médicas, UNLP",
+      "role": "author",
+      "title": "Stagnaro, Juan Pablo"
+    },
+    {
+      "organization": "HIGA San Martín de La Plata",
+      "role": "author",
+      "title": "Stavile, Rodolfo Nicolas"
+    },
+    {
+      "organization": "OSSEG",
+      "role": "author",
+      "title": "Toledo, María"
+    },
+    {
+      "organization": "FLENI Belgrano",
+      "role": "author",
+      "title": "Vazquez Cerro, Rocio Milagros"
+    },
+    {
+      "organization": "Dirección General de Información Sanitaria (DGSISAN) Gobierno de la Ciudad de Buenos Aires",
+      "role": "author",
+      "title": "Bitler, Julieta"
     }
   ],
   "counts": {
-    "total_entries": 2554,
-    "active_entries": 2488,
-    "excluded_entries": 66,
-    "retired_entries": 35,
-    "excluded_no_mark_entries": 31,
-    "total_senses": 2759,
-    "active_senses": 2680,
-    "emittable_senses": 1528,
-    "requires_context_active_senses": 753,
-    "automatico_codificado_remaining": 0,
-    "by_state": {
-      "automatico_reemplazo_snomed": 4,
-      "depende_del_contexto": 44,
-      "excluido_no_marcar": 31,
-      "expansion_canonica_sin_codigo": 784,
-      "forma_retirada": 48,
-      "fuera_de_alcance": 360,
-      "revisado_correcto": 1195,
-      "revisado_corregido": 285,
-      "revisado_no_codificable": 8
+    "alternative_active_codes": 233,
+    "canonical_records_total": 2215,
+    "discrepant_keys_documented": 9,
+    "duplicated_emittable_3j_snomed_concepts": 0,
+    "emittable_3j_records": 1128,
+    "fhir_codesystem_concepts": 2215,
+    "fhir_conceptmap_emitible_3j": 1128,
+    "fhir_conceptmap_out_of_scope_3j": 323,
+    "graph_edges": 1663,
+    "graph_nodes": 3666,
+    "graph_snomed_is_a_edges": 212,
+    "lookup_index_keys": 4727,
+    "new_rules_from_mining_400": 22,
+    "out_of_scope_3j_records": 323,
+    "rdf_enriched_triples": 97084,
+    "rdf_parity_triples": 68450,
+    "records_with_multiple_original_forms": 363,
+    "records_with_multiple_source_rows": 361,
+    "runtime_rules_by_mode": {
+      "context": 498,
+      "direct": 1043,
+      "excluded": 31,
+      "lexical_only": 997
     },
-    "by_modality": {
-      "adjudicacion_asistida_con_agente_externo_supervisada_por_investigador": 76,
-      "anotador_unico_mas_investigador_principal_asistido": 197,
-      "curacion_computacional_doble_evaluador_adjudicada_respaldada_muestreo_ciego_ronda1": 594,
-      "doble_revisor_independiente_L1_L3": 247,
-      "exclusion_editorial": 61,
-      "reemplazo_snomed_oficial": 4,
-      "regla_automatica_sin_revision": 927,
-      "revisor_unico_mas_autor": 593,
-      "validacion_humana_ciega_muestral_ronda1": 60
+    "runtime_rules_by_provenance": {
+      "adjustment_round4": 190,
+      "curacion_v1_9": 347,
+      "curacion_v2_0_mineria_400": 22,
+      "dev_quinta_validated_by_researcher_20261126": 62,
+      "general_dictionary_pi": 1776,
+      "hsi_development": 151,
+      "hsi_m1_mining": 21
     },
-    "resumen_v1_9_conteos": {
-      "cambios_registrados_v1_8_1_a_v1_9": 1417,
-      "conceptos_emitibles": 1109,
-      "conceptos_fuera_de_alcance": 314,
-      "conceptos_totales": 1423,
-      "emitibles": 1528,
-      "escrituras_entry_id": 2554,
-      "formas_activas_no_retiradas": 2485,
-      "formas_polisemicas_activas_ge2": 156,
-      "formas_unicas_totales": 2551,
-      "por_ambito_origen_hsi_mine": {
-        "Ambulatorio": 369,
-        "Ambulatorio; Internación": 758,
-        "Internación": 131,
-        "Sin registro directo": 1501
-      },
-      "por_estado": {
-        "automatico_codificado": 0,
-        "automatico_reemplazo_snomed": 4,
-        "depende_del_contexto": 44,
-        "excluido_no_marcar": 31,
-        "expansion_canonica_sin_codigo": 784,
-        "forma_retirada": 48,
-        "fuera_de_alcance": 360,
-        "revisado_correcto": 1195,
-        "revisado_corregido": 285,
-        "revisado_no_codificable": 8,
-        "revisado_otro_concepto_pendiente": 0
-      },
-      "por_modalidad_validacion": {
-        "adjudicacion_asistida_con_agente_externo_supervisada_por_investigador": 76,
-        "anotador_unico_mas_investigador_principal_asistido": 197,
-        "curacion_computacional_doble_evaluador_adjudicada_respaldada_muestreo_ciego_ronda1": 594,
-        "doble_revisor_independiente_L1_L3": 247,
-        "exclusion_editorial": 61,
-        "reemplazo_snomed_oficial": 4,
-        "regla_automatica_sin_revision": 927,
-        "revisor_unico_mas_autor": 593,
-        "validacion_humana_ciega_muestral_ronda1": 60
-      },
-      "por_origen_estrato_mineria": {
-        "Historico v1.5.3 sin ejemplo": 29,
-        "enmienda_02_nuevo_sentido": 10,
-        "enmienda_03_segundo_significado": 2,
-        "hsi_avanzado": 102,
-        "hsi_experto": 228,
-        "v1_6_base": 2370,
-        "v1_7_piloto": 18
-      },
-      "requiere_contexto_true": 764,
-      "requiere_contexto_true_activos": 753,
-      "significados_activos": 2680,
-      "significados_totales": 2759
-    }
+    "runtime_rules_total": 2569,
+    "shacl_enriched_conforms": true,
+    "shacl_parity_conforms": true,
+    "snomed_module_counts_all_1684": {
+      "11000221109": 21,
+      "900000000000012004": 5,
+      "900000000000207008": 1658
+    },
+    "snomed_module_counts_main_1451": {
+      "11000221109": 20,
+      "900000000000012004": 5,
+      "900000000000207008": 1426
+    },
+    "snomed_namespace_counts_all_1684": {
+      "1000005": 1,
+      "1000052": 1,
+      "1000087": 4,
+      "1000119": 16,
+      "1000124": 1,
+      "1000168": 1,
+      "1000175": 1,
+      "1000179": 3,
+      "1000221": 22,
+      "core": 1634
+    },
+    "solo_escritura_records": 764,
+    "stripped_internal_cue_provenance_dicts": 2138,
+    "stripped_internal_editorial_notes": 2507,
+    "synonym_proposals_existing_es": 16,
+    "synonym_proposals_new_or_en_only": 1000,
+    "synonym_proposals_total": 1016,
+    "unique_emittable_3j_snomed_concepts": 1128,
+    "visual_acuity_and_scale_cues_preserved": true
   },
+  "created": "2026-12-24",
+  "homepage": "https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
+  "id": "https://doi.org/10.5281/zenodo.25605162",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-4.0",
+      "path": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "title": "CC BY-NC 4.0 (aporte original SemantIAr; SNOMED CT Argentina 20260520 excluido de CC, solo docencia e investigación)"
+    }
+  ],
+  "name": "onto-lex-semantiar-v2-0-0-local-completo",
+  "profile": "data-package",
   "resources": [
     {
-      "name": ".gitignore",
-      "path": ".gitignore",
+      "bytes": 52,
+      "description": "Reglas de exclusión locales para el repositorio Git.",
+      "encoding": "utf-8",
       "format": "txt",
-      "bytes": 176,
-      "hash": "51b20a7ada3bea2208931a5e589a7829c3c052be5f46121b866b195dbccb7691"
+      "hash": "sha256:9d289cabfe9e7bc498679f8df570da1e6613fbc61055b806894ab5344e881382",
+      "mediatype": "text/plain",
+      "name": "gitignore",
+      "path": ".gitignore"
     },
     {
-      "name": ".nojekyll",
-      "path": ".nojekyll",
-      "format": "txt",
       "bytes": 0,
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "name": ".zenodo.json",
-      "path": ".zenodo.json",
-      "format": "json",
-      "bytes": 5525,
-      "hash": "84bc6d83b06097bbcb895343229b492e0ed82f6250ef2721580180604e78aa58"
-    },
-    {
-      "name": "changelog.md",
-      "path": "CHANGELOG.md",
-      "format": "md",
-      "bytes": 4829,
-      "hash": "5e4cd72e1da550f3dd40b39a89b8a34ac17c02f605a92a0583a60c26f4291f19"
-    },
-    {
-      "name": "citation.cff",
-      "path": "CITATION.cff",
-      "format": "cff",
-      "bytes": 4526,
-      "hash": "dda69a81a129006f86852dbb7be65500692001d04ba1a22f8eeaa684f4fcf45e"
-    },
-    {
-      "name": "license",
-      "path": "LICENSE",
+      "description": "Marcador de publicación directa para GitHub Pages.",
+      "encoding": "utf-8",
       "format": "txt",
-      "bytes": 1159,
-      "hash": "223330e0a1b5b966f422d28584c2348dd502350236ed1228d0cc4705305eb947"
+      "hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mediatype": "text/plain",
+      "name": "nojekyll",
+      "path": ".nojekyll"
     },
     {
-      "name": "readme.md",
-      "path": "README.md",
-      "format": "md",
-      "bytes": 12261,
-      "hash": "6340353d7c4f913e0964b148aa2a6ce350ce3e99e4e770a44b40afec8384e3ad"
-    },
-    {
-      "name": "docs_guia_interoperabilidad_estandares.md",
-      "path": "docs/GUIA_INTEROPERABILIDAD_ESTANDARES.md",
-      "format": "md",
-      "bytes": 3053,
-      "hash": "b449bea8e7bf85e982f89a731e947dddf013dd761593ab4c86d53d59e9ef8596"
-    },
-    {
-      "name": "docs_metodologia_y_procedencia_v1_9.md",
-      "path": "docs/METODOLOGIA_Y_PROCEDENCIA_V1_9.md",
-      "format": "md",
-      "bytes": 5375,
-      "hash": "8860639d31a5fcd70f06bd96f387788a0b7f4fa9b7cf7a24924e9645c4bf2fd0"
-    },
-    {
-      "name": "docs_politica_privacidad_y_seguridad.md",
-      "path": "docs/POLITICA_PRIVACIDAD_Y_SEGURIDAD.md",
-      "format": "md",
-      "bytes": 1852,
-      "hash": "20579f63cb0e49ffb65a91b92d82a108adab18174878a3d61450e3867d20754b"
-    },
-    {
-      "name": "fhir_fhir_codesystem_semantiar_ar.json",
-      "path": "fhir/fhir_codesystem_semantiar_ar.json",
+      "bytes": 6084,
+      "description": "Metadatos de citación y los 32 creadores confirmados.",
+      "encoding": "utf-8",
       "format": "json",
-      "bytes": 5251712,
-      "hash": "0f9ce5942a04f25fba07f6f0ffde9b09a7ae26bc969212a68cf8540e000e73ff"
+      "hash": "sha256:f6a25982fef5f016b7078e175f91072be49b7c27d8b0902ec305c2ab3793007b",
+      "mediatype": "application/json",
+      "name": "zenodo_json",
+      "path": ".zenodo.json"
     },
     {
-      "name": "fhir_fhir_conceptmap_snomed_ar.json",
-      "path": "fhir/fhir_conceptmap_snomed_ar.json",
-      "format": "json",
-      "bytes": 876281,
-      "hash": "6aa792ea96c6d35f81ee3f1ca27ace85d0d8df709f49d547a6dd3248210317da"
-    },
-    {
-      "name": "graph_readme.md",
-      "path": "graph/README.md",
+      "bytes": 4258,
       "format": "md",
-      "bytes": 1105,
-      "hash": "a83f852f31e7e2d0d66bc74851f66d07b4eed562b290ca9fee67f11191db6524"
+      "hash": "sha256:163d1420301f88d2ccd1b4c4c60554c467cbaceb87ee4652781fd2c84082d779",
+      "name": "changelog_md",
+      "path": "CHANGELOG.md"
     },
     {
-      "name": "graph_semantiar_grafo_conocimiento.json",
-      "path": "graph/semantiar_grafo_conocimiento.json",
+      "bytes": 4919,
+      "format": "cff",
+      "hash": "sha256:566731e628b7112d46ccc51c71df25e2d81bec2e3a53d7dbaedaba541d08a0d1",
+      "name": "citation_cff",
+      "path": "CITATION.cff"
+    },
+    {
+      "bytes": 2036,
+      "format": "txt",
+      "hash": "sha256:841ba24003f7dcbfc768f711812f46f8b67a8bd88bdb39e10e768f0d472a9068",
+      "name": "license",
+      "path": "LICENSE"
+    },
+    {
+      "bytes": 1440,
+      "format": "txt",
+      "hash": "sha256:1cc973383523b87280d532013eea8d49b084679bbf030e008df2664538f9335b",
+      "name": "notice",
+      "path": "NOTICE"
+    },
+    {
+      "bytes": 13462,
+      "format": "md",
+      "hash": "sha256:c867dbb13ed65eb21a67a1da133318440953813a724d4d54be5ccc5cb168642c",
+      "name": "readme_md",
+      "path": "README.md"
+    },
+    {
+      "bytes": 202618,
+      "format": "csv",
+      "hash": "sha256:d5708649defff39f142ca5a6cb05366f369d736888b96f26e9f5b8997eded9f2",
+      "name": "correspondencia_codigos_posicionales_vs_estables_csv",
+      "path": "correspondencia_codigos_posicionales_vs_estables.csv"
+    },
+    {
+      "bytes": 490499,
       "format": "json",
-      "bytes": 2348111,
-      "hash": "56a41477714f052ccb94bf2df80ed024bcac1d0a082af5d643a81fb31e9982a1"
+      "hash": "sha256:1d50d7c7abb6be8aba9b12648ec1a5c88558fb82f8594ccbbd30b89c911c5208",
+      "name": "correspondencia_codigos_posicionales_vs_estables_json",
+      "path": "correspondencia_codigos_posicionales_vs_estables.json"
     },
     {
-      "name": "graph_semantiar_ontolex_cytoscape.json",
-      "path": "graph/semantiar_ontolex_cytoscape.json",
+      "bytes": 1273,
+      "format": "md",
+      "hash": "sha256:98272fa5fd04e331a74580012db12b7138d629ddde54dc74023b140600defa09",
+      "name": "docs_diferencias_y_exclusiones_v2_0_md",
+      "path": "docs/DIFERENCIAS_Y_EXCLUSIONES_V2_0.md"
+    },
+    {
+      "bytes": 2651,
+      "description": "Guía programática de JSON Schema, OntoLex-Lemon/SHACL, HL7 FHIR R4 y GraphML.",
+      "encoding": "utf-8",
+      "format": "md",
+      "hash": "sha256:e5d2b5b17e49bf67b9eb44643a6cc0cc89b331d5405c14d6935c7f4b80d5969e",
+      "mediatype": "text/markdown",
+      "name": "docs_interoperabilidad",
+      "path": "docs/GUIA_INTEROPERABILIDAD_ESTANDARES.md"
+    },
+    {
+      "bytes": 4950,
+      "description": "Metodología, procedencia y evaluación comparativa en desarrollo v2.0.0 vs v1.9.",
+      "encoding": "utf-8",
+      "format": "md",
+      "hash": "sha256:1eb97a2fcb28be5512c668e1e705325c6c65a0a301ef7e865954380e26b55b65",
+      "mediatype": "text/markdown",
+      "name": "docs_metodologia",
+      "path": "docs/METODOLOGIA_Y_PROCEDENCIA_V2_0.md"
+    },
+    {
+      "bytes": 1158,
+      "format": "md",
+      "hash": "sha256:16ed73081bc1e34718cf4cab8f7c4215f84f7a44ae284b2de08f4c97c35af1e9",
+      "name": "docs_politica_privacidad_y_seguridad_md",
+      "path": "docs/POLITICA_PRIVACIDAD_Y_SEGURIDAD.md"
+    },
+    {
+      "bytes": 77283,
       "format": "json",
-      "bytes": 2604403,
-      "hash": "5b9152fc360176981ede069276ceb3d16eece7414a1546e2921f6b96b73b6839"
+      "hash": "sha256:d7dac3d44bb62ea3e02118d1891581d43dff29777a536827e2fc4ca9e764fa02",
+      "name": "docs_diferencias_por_significado_json",
+      "path": "docs/diferencias_por_significado.json"
     },
     {
-      "name": "graph_semantiar_ontolex_grafo.graphml",
-      "path": "graph/semantiar_ontolex_grafo.graphml",
+      "bytes": 1355,
+      "format": "json",
+      "hash": "sha256:082c2700b94de693de5c670e62a2f41d239a3271296f433e02e9410716cb8a87",
+      "name": "fhir_fhir_codesystem_designation_use_v2_0_json",
+      "path": "fhir/fhir_codesystem_designation_use_v2_0.json"
+    },
+    {
+      "bytes": 4392022,
+      "format": "json",
+      "hash": "sha256:4eabfc3f9a3e55731b109734db673141adb2e1e828c686bb9295d19d232b7572",
+      "name": "fhir_fhir_codesystem_semantiar_ar_v2_0_json",
+      "path": "fhir/fhir_codesystem_semantiar_ar_v2_0.json"
+    },
+    {
+      "bytes": 758195,
+      "format": "json",
+      "hash": "sha256:9a079ef3e851160c312a0b458f8d6d52597320b38317f967abcb390b7eaefbb5",
+      "name": "fhir_fhir_conceptmap_snomed_ar_v2_0_json",
+      "path": "fhir/fhir_conceptmap_snomed_ar_v2_0.json"
+    },
+    {
+      "bytes": 185604,
+      "format": "json",
+      "hash": "sha256:9b07fc8a9b17bd8c10fec0b804a749b27a92d255012dbc23fa0c69abaf708287",
+      "name": "fhir_fhir_valueset_fichas_codificadas_v2_0_json",
+      "path": "fhir/fhir_valueset_fichas_codificadas_v2_0.json"
+    },
+    {
+      "bytes": 423,
+      "format": "md",
+      "hash": "sha256:7a33df75660e7548581a8daee1f7439414bda98a7d417fd336ed87c755de14c0",
+      "name": "graph_readme_md",
+      "path": "graph/README.md"
+    },
+    {
+      "bytes": 1756080,
+      "format": "json",
+      "hash": "sha256:b8abc2f07f8fac92b8ed46ed6ee5ad9d92903629c382929d7fb59ef29d3ab49b",
+      "name": "graph_semantiar_ontolex_v2_0_cytoscape_json",
+      "path": "graph/semantiar_ontolex_v2_0_cytoscape.json"
+    },
+    {
+      "bytes": 1585848,
       "format": "graphml",
-      "bytes": 1712963,
-      "hash": "cd9c8f3683d953794a75b7bd56dbe293a05c034b4976a7de5ce66df165ececf7"
+      "hash": "sha256:3c524253dbb0ef421cefbd08d57a5739e174b77af6a5a846c8725c0aa7ba32b8",
+      "name": "graph_semantiar_ontolex_v2_0_grafo_graphml",
+      "path": "graph/semantiar_ontolex_v2_0_grafo.graphml"
     },
     {
-      "name": "index.html",
-      "path": "index.html",
+      "bytes": 1413646,
+      "format": "json",
+      "hash": "sha256:513399ede71a7a243aa70817df86ae2468069ed877ecc015e72e858ed11df7b8",
+      "name": "graph_semantiar_ontolex_v2_0_grafo_json",
+      "path": "graph/semantiar_ontolex_v2_0_grafo.json"
+    },
+    {
+      "bytes": 3492797,
+      "description": "Portal web editorial autocontenido offline de Onto-Lex 2.0.0 con vínculos SNOMED CT Argentina 20260520 (5 vistas).",
+      "encoding": "utf-8",
       "format": "html",
-      "bytes": 7294810,
-      "hash": "8b6f79e0553f3d7394d816ebd95ba31f1f4abbd0599f8012c7d669e1f97ec131"
+      "hash": "sha256:35b7e60e8e9fb4c628ec018d7a14824ff828a673088fcc278a83facf7503e8b9",
+      "mediatype": "text/html",
+      "name": "index_html",
+      "path": "index.html"
     },
     {
-      "name": "ontolex_semantiar_ontolex_ar_v1_9.ttl",
-      "path": "ontolex/semantiar_ontolex_ar_v1_9.ttl",
+      "bytes": 5817,
       "format": "ttl",
-      "bytes": 8830202,
-      "hash": "dc96aab6bae6c738e9da3c0950f6ce57c1defddfa4c57da2dd0c28f47217232c"
+      "hash": "sha256:4e4f7fff1578f03be9f51ddfd1420e868bcca5f36c00e40f7bcf0bce77af8126",
+      "name": "ontolex_perfil_v2_0_estricto_shacl_ttl",
+      "path": "ontolex/perfil_v2_0_estricto.shacl.ttl"
     },
     {
-      "name": "ontolex_shacl_validation_report.json",
-      "path": "ontolex/shacl_validation_report.json",
+      "bytes": 5263371,
+      "format": "ttl",
+      "hash": "sha256:e127da3d2825ff1e007010d062fc03777ff9325b67b734ad649b6b3692891c82",
+      "name": "ontolex_semantiar_ontolex_ar_v2_0_enriquecido_ttl",
+      "path": "ontolex/semantiar_ontolex_ar_v2_0_enriquecido.ttl"
+    },
+    {
+      "bytes": 533,
       "format": "json",
-      "bytes": 665,
-      "hash": "b11f760338fb908eaa24e3bd4064fde52de1869c9a594ecc189d1e0b3ed68c9b"
+      "hash": "sha256:f26bcbab5cba6b5c1f4348c26e08f62e629c5abfbea44a14de0a18c711602047",
+      "name": "ontolex_shacl_validation_report_json",
+      "path": "ontolex/shacl_validation_report.json"
     },
     {
-      "name": "ontolex_shapes_v1_9.shacl.ttl",
-      "path": "ontolex/shapes_v1_9.shacl.ttl",
-      "format": "ttl",
-      "bytes": 16733,
-      "hash": "0c6406627e944fbb5fe5723e56c9aa54fac09f9d63416670337e60fc62dafe33"
-    },
-    {
-      "name": "repertorio-lexico-rioplatense.csv",
-      "path": "repertorio-lexico-rioplatense.csv",
-      "format": "csv",
-      "bytes": 1875274,
-      "hash": "3be00c88782dd8463211679fe4e046d5809fc4bc734d64a5c1a41082f19366fc"
-    },
-    {
-      "name": "rf2_rf2_candidate_language_refset_ar.tsv",
-      "path": "rf2/rf2_candidate_language_refset_ar.tsv",
+      "bytes": 300602,
       "format": "tsv",
-      "bytes": 276449,
-      "hash": "678e8201400ade16439526211b414a69d46f93f4ff37ba14bee9038021947d01"
+      "hash": "sha256:a41069612a2b010200788e577afebf70a72b0f9ba4d50d653d6267972c7e98f6",
+      "name": "propuestas_sinonimos_propuestas_descripciones_nuevas_snomed_ar_v2_0_tsv",
+      "path": "propuestas_sinonimos/propuestas_descripciones_nuevas_snomed_ar_v2_0.tsv"
     },
     {
-      "name": "schemas_semantiar_ontolex_v1_9.schema.json",
-      "path": "schemas/semantiar_ontolex_v1_9.schema.json",
-      "format": "json",
-      "bytes": 6217,
-      "hash": "6fd2a932557c1d25d329033cd75d92f8f63e635f3cdd6a62a74cce82c2d06ab3"
+      "bytes": 305732,
+      "format": "tsv",
+      "hash": "sha256:887e0eee2b2af680c11550849729120fa58059ec603f7548d21eaa2713cb41c1",
+      "name": "propuestas_sinonimos_semantiar_propuestas_sinonimos_snomed_ar_v2_0_tsv",
+      "path": "propuestas_sinonimos/semantiar_propuestas_sinonimos_snomed_ar_v2_0.tsv"
     },
     {
-      "name": "semantiar_ontolex_v1_9_diccionario.csv",
-      "path": "semantiar_ontolex_v1_9_diccionario.csv",
+      "bytes": 5698,
+      "format": "tsv",
+      "hash": "sha256:2577f7d1e8296b711bad5c72396d13b21d56721ff6b900b059567dc8a24a0eed",
+      "name": "propuestas_sinonimos_sinonimos_existentes_en_snomed_ar_20260520_tsv",
+      "path": "propuestas_sinonimos/sinonimos_existentes_en_snomed_ar_20260520.tsv"
+    },
+    {
+      "bytes": 786234,
+      "description": "Copia compatible de semantiar_ontolex_v2_0_diccionario.csv (2.215 fichas canónicas).",
+      "encoding": "utf-8",
       "format": "csv",
-      "bytes": 1897386,
-      "hash": "1efaa12fe954e5285cc663165c49bf5a840368bf22bfe56065138bb2985a3dbe"
+      "hash": "sha256:2be9938d1b717a526fa5d9db54b91235bc4b6a708b71b2d4ed623ee281bc82eb",
+      "mediatype": "text/csv",
+      "name": "repertorio_lexico_rioplatense_csv",
+      "path": "repertorio-lexico-rioplatense.csv"
     },
     {
-      "name": "semantiar_ontolex_v1_9_diccionario.json",
-      "path": "semantiar_ontolex_v1_9_diccionario.json",
+      "bytes": 4184,
       "format": "json",
-      "bytes": 6148824,
-      "hash": "5e85432034ca566cbecaee852798ebc129018a0df8e48132f10659542969c6a1"
+      "hash": "sha256:acdc6a5d573a0a13babfd4fd64ed54ecfeea2eb3a825b73ed0dd20f11d608b96",
+      "name": "schemas_semantiar_ontolex_v2_0_schema_json",
+      "path": "schemas/semantiar_ontolex_v2_0.schema.json"
     },
     {
-      "name": "version_manifest.json",
-      "path": "version_manifest.json",
+      "bytes": 21393,
+      "format": "py",
+      "hash": "sha256:353605dabc01936a060c9f708cf0004f31a4517af193c1db1c38debdf7eb538a",
+      "name": "scripts_reconstruir_local_snomed_ar_py",
+      "path": "scripts/reconstruir_local_snomed_ar.py"
+    },
+    {
+      "bytes": 37900,
       "format": "json",
-      "bytes": 2230,
-      "hash": "720102183f41677af611e9d9c6a1e632450c2383a4bbebc62f0041bae54b5d94"
+      "hash": "sha256:5d381f836f663406c1d3dd33bf7f4f6f00b772e0c70c897b72a872def501fb0c",
+      "name": "semantiar_ontolex_v2_0_codigos_alternativos_json",
+      "path": "semantiar_ontolex_v2_0_codigos_alternativos.json"
+    },
+    {
+      "bytes": 786234,
+      "format": "csv",
+      "hash": "sha256:2be9938d1b717a526fa5d9db54b91235bc4b6a708b71b2d4ed623ee281bc82eb",
+      "name": "semantiar_ontolex_v2_0_diccionario_csv",
+      "path": "semantiar_ontolex_v2_0_diccionario.csv"
+    },
+    {
+      "bytes": 3154061,
+      "format": "json",
+      "hash": "sha256:f970020916a6a2966b91044c8712e179963c6bd87e452f76134d82715208277b",
+      "name": "semantiar_ontolex_v2_0_diccionario_json",
+      "path": "semantiar_ontolex_v2_0_diccionario.json"
+    },
+    {
+      "bytes": 1098070,
+      "format": "json",
+      "hash": "sha256:f29c1a047dc11d1fbf714486f48a59b7008949c484f52b9a5ff5678bfb9c3b13",
+      "name": "semantiar_ontolex_v2_0_indice_consulta_json",
+      "path": "semantiar_ontolex_v2_0_indice_consulta.json"
+    },
+    {
+      "bytes": 4315239,
+      "format": "json",
+      "hash": "sha256:50d0f71d08780ebb2cfeca3b4ed349fede544df979f44f3b101ce63c32c6e1de",
+      "name": "semantiar_ontolex_v2_0_reglas_operativas_json",
+      "path": "semantiar_ontolex_v2_0_reglas_operativas.json"
+    },
+    {
+      "bytes": 10813,
+      "format": "json",
+      "hash": "sha256:31a17c2780fcb69c10eb2b1dcef9d2bdb27428dd538489da8076f6da16dc4696",
+      "name": "version_manifest_json",
+      "path": "version_manifest.json"
     }
-  ]
+  ],
+  "title": "Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr) (uso local)",
+  "version": "2.0.0"
 }

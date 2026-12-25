@@ -1,20 +1,9 @@
-# Política de privacidad, seguridad y verificación — Onto-Lex v1.9
+# Política de privacidad y alcance de verificación — Onto-Lex 2.0.0
 
-## 1. Ausencia verificada de datos clínicos
+## 1. Alcance del escaneo realizado
+- Se realizó un escaneo automatizado más una revisión semántica dirigida de campos de texto libre, archivos de datos, estándares y contenido embebido del portal web (`index.html`).
+- Resultado observado: `0` fragmentos de evoluciones clínicas, `0` documentos de identidad, `0` historias clínicas, `0` correos electrónicos, `0` credenciales, `0` rutas locales de usuario, `0` referencias numeradas a fragmentos y `0` fechas calendario de minería.
+- Se retiraron las notas editoriales internas (`2.507` entradas) y los registros internos de procedencia de pistas (`2.138` diccionarios).
 
-- Este paquete distribuye **exclusivamente conocimiento terminológico y editorial**: abreviaturas, formas breves, variantes ortográficas, expansiones canónicas, pistas léxicas contextuales, identificadores SNOMED CT® y metadatos estructurales.
-- Contiene **0 fragmentos de evoluciones médicas**, **0 textos narrativos de historias clínicas**, **0 datos identificables de pacientes** y **0 frecuencias individuales de cohortes privadas o reservadas**.
-- Las secuencias breves incluidas en la pestaña interactiva de prueba de `index.html` son listas sintéticas neutras de siglas para verificar expresiones regulares en el navegador, sin datos de pacientes.
-
-## 2. Ausencia verificada de claves, credenciales y rutas locales
-
-- El paquete fue auditado de forma automatizada antes de su empaquetado para garantizar:
-  - **0 archivos de entorno o credenciales** (`.env`, `.key`, `.pem`, `.p12`, `.sqlite`, `.db`, `.dump`, `.sql`).
-  - **0 claves de API, tokens de acceso, contraseñas o cadenas de conexión** a bases de datos.
-  - **0 rutas locales del equipo de desarrollo** y **0 referencias a carpetas privadas o cohortes ciegas**.
-- Se incluye un archivo `.gitignore` preventivo para evitar incorporar accidentalmente archivos de configuración locales o secretos en futuras actualizaciones del repositorio.
-
-## 3. Licencia dual
-
-- **Materiales propios de SemantIAr (UNLP):** distribuidos bajo **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**.
-- **SNOMED CT®:** marca registrada de SNOMED International. Los códigos y términos preferidos de SNOMED CT® Edición Argentina (`20260520`) se incluyen únicamente con fines de interoperabilidad terminológica, docencia e investigación científica reproducible.
+## 2. Límite honesto de esta verificación
+Un escaneo automatizado junto con una revisión semántica dirigida de campos de texto libre no permiten afirmar una garantía absoluta frente a toda forma posible de reidentificación indirecta. Los nombres y afiliaciones incluidos en `CITATION.cff`, `.zenodo.json`, `README.md` y `index.html` corresponden exclusivamente a los 32 autores confirmados, no a pacientes ni a profesionales extraídos del corpus.

@@ -1,153 +1,152 @@
 {
-  "title": "Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr / SNOMED CT AR 20260520)",
-  "version": "1.9",
-  "publication_date": "2026-12-22",
-  "upload_type": "dataset",
-  "description": "Publicación abierta de Onto-Lex versión 1.9 (1.9-cierre-formal-curado) del proyecto doctoral SemantIAr (Universidad Nacional de La Plata): 2554 entradas léxicas (2488 activas, 31 excluidas y 35 retiradas editorialmente), 6145 formas escritas y 2759 significados (0 en estado automático sin revisar; 1528 emitibles en 1109 conceptos SNOMED CT Edición Argentina 20260520 y 314 conceptos documentados fuera de alcance; 753 significados contextuales activos verificados). El paquete (28 archivos, fecha de cierre curado: 2026-12-13; actualización del portal interactivo: 2026-12-14) incluye portal estático offline (index.html), tabla CSV compatible con el portal, diccionario completo por significado (CSV y JSON Schema Draft 2020-12), W3C OntoLex-Lemon + SKOS-XL + SHACL v1.9 (141.414 tripletas, 0 violaciones), HL7 FHIR R4, candidato RF2 es-AR, grafos GraphML/Cytoscape, CHECKSUMS.sha256 y documentación metodológica y de privacidad sin datos clínicos ni credenciales. Repositorio fuente: https://github.com/manwithbarba/Onto-Lex-SemantIAr · Portal interactivo: https://manwithbarba.github.io/Onto-Lex-SemantIAr/",
+  "access_right": "open",
   "creators": [
     {
-      "name": "Sánchez Viamonte, Julián",
       "affiliation": "Universidad Nacional de La Plata — Proyecto SemantIAr",
+      "name": "Sánchez Viamonte, Julián",
       "orcid": "0000-0003-2000-0545"
     },
     {
-      "name": "López Osornio, Alejandro",
-      "affiliation": "Especialista SNOMED CT"
+      "affiliation": "Especialista SNOMED CT",
+      "name": "López Osornio, Alejandro"
     },
     {
-      "name": "Alaimo, Federico",
-      "affiliation": "HIGA San Martín de La Plata"
+      "affiliation": "HIGA San Martín de La Plata",
+      "name": "Alaimo, Federico"
     },
     {
-      "name": "Alfici, Hugo David",
-      "affiliation": "Hospital Madariaga, Posadas, Misiones"
+      "affiliation": "Hospital Madariaga, Posadas, Misiones",
+      "name": "Alfici, Hugo David"
     },
     {
-      "name": "Arce, Mariana Brenda",
-      "affiliation": "Médica"
+      "affiliation": "Médica",
+      "name": "Arce, Mariana Brenda"
     },
     {
-      "name": "Arcajo, Walter",
-      "affiliation": "Ministerio de Salud de Río Negro"
+      "affiliation": "Ministerio de Salud de Río Negro",
+      "name": "Arcajo, Walter"
     },
     {
-      "name": "Bocanegra, Maria Florencia",
-      "affiliation": "Mediline, Mendoza, Argentina"
+      "affiliation": "Mediline, Mendoza, Argentina",
+      "name": "Bocanegra, Maria Florencia"
     },
     {
-      "name": "Braun, Bárbara",
-      "affiliation": "Sanatorio de la Trinidad Palermo"
+      "affiliation": "Sanatorio de la Trinidad Palermo",
+      "name": "Braun, Bárbara"
     },
     {
-      "name": "Carral, Pilar",
-      "affiliation": "Hospital Municipal de Agudos \"Dr. Leónidas Lucero\""
+      "affiliation": "Hospital Municipal de Agudos \"Dr. Leónidas Lucero\"",
+      "name": "Carral, Pilar"
     },
     {
-      "name": "Castelli, Juan Manuel",
-      "affiliation": "Instituto de Salud Comunitaria - Universidad Nacional de Hurlingham"
+      "affiliation": "Instituto de Salud Comunitaria - Universidad Nacional de Hurlingham",
+      "name": "Castelli, Juan Manuel"
     },
     {
-      "name": "Dominguez, Mariangeles",
-      "affiliation": "Médica, Hospital Durand"
+      "affiliation": "Médica, Hospital Durand",
+      "name": "Dominguez, Mariangeles"
     },
     {
-      "name": "Esains, Alan Joshua",
-      "affiliation": "Lic. en Nutrición, UNMdP"
+      "affiliation": "Lic. en Nutrición, UNMdP",
+      "name": "Esains, Alan Joshua"
     },
     {
-      "name": "Farré, Micaela",
-      "affiliation": "Médica, Universidad Barceló"
+      "affiliation": "Médica, Universidad Barceló",
+      "name": "Farré, Micaela"
     },
     {
-      "name": "Feldman, Carina",
-      "affiliation": "Médica, Sunchales"
+      "affiliation": "Médica, Sunchales",
+      "name": "Feldman, Carina"
     },
     {
-      "name": "Gómez, Daniela Soledad",
-      "affiliation": "Facultad de Medicina, UNC"
+      "affiliation": "Facultad de Medicina, UNC",
+      "name": "Gómez, Daniela Soledad"
     },
     {
-      "name": "Gonzalez, Francisco",
-      "affiliation": "Salud Digital de la PBA"
+      "affiliation": "Salud Digital de la PBA",
+      "name": "Gonzalez, Francisco"
     },
     {
-      "name": "Gonzalez, Rodrigo Martin",
-      "affiliation": "Médico, Hospital Paroissien"
+      "affiliation": "Médico, Hospital Paroissien",
+      "name": "Gonzalez, Rodrigo Martin"
     },
     {
-      "name": "Ilundain, María",
-      "affiliation": "Médica Intensivista, Uruguay"
+      "affiliation": "Médica Intensivista, Uruguay",
+      "name": "Ilundain, María"
     },
     {
-      "name": "Mariscal, Emiliano",
-      "affiliation": "Facultad de Medicina, UNMdP"
+      "affiliation": "Facultad de Medicina, UNMdP",
+      "name": "Mariscal, Emiliano"
     },
     {
-      "name": "Milone, María Caterina",
-      "affiliation": "Médica, Carrera de Medicina, Universidad Nacional de la Patagonia San Juan Bosco"
+      "affiliation": "Médica, Carrera de Medicina, Universidad Nacional de la Patagonia San Juan Bosco",
+      "name": "Milone, María Caterina"
     },
     {
-      "name": "Nafissi, Liliana",
-      "affiliation": "Farmacéutica, Dirección de Salud Digital, Mendoza"
+      "affiliation": "Farmacéutica, Dirección de Salud Digital, Mendoza",
+      "name": "Nafissi, Liliana"
     },
     {
-      "name": "Peña, María Elena",
-      "affiliation": "Sanatorio Güemes"
+      "affiliation": "Sanatorio Güemes",
+      "name": "Peña, María Elena"
     },
     {
-      "name": "Piazza, Emilce",
-      "affiliation": "Salud pública, PAMI"
+      "affiliation": "Salud pública, PAMI",
+      "name": "Piazza, Emilce"
     },
     {
-      "name": "Ortiz, Lucia",
-      "affiliation": "Especialista en Cardiología, Doctora en Ciencias Médicas, UNLP"
+      "affiliation": "Especialista en Cardiología, Doctora en Ciencias Médicas, UNLP",
+      "name": "Ortiz, Lucia"
     },
     {
-      "name": "Rey, Maria Soledad",
-      "affiliation": "Dirección Provincial de Gestión de la Información, Neuquén"
+      "affiliation": "Dirección Provincial de Gestión de la Información, Neuquén",
+      "name": "Rey, Maria Soledad"
     },
     {
-      "name": "Sanchez Thomas, Diego",
-      "affiliation": "Hospital Italiano de Buenos Aires"
+      "affiliation": "Hospital Italiano de Buenos Aires",
+      "name": "Sanchez Thomas, Diego"
     },
     {
-      "name": "Skramowskyj, Luisa A.",
-      "affiliation": "Clínica y Maternidad Suizo Argentina"
+      "affiliation": "Clínica y Maternidad Suizo Argentina",
+      "name": "Skramowskyj, Luisa A."
     },
     {
-      "name": "Stagnaro, Juan Pablo",
-      "affiliation": "Facultad de Ciencias Médicas, UNLP"
+      "affiliation": "Facultad de Ciencias Médicas, UNLP",
+      "name": "Stagnaro, Juan Pablo"
     },
     {
-      "name": "Stavile, Rodolfo Nicolas",
-      "affiliation": "HIGA San Martín de La Plata"
+      "affiliation": "HIGA San Martín de La Plata",
+      "name": "Stavile, Rodolfo Nicolas"
     },
     {
-      "name": "Toledo, María",
-      "affiliation": "OSSEG"
+      "affiliation": "OSSEG",
+      "name": "Toledo, María"
     },
     {
-      "name": "Vazquez Cerro, Rocio Milagros",
-      "affiliation": "FLENI Belgrano"
+      "affiliation": "FLENI Belgrano",
+      "name": "Vazquez Cerro, Rocio Milagros"
     },
     {
-      "name": "Bitler, Julieta",
-      "affiliation": "Dirección General de Información Sanitaria (DGSISAN) Gobierno de la Ciudad de Buenos Aires"
+      "affiliation": "Dirección General de Información Sanitaria (DGSISAN) Gobierno de la Ciudad de Buenos Aires",
+      "name": "Bitler, Julieta"
     }
   ],
-  "access_right": "open",
-  "license": "cc-by-4.0",
-  "language": "spa",
+  "description": "Distribución pública bajo CC BY-NC 4.0 del aporte léxico original de SemantIAr (32 creadores confirmados el 24 de diciembre de 2026 sobre la lista de Onto-Lex 1.9, 10.5281/zenodo.25538829). El uso de SNOMED CT Argentina 20260520 es únicamente de divulgación científica no comercial sujeto a las condiciones de SNOMED International y del Centro Nacional de Referencia; no se redistribuye bajo CC BY-NC 4.0. correspondiente a Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr): 2215 fichas canónicas (363 con más de una forma original registrada; 361 con más de una fila de origen agrupada), 2569 reglas operativas ordenadas (preservando pistas por sentido bajo claves opacas), grafo RDF OntoLex-Lemon / LIME (informe final del grupo comunitario del W3C, 10 de mayo de 2016; 86553 tripletas, 0 violaciones SHACL), CodeSystem HL7 FHIR R4 experimental, tabla preparatoria de 1016 propuestas de sinónimos y rutina de reconstrucción local. Excluye identificadores, términos preferidos codificados (542 etiquetas, 542 definiciones, 683 expansiones y 6 pistas de tipo fármaco/producto) y relaciones jerárquicas de SNOMED CT Argentina 20260520. En desarrollo (1.544 menciones), 660→664 exactas (IC 95 % [-0,13; +0,69] pp; no se demostró superioridad); Onto-Lex 1.9 (10.5281/zenodo.25538829) permanece como configuración primaria sellada de la tesis.",
   "keywords": [
     "Onto-Lex",
-    "SNOMED CT",
     "OntoLex-Lemon",
+    "SNOMED CT Argentina",
     "SHACL",
-    "HL7 FHIR",
+    "HL7 FHIR R4",
     "Clinical NLP",
     "Rioplatense Spanish",
-    "SemantIAr"
+    "SemantIAr",
+    "léxico clínico",
+    "español rioplatense"
   ],
+  "language": "spa",
+  "license": "cc-by-nc-4.0",
+  "publication_date": "2026-12-24",
   "related_identifiers": [
     {
       "identifier": "https://github.com/manwithbarba/Onto-Lex-SemantIAr",
@@ -160,6 +159,15 @@
       "relation": "isDocumentedBy",
       "resource_type": "dataset",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25538829",
+      "relation": "isNewVersionOf",
+      "resource_type": "dataset",
+      "scheme": "doi"
     }
-  ]
+  ],
+  "title": "Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr)",
+  "upload_type": "dataset",
+  "version": "2.0.0"
 }

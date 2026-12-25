@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "Si utiliza Onto-Lex v1.9 o sus artefactos OntoLex/FHIR/RF2/SHACL, cítelo como se indica."
-title: "Onto-Lex · Versión 1.9 — Léxico Clínico Rioplatense (SemantIAr / SNOMED CT AR 20260520)"
-version: "1.9"
-date-released: "2026-12-22"
-doi: "10.5281/zenodo.25538829"
+message: "Autoría de los 32 creadores confirmada el 2026-12-24 (continuidad de Onto-Lex 1.9, 10.5281/zenodo.25538829). Aporte original de SemantIAr bajo CC BY-NC 4.0; vínculos a SNOMED CT Argentina 20260520 con fines exclusivamente docentes y de investigación no comercial."
+title: "Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr)"
+version: "2.0.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25605162"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25538829"
-    description: "DOI de versión 1.9 en Zenodo"
+    value: "10.5281/zenodo.25605162"
+    description: "DOI de versión 2.0.0 en Zenodo (aporte propio CC BY-NC 4.0)"
   - type: doi
     value: "10.5281/zenodo.25538828"
     description: "DOI de concepto (todas las versiones) en Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25538829"
+    description: "DOI de versión 1.9 (configuración primaria sellada de la tesis)"
+url: "https://manwithbarba.github.io/Onto-Lex-SemantIAr/"
 authors:
   - family-names: "Sánchez Viamonte"
     given-names: "Julián"
@@ -110,15 +114,14 @@ authors:
     given-names: "Julieta"
     affiliation: "Dirección General de Información Sanitaria (DGSISAN) Gobierno de la Ciudad de Buenos Aires"
 type: dataset
-license: CC-BY-4.0
+license: "CC-BY-NC-4.0"
 repository-code: "https://github.com/manwithbarba/Onto-Lex-SemantIAr"
-url: "https://manwithbarba.github.io/Onto-Lex-SemantIAr/"
 keywords:
   - "Onto-Lex"
-  - "SNOMED CT"
   - "OntoLex-Lemon"
+  - "SNOMED CT Argentina"
   - "SHACL"
-  - "HL7 FHIR"
+  - "HL7 FHIR R4"
   - "Clinical NLP"
   - "Rioplatense Spanish"
   - "SemantIAr"

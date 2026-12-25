@@ -1,0 +1,5839 @@
+{
+  "compose": {
+    "include": [
+      {
+        "concept": [
+          {
+            "code": "sct-1003700002",
+            "display": "SOFA — evaluación mediante puntaje de la Escala de Falla Orgánica Secuencial"
+          },
+          {
+            "code": "sct-10071009",
+            "display": "ASLO — prueba para determinación de anticuerpos antiestreptoquinasa"
+          },
+          {
+            "code": "sct-1023001",
+            "display": "SA — apnea"
+          },
+          {
+            "code": "sct-102535000",
+            "display": "DLD — posición en decúbito lateral derecho"
+          },
+          {
+            "code": "sct-102536004",
+            "display": "DLI — posición en decúbito lateral izquierdo"
+          },
+          {
+            "code": "sct-102769001",
+            "display": "BLEE — beta lactamasa de amplio espectro"
+          },
+          {
+            "code": "sct-102846009",
+            "display": "STO — sedimento urinario"
+          },
+          {
+            "code": "sct-10312003",
+            "display": "PDN — producto con prednisona"
+          },
+          {
+            "code": "sct-103251002",
+            "display": "MEOI — motilidad ocular normal"
+          },
+          {
+            "code": "sct-103740001",
+            "display": "CPS — examen físico periódico"
+          },
+          {
+            "code": "sct-103744005",
+            "display": "PHP — administración de líquidos intravenosos"
+          },
+          {
+            "code": "sct-104133003",
+            "display": "VCM — determinación del volumen corpuscular medio"
+          },
+          {
+            "code": "sct-104157003",
+            "display": "BMC — microscopia óptica"
+          },
+          {
+            "code": "sct-104328008",
+            "display": "AAM — medición de anticuerpos antimitocondriales"
+          },
+          {
+            "code": "sct-104378005",
+            "display": "DPG — medición de anticuerpos IgG antigliadina"
+          },
+          {
+            "code": "sct-104485008",
+            "display": "Alb — medición de albúmina, suero"
+          },
+          {
+            "code": "sct-104613001",
+            "display": "CKMB — medición de creatinquinasa MB"
+          },
+          {
+            "code": "sct-104682002",
+            "display": "GIP — medición de polipéptido inhibidor gástrico"
+          },
+          {
+            "code": "sct-104686004",
+            "display": "HGT — medición de glucosa en sangre mediante tira reactiva"
+          },
+          {
+            "code": "sct-104780002",
+            "display": "LDL — medición de lípidos"
+          },
+          {
+            "code": "sct-104826000",
+            "display": "NADH — medición de nicotinamida adenina dinucleótido reducida (NADH) deshidrogenasa"
+          },
+          {
+            "code": "sct-104847001",
+            "display": "SO — medición de saturación de oxígeno"
+          },
+          {
+            "code": "sct-104957004",
+            "display": "TO — medición de testosterona"
+          },
+          {
+            "code": "sct-105000003",
+            "display": "TROP — medición de troponina"
+          },
+          {
+            "code": "sct-105010007",
+            "display": "URE — medición de urea"
+          },
+          {
+            "code": "sct-105011006",
+            "display": "BUN — medición de nitrógeno ureico en sangre"
+          },
+          {
+            "code": "sct-105029001",
+            "display": "D3 — medición de vitamina D3"
+          },
+          {
+            "code": "sct-10509002",
+            "display": "ba — bronquitis aguda"
+          },
+          {
+            "code": "sct-105327006",
+            "display": "SK — medición de estreptoquinasa"
+          },
+          {
+            "code": "sct-105371005",
+            "display": "SPECT — tomografía computarizada por emisión de fotón simple"
+          },
+          {
+            "code": "sct-105376000",
+            "display": "ETE — ecocardiografía transesofágica"
+          },
+          {
+            "code": "sct-105457003",
+            "display": "DC — donante cadavérico"
+          },
+          {
+            "code": "sct-106070007",
+            "display": "SIL — hallazgo durante la auscultación cardíaca"
+          },
+          {
+            "code": "sct-106146005",
+            "display": "ROT — hallazgo en los reflejos"
+          },
+          {
+            "code": "sct-10743008",
+            "display": "SCI — síndrome de colon irritable"
+          },
+          {
+            "code": "sct-108369006",
+            "display": "NM — neoplasia"
+          },
+          {
+            "code": "sct-108537001",
+            "display": "amlo — producto con amlodipino"
+          },
+          {
+            "code": "sct-108600003",
+            "display": "ATV — producto con atorvastatina"
+          },
+          {
+            "code": "sct-108632003",
+            "display": "FTC — producto con fluticasona"
+          },
+          {
+            "code": "sct-108665006",
+            "display": "IBP — producto que contiene inhibidor de la bomba de protones"
+          },
+          {
+            "code": "sct-109081006",
+            "display": "MTF — producto con metformina"
+          },
+          {
+            "code": "sct-109129008",
+            "display": "FKXL — producto con tacrólimus"
+          },
+          {
+            "code": "sct-109989006",
+            "display": "MM — mieloma múltiple"
+          },
+          {
+            "code": "sct-109992005",
+            "display": "pv — policitemia vera (clínica)"
+          },
+          {
+            "code": "sct-109995007",
+            "display": "mds — síndrome mielodisplásico (clínico)"
+          },
+          {
+            "code": "sct-1100881000168104",
+            "display": "NC — evaluación cognitiva"
+          },
+          {
+            "code": "sct-110467000",
+            "display": "PREQX — pruebas prequirúrgicas"
+          },
+          {
+            "code": "sct-111130009",
+            "display": "NORA — producto con noradrenalina"
+          },
+          {
+            "code": "sct-111138002",
+            "display": "DXT — producto con glucosa"
+          },
+          {
+            "code": "sct-111287006",
+            "display": "IT — insuficiencia de válvula tricúspide"
+          },
+          {
+            "code": "sct-111289009",
+            "display": "FAVP — fístula arteriovenosa de vasos pulmonares"
+          },
+          {
+            "code": "sct-111318005",
+            "display": "MAQ — malformación adenomatoide quística congénita del pulmón"
+          },
+          {
+            "code": "sct-111407006",
+            "display": "SHU — síndrome urémico hemolítico"
+          },
+          {
+            "code": "sct-111479008",
+            "display": "SCO — trastorno mental orgánico"
+          },
+          {
+            "code": "sct-111541001",
+            "display": "VPPB — vértigo posicional paroxístico benigno"
+          },
+          {
+            "code": "sct-1119368005",
+            "display": "VNC7V — administración de vacuna antineumocócica conjugada heptavalente"
+          },
+          {
+            "code": "sct-11214006",
+            "display": "RVO — reactivo"
+          },
+          {
+            "code": "sct-112283007",
+            "display": "E.coli — Escherichia coli"
+          },
+          {
+            "code": "sct-11246006",
+            "display": "FAI — posición frontoilíaca izquierda anterior"
+          },
+          {
+            "code": "sct-11274001",
+            "display": "LDH — medición de lactato deshidrogenasa"
+          },
+          {
+            "code": "sct-112802009",
+            "display": "CCV — procedimiento quirúrgico cardiovascular"
+          },
+          {
+            "code": "sct-113023007",
+            "display": "TV — examen vaginal"
+          },
+          {
+            "code": "sct-113076002",
+            "display": "PTG — prueba de tolerancia a la glucosa"
+          },
+          {
+            "code": "sct-113079009",
+            "display": "CLDL — medición del colesterol de las lipoproteínas de baja densidad"
+          },
+          {
+            "code": "sct-113083009",
+            "display": "PROL — medición de prolactina"
+          },
+          {
+            "code": "sct-113091000",
+            "display": "RM — resonancia magnética nuclear"
+          },
+          {
+            "code": "sct-113147002",
+            "display": "FTM — reflejo fotomotor"
+          },
+          {
+            "code": "sct-113257007",
+            "display": "APCV — estructura del aparato cardiovascular"
+          },
+          {
+            "code": "sct-113727004",
+            "display": "ERV — Enterococcus resistente a la vancomicina"
+          },
+          {
+            "code": "sct-11409005",
+            "display": "OIIA — posición occipitoilíaca izquierda anterior"
+          },
+          {
+            "code": "sct-1141824005",
+            "display": "C+ — defecación normal"
+          },
+          {
+            "code": "sct-11429006",
+            "display": "CONS — consulta"
+          },
+          {
+            "code": "sct-1145419005",
+            "display": "atorva — atorvastatina (como atorvastatina cálcica) 10 mg comprimido oral"
+          },
+          {
+            "code": "sct-11466000",
+            "display": "CS — operación cesárea"
+          },
+          {
+            "code": "sct-11483009",
+            "display": "RMV — defecto ventilatorio"
+          },
+          {
+            "code": "sct-1149092001",
+            "display": "VPP — ventilación con presión positiva en vía aérea"
+          },
+          {
+            "code": "sct-115329001",
+            "display": "MRSA — Staphylococcus aureus resistente a la meticilina"
+          },
+          {
+            "code": "sct-11554009",
+            "display": "ADD — aducción"
+          },
+          {
+            "code": "sct-1156420003",
+            "display": "TDCPR — tumor desmoplásico de células redondas pequeñas"
+          },
+          {
+            "code": "sct-1156736000",
+            "display": "EPO — producto con agonista de receptor de eritropoyetina"
+          },
+          {
+            "code": "sct-1157308000",
+            "display": "egc — edad gestacional fetal corregida en semanas y días"
+          },
+          {
+            "code": "sct-116032002",
+            "display": "RTU — resección transuretral de vías urinarias"
+          },
+          {
+            "code": "sct-116076009",
+            "display": "LVT — producto con levetiracetam"
+          },
+          {
+            "code": "sct-116142003",
+            "display": "AHAT — histerectomía radical"
+          },
+          {
+            "code": "sct-116143008",
+            "display": "HAT — histerectomía abdominal total"
+          },
+          {
+            "code": "sct-1163215007",
+            "display": "LPP — lesión por presión"
+          },
+          {
+            "code": "sct-116361007",
+            "display": "bvs — creación de una derivación venovenosa"
+          },
+          {
+            "code": "sct-116708001",
+            "display": "PMN — recuento de leucocitos polimorfonucleares"
+          },
+          {
+            "code": "sct-116805008",
+            "display": "IVIG — infusión intravenosa de inmunoglobulina sérica humana"
+          },
+          {
+            "code": "sct-116863004",
+            "display": "TGR — transfusión de eritrocitos"
+          },
+          {
+            "code": "sct-11687002",
+            "display": "gdm — diabetes mellitus gestacional"
+          },
+          {
+            "code": "sct-117010004",
+            "display": "UC — urocultivo"
+          },
+          {
+            "code": "sct-11713004",
+            "display": "H2O — agua"
+          },
+          {
+            "code": "sct-118002003",
+            "display": "TPO — medición de anticuerpos antitiroperoxidasa"
+          },
+          {
+            "code": "sct-118136006",
+            "display": "lt — recuento de linfocitos T"
+          },
+          {
+            "code": "sct-118287003",
+            "display": "TCT — neoplasia de células de transición"
+          },
+          {
+            "code": "sct-11836002",
+            "display": "PBE — peritonitis bacteriana primaria"
+          },
+          {
+            "code": "sct-118470002",
+            "display": "DCS — fijación esquelética interna"
+          },
+          {
+            "code": "sct-118586006",
+            "display": "REL — relación"
+          },
+          {
+            "code": "sct-118601006",
+            "display": "LNH — linfoma no-Hodgkin"
+          },
+          {
+            "code": "sct-1186745009",
+            "display": "VCV — ventilación asistida controlada con insuflación controlada por volumen"
+          },
+          {
+            "code": "sct-119266004",
+            "display": "COAG — coagulación"
+          },
+          {
+            "code": "sct-1197612007",
+            "display": "IMV — ventilación mandatoria intermitente"
+          },
+          {
+            "code": "sct-120041000119109",
+            "display": "FAARV — fibrilación auricular con respuesta ventricular rápida"
+          },
+          {
+            "code": "sct-121276004",
+            "display": "Ag — determinación de antígeno"
+          },
+          {
+            "code": "sct-1217136003",
+            "display": "CTCG — crisis epiléptica tónico-clónica"
+          },
+          {
+            "code": "sct-121868005",
+            "display": "CT — medición de colesterol total"
+          },
+          {
+            "code": "sct-122439002",
+            "display": "IL — medición de interleucinas"
+          },
+          {
+            "code": "sct-1231191007",
+            "display": "OVL — obstrucción de sistema de drenaje lagrimal"
+          },
+          {
+            "code": "sct-1231514008",
+            "display": "NPI — Inventario Neuropsiquiátrico"
+          },
+          {
+            "code": "sct-1237073006",
+            "display": "siu — sistema de liberación de fármaco intrauterino de liberación prolongada"
+          },
+          {
+            "code": "sct-123799005",
+            "display": "HTARV — hipertensión arterial vasculorrenal"
+          },
+          {
+            "code": "sct-124134002",
+            "display": "g6pd — deficiencia de glucosa - 6 - fosfato deshidrogenasa"
+          },
+          {
+            "code": "sct-12451000",
+            "display": "EXC — excavación de papila óptica"
+          },
+          {
+            "code": "sct-125677006",
+            "display": "FLIAR — familiar"
+          },
+          {
+            "code": "sct-12579009",
+            "display": "FMF — fiebre mediterránea familiar"
+          },
+          {
+            "code": "sct-1258985005",
+            "display": "ARM — ventilación mecánica invasiva"
+          },
+          {
+            "code": "sct-1258999009",
+            "display": "LME — lactancia materna exclusiva"
+          },
+          {
+            "code": "sct-1259025002",
+            "display": "cafo — oxigenoterapia nasal de alto flujo"
+          },
+          {
+            "code": "sct-1259864003",
+            "display": "PSV — ventilación con soporte de presión"
+          },
+          {
+            "code": "sct-126097006",
+            "display": "EE — etinilestradiol"
+          },
+          {
+            "code": "sct-126109000",
+            "display": "LV — levonorgestrel"
+          },
+          {
+            "code": "sct-126112002",
+            "display": "dmpa — acetato de medroxiprogesterona"
+          },
+          {
+            "code": "sct-126172005",
+            "display": "E2 — estradiol"
+          },
+          {
+            "code": "sct-1263452006",
+            "display": "MAC — procedimiento de anestesia y/o sedación"
+          },
+          {
+            "code": "sct-126729006",
+            "display": "MAT — microangiopatía trombótica"
+          },
+          {
+            "code": "sct-1268297002",
+            "display": "CUV — catéter umbilical venoso"
+          },
+          {
+            "code": "sct-1268322000",
+            "display": "AMEU — legrado uterino por aspiración"
+          },
+          {
+            "code": "sct-1269489004",
+            "display": "MDC — motivo de consulta"
+          },
+          {
+            "code": "sct-1269496002",
+            "display": "S/S — síntoma"
+          },
+          {
+            "code": "sct-126951006",
+            "display": "T.S.N.C — neoplasia del sistema nervioso central"
+          },
+          {
+            "code": "sct-127365008",
+            "display": "G2 — secundigesta"
+          },
+          {
+            "code": "sct-127797006",
+            "display": "IFI — procedimiento de inmunofluorescencia indirecta"
+          },
+          {
+            "code": "sct-128053003",
+            "display": "TVP — trombosis venosa profunda"
+          },
+          {
+            "code": "sct-128091003",
+            "display": "PTI — PTI (púrpura trombocitopénica inmunitaria) primaria"
+          },
+          {
+            "code": "sct-128462008",
+            "display": "MTS — neoplasia maligna metastásica"
+          },
+          {
+            "code": "sct-1284856004",
+            "display": "EVN — evaluación con Escala Numérica de Dolor"
+          },
+          {
+            "code": "sct-1285513008",
+            "display": "FML — agujero macular lamelar"
+          },
+          {
+            "code": "sct-12866006",
+            "display": "Neumo — administración de vacuna antineumocócica"
+          },
+          {
+            "code": "sct-1286877004",
+            "display": "CCR — neoplasia colorrectal maligna"
+          },
+          {
+            "code": "sct-1287742003",
+            "display": "RT — radioterapia"
+          },
+          {
+            "code": "sct-128803008",
+            "display": "BALT — linfoma de linfocitos B de la zona marginal"
+          },
+          {
+            "code": "sct-129001003",
+            "display": "AVDB — actividad diaria básica"
+          },
+          {
+            "code": "sct-129025006",
+            "display": "AVD — actividad de la vida diaria"
+          },
+          {
+            "code": "sct-129063003",
+            "display": "AVDI — actividad diaria instrumental"
+          },
+          {
+            "code": "sct-129289008",
+            "display": "DJE — drenaje (acción)"
+          },
+          {
+            "code": "sct-129505000",
+            "display": "H2O2 — agua oxigenada (15-O)"
+          },
+          {
+            "code": "sct-129671003",
+            "display": "ECHO — infección por echovirus humano"
+          },
+          {
+            "code": "sct-129721000119106",
+            "display": "IRAD — insuficiencia renal aguda en diálisis"
+          },
+          {
+            "code": "sct-1297276008",
+            "display": "lm — lactancia materna"
+          },
+          {
+            "code": "sct-13004001",
+            "display": "RSCR — proctosigmoidoscopia con fibroendoscopio rígido"
+          },
+          {
+            "code": "sct-1303805000",
+            "display": "TQT — construcción de traqueostomía"
+          },
+          {
+            "code": "sct-1303873006",
+            "display": "RCIUS — restricción selectiva del crecimiento intrauterino"
+          },
+          {
+            "code": "sct-13197004",
+            "display": "MAC — utiliza anticonceptivo"
+          },
+          {
+            "code": "sct-13200003",
+            "display": "PU — úlcera péptica"
+          },
+          {
+            "code": "sct-1338007",
+            "display": "bcc — carcinoma basocelular"
+          },
+          {
+            "code": "sct-133879001",
+            "display": "TEMP — control de la temperatura del paciente"
+          },
+          {
+            "code": "sct-133893008",
+            "display": "CNE — atención neurológica"
+          },
+          {
+            "code": "sct-1345049000",
+            "display": "RASS — evaluación con la Escala de Agitación y Sedación de Richmond"
+          },
+          {
+            "code": "sct-1345246000",
+            "display": "RUA — radiografía simple de sistema urinario"
+          },
+          {
+            "code": "sct-1351343009",
+            "display": "BIRADS — evaluación con Sistema de Datos e Informes de Imágenes Mamarias"
+          },
+          {
+            "code": "sct-135815002",
+            "display": "BEG — estado general de salud, bueno"
+          },
+          {
+            "code": "sct-135817005",
+            "display": "REG — estado general de salud, regular"
+          },
+          {
+            "code": "sct-135840009",
+            "display": "CTA — control de la tensión sanguínea"
+          },
+          {
+            "code": "sct-1359971008",
+            "display": "FACO — extracción de cristalino por facoemulsificación"
+          },
+          {
+            "code": "sct-1363018003",
+            "display": "DD — diagnóstico diferencial"
+          },
+          {
+            "code": "sct-1363030009",
+            "display": "AOSU — unidad de observación del centro de emergencia ambulatoria de institución hospitalaria"
+          },
+          {
+            "code": "sct-13645005",
+            "display": "COPD — enfermedad pulmonar obstructiva crónica"
+          },
+          {
+            "code": "sct-1371409000",
+            "display": "RNP — recién nacido prematuro de menos de 37 semanas de gestación completas"
+          },
+          {
+            "code": "sct-1388821009",
+            "display": "VGS — evaluación con Evaluación Global Subjetiva"
+          },
+          {
+            "code": "sct-13920009",
+            "display": "EPS — encefalopatía hepática"
+          },
+          {
+            "code": "sct-13965000",
+            "display": "Ac.Valproico — producto con ácido valproico"
+          },
+          {
+            "code": "sct-14089001",
+            "display": "RGR — recuento de eritrocitos"
+          },
+          {
+            "code": "sct-14598005",
+            "display": "B12 — medición de vitamina B12"
+          },
+          {
+            "code": "sct-14669001",
+            "display": "IRA — síndrome de insuficiencia renal aguda"
+          },
+          {
+            "code": "sct-14691000087105",
+            "display": "DMMII — ecografía Doppler de estructura vascular de ambos miembros inferiores"
+          },
+          {
+            "code": "sct-14740000",
+            "display": "TG — medición de triglicéridos"
+          },
+          {
+            "code": "sct-14788002",
+            "display": "ABA — antibiograma"
+          },
+          {
+            "code": "sct-1482004",
+            "display": "CHALA — quiste de la glándula de Meibomio"
+          },
+          {
+            "code": "sct-1488000",
+            "display": "PONV — náuseas y vómitos postoperatorios"
+          },
+          {
+            "code": "sct-14910006",
+            "display": "INSP — inspiración"
+          },
+          {
+            "code": "sct-150541000119104",
+            "display": "TFD — trastorno funcional del tracto gastrointestinal"
+          },
+          {
+            "code": "sct-15220000",
+            "display": "ANL — prueba de laboratorio"
+          },
+          {
+            "code": "sct-15635491000119102",
+            "display": "APEG — recién nacido grande para la edad gestacional"
+          },
+          {
+            "code": "sct-15663008",
+            "display": "PPOT — placenta previa oclusiva total"
+          },
+          {
+            "code": "sct-159661003",
+            "display": "GDIA — guardia"
+          },
+          {
+            "code": "sct-16047007",
+            "display": "BZD — producto con benzodiazepina"
+          },
+          {
+            "code": "sct-16076005",
+            "display": "TTO — prescripción"
+          },
+          {
+            "code": "sct-161615003",
+            "display": "AQX — antecedente de cirugía"
+          },
+          {
+            "code": "sct-161714006",
+            "display": "FPP — fecha probable de parto"
+          },
+          {
+            "code": "sct-162089003",
+            "display": "MF — materia fecal normal"
+          },
+          {
+            "code": "sct-162182005",
+            "display": "D+ — diuresis"
+          },
+          {
+            "code": "sct-16310003",
+            "display": "US — ecografía"
+          },
+          {
+            "code": "sct-16319561000119105",
+            "display": "OPG — radiografía panorámica"
+          },
+          {
+            "code": "sct-16434071000119108",
+            "display": "RCV — con riesgo de enfermedad cardiovascular"
+          },
+          {
+            "code": "sct-16488004",
+            "display": "lbto — informe de laboratorio"
+          },
+          {
+            "code": "sct-164961002",
+            "display": "pf — pruebas de función fisiológica"
+          },
+          {
+            "code": "sct-165041004",
+            "display": "VEF — volumen espiratorio forzado"
+          },
+          {
+            "code": "sct-165178003",
+            "display": "IQ — coeficiente intelectual"
+          },
+          {
+            "code": "sct-165197003",
+            "display": "DGC — evaluación diagnóstica"
+          },
+          {
+            "code": "sct-16541000221100",
+            "display": "Sol. F. — SOLUCION FISIOLOGICA"
+          },
+          {
+            "code": "sct-16550004",
+            "display": "FSR — flujo sanguíneo renal"
+          },
+          {
+            "code": "sct-165566005",
+            "display": "TCA — procedimiento de tiempo de coagulación activado"
+          },
+          {
+            "code": "sct-165813002",
+            "display": "c/hiv — prueba de detección de anticuerpos contra el virus de inmunodeficiencia humana"
+          },
+          {
+            "code": "sct-165815009",
+            "display": "HIV NR — VIH no detectado"
+          },
+          {
+            "code": "sct-165834009",
+            "display": "Toxo — prueba de toxoplasmosis"
+          },
+          {
+            "code": "sct-165891004",
+            "display": "ACA — medición sérica de anticuerpos anticardiolipina"
+          },
+          {
+            "code": "sct-16624005",
+            "display": "BR — bromuro"
+          },
+          {
+            "code": "sct-166832000",
+            "display": "CB — medición sérica de colesterol HDL"
+          },
+          {
+            "code": "sct-167181009",
+            "display": "clear creat — medición de depuración renal de creatinina"
+          },
+          {
+            "code": "sct-167217005",
+            "display": "EGO — examen de orina"
+          },
+          {
+            "code": "sct-16742006",
+            "display": "PCI — prueba de Coombs indirecta"
+          },
+          {
+            "code": "sct-168090003",
+            "display": "LAC — líquido amniótico límpido"
+          },
+          {
+            "code": "sct-168092006",
+            "display": "LAM — líquido amniótico meconial"
+          },
+          {
+            "code": "sct-16814004",
+            "display": "ENI — enfermedad infecciosa neumocócica"
+          },
+          {
+            "code": "sct-168537006",
+            "display": "RX — radiografía simple"
+          },
+          {
+            "code": "sct-168702005",
+            "display": "RXABD — radiografía simple de abdomen"
+          },
+          {
+            "code": "sct-16932000",
+            "display": "nv — náuseas y vómitos"
+          },
+          {
+            "code": "sct-169553002",
+            "display": "ISD — inserción de anticonceptivo subcutáneo"
+          },
+          {
+            "code": "sct-169573007",
+            "display": "G1 — atención prenatal de primigrávida"
+          },
+          {
+            "code": "sct-169741004",
+            "display": "PMLD — alimentado a pecho"
+          },
+          {
+            "code": "sct-170599006",
+            "display": "MAPA — control de la tensión arterial durante 24 hs"
+          },
+          {
+            "code": "sct-170668004",
+            "display": "GI — control de enfermedad gastrointestinal"
+          },
+          {
+            "code": "sct-171121004",
+            "display": "HIV — cribado para virus de inmunodeficiencia humana"
+          },
+          {
+            "code": "sct-171122006",
+            "display": "HBV — cribado para detección de Hepatitis B"
+          },
+          {
+            "code": "sct-171224000",
+            "display": "FRCV — factores de riesgo presentes en el momento del cribado de enfermedades cardíacas"
+          },
+          {
+            "code": "sct-17202005",
+            "display": "PEMAX — presión espiratoria máxima"
+          },
+          {
+            "code": "sct-174425003",
+            "display": "THO — trasplante de hígado ortotópico"
+          },
+          {
+            "code": "sct-17467004",
+            "display": "HCI — hipertrofia de los cornetes nasales"
+          },
+          {
+            "code": "sct-1759002",
+            "display": "VEN — evaluación del estado nutricional"
+          },
+          {
+            "code": "sct-175901007",
+            "display": "DVNR — trasplante renal de donante vivo"
+          },
+          {
+            "code": "sct-17621005",
+            "display": "NL — normal"
+          },
+          {
+            "code": "sct-176820000",
+            "display": "LEM — legrado del útero"
+          },
+          {
+            "code": "sct-1776003",
+            "display": "ATR — acidosis tubular renal"
+          },
+          {
+            "code": "sct-18027006",
+            "display": "TX H — trasplante de hígado"
+          },
+          {
+            "code": "sct-180325003",
+            "display": "CVE — cardioversión por corriente directa"
+          },
+          {
+            "code": "sct-182744004",
+            "display": "CEC — procedimiento de circulación extracorpórea"
+          },
+          {
+            "code": "sct-182750009",
+            "display": "UF — ultrafiltración"
+          },
+          {
+            "code": "sct-182764009",
+            "display": "TAO — terapia anticoagulante"
+          },
+          {
+            "code": "sct-182923009",
+            "display": "NPB — indicación de no administrar por vía oral"
+          },
+          {
+            "code": "sct-18311000119109",
+            "display": "IMD — hijo de madre diabética"
+          },
+          {
+            "code": "sct-18312004",
+            "display": "PFC — plasma fresco congelado"
+          },
+          {
+            "code": "sct-183665006",
+            "display": "d/c — alta hospitalaria"
+          },
+          {
+            "code": "sct-18504008",
+            "display": "SST — síndrome del shock tóxico"
+          },
+          {
+            "code": "sct-185498008",
+            "display": "OFT — servicio institucional de oftalmología"
+          },
+          {
+            "code": "sct-18629005",
+            "display": "ADM — administración de fármaco o medicamento"
+          },
+          {
+            "code": "sct-186431008",
+            "display": "CD — infección por Clostridioides difficile"
+          },
+          {
+            "code": "sct-187033005",
+            "display": "HCV — dosaje de virus de la hepatitis C"
+          },
+          {
+            "code": "sct-187192000",
+            "display": "TOXOPL — toxoplasmosis"
+          },
+          {
+            "code": "sct-189878003",
+            "display": "OSC — osteosarcoma"
+          },
+          {
+            "code": "sct-190687004",
+            "display": "FCU — fenilcetonuria"
+          },
+          {
+            "code": "sct-190905008",
+            "display": "FQ — fibrosis quística"
+          },
+          {
+            "code": "sct-191306005",
+            "display": "PSH — vasculitis por inmunoglobulina A"
+          },
+          {
+            "code": "sct-19133005",
+            "display": "nf — síndrome de neurofibromatosis"
+          },
+          {
+            "code": "sct-191736004",
+            "display": "OCD — trastorno obsesivo-compulsivo"
+          },
+          {
+            "code": "sct-193570009",
+            "display": "CATA — catarata"
+          },
+          {
+            "code": "sct-194287004",
+            "display": "OMAR — otitis media aguda recurrente"
+          },
+          {
+            "code": "sct-195069001",
+            "display": "TAP — taquicardia auricular paroxística"
+          },
+          {
+            "code": "sct-1951000175101",
+            "display": "INR/RIN — razón internacional normalizada"
+          },
+          {
+            "code": "sct-195111005",
+            "display": "ICD — insuficiencia cardíaca descompensada"
+          },
+          {
+            "code": "sct-195528001",
+            "display": "RFA — fiebre reumática aguda"
+          },
+          {
+            "code": "sct-195647007",
+            "display": "IRA — infección respiratoria aguda"
+          },
+          {
+            "code": "sct-195742007",
+            "display": "IRAB — infección aguda del aparato respiratorio inferior"
+          },
+          {
+            "code": "sct-19585003",
+            "display": "PO — estado posoperatorio"
+          },
+          {
+            "code": "sct-1963002",
+            "display": "HPN — hemoglobinuria paroxística nocturna"
+          },
+          {
+            "code": "sct-197284004",
+            "display": "HCA — hepatitis activa crónica"
+          },
+          {
+            "code": "sct-197441003",
+            "display": "CEP — colangitis esclerosante primaria"
+          },
+          {
+            "code": "sct-197811007",
+            "display": "RVU — reflujo vesicoureteral"
+          },
+          {
+            "code": "sct-198130006",
+            "display": "EPI — enfermedad inflamatoria pélvica en la mujer"
+          },
+          {
+            "code": "sct-199612005",
+            "display": "PEG — bebé pequeño para la edad gestacional"
+          },
+          {
+            "code": "sct-20010003",
+            "display": "TLP — trastorno limítrofe de la personalidad"
+          },
+          {
+            "code": "sct-203082005",
+            "display": "fm — fibromialgia"
+          },
+          {
+            "code": "sct-203467005",
+            "display": "QOS — quiste óseo solitario"
+          },
+          {
+            "code": "sct-203468000",
+            "display": "QOA — quiste óseo aneurismático"
+          },
+          {
+            "code": "sct-20401003",
+            "display": "c/ — con"
+          },
+          {
+            "code": "sct-204317008",
+            "display": "FOP — foramen oval persistente"
+          },
+          {
+            "code": "sct-20481000",
+            "display": "PX — determinación del pronóstico"
+          },
+          {
+            "code": "sct-204942005",
+            "display": "ARU — agenesia renal"
+          },
+          {
+            "code": "sct-20552003",
+            "display": "PPG — pletismografía"
+          },
+          {
+            "code": "sct-205681004",
+            "display": "DGA — disgenesia gonadal"
+          },
+          {
+            "code": "sct-205788004",
+            "display": "FAS — síndrome de alcoholismo fetal"
+          },
+          {
+            "code": "sct-206226005",
+            "display": "PBO — parálisis del plexo braquial por traumatismo obstétrico"
+          },
+          {
+            "code": "sct-206292002",
+            "display": "SALAM — síndrome de aspiración de meconio"
+          },
+          {
+            "code": "sct-20676001",
+            "display": "ds — dieta sódica"
+          },
+          {
+            "code": "sct-20716004",
+            "display": "FR — frecuencia respiratoria normal"
+          },
+          {
+            "code": "sct-21186006",
+            "display": "OMC — otitis media crónica"
+          },
+          {
+            "code": "sct-213257006",
+            "display": "MEG — estado de salud general malo"
+          },
+          {
+            "code": "sct-21454007",
+            "display": "HSA — hemorragia subaracnoidea intracraneal"
+          },
+          {
+            "code": "sct-21483005",
+            "display": "CNS — estructura del sistema nervioso central"
+          },
+          {
+            "code": "sct-216051000119102",
+            "display": "FVCI — filtro de vena cava inferior in situ"
+          },
+          {
+            "code": "sct-22033007",
+            "display": "RCIU — retardo del crecimiento fetal"
+          },
+          {
+            "code": "sct-22220005",
+            "display": "IOE — incontinencia de esfuerzo"
+          },
+          {
+            "code": "sct-22232009",
+            "display": "HTAL — hospital"
+          },
+          {
+            "code": "sct-22255007",
+            "display": "LEMP — leucoencefalopatía multifocal progresiva"
+          },
+          {
+            "code": "sct-2231000221105",
+            "display": "DV — vacuna con antígenos vivos atenuados de Morbilivirus del sarampión y virus de la Rubéola como únicos ingredientes"
+          },
+          {
+            "code": "sct-225102001",
+            "display": "SV — revisión de sonda vesical"
+          },
+          {
+            "code": "sct-225414002",
+            "display": "OBS — observación general"
+          },
+          {
+            "code": "sct-22569008",
+            "display": "gl — medición de glucosa en suero"
+          },
+          {
+            "code": "sct-225711009",
+            "display": "ASNF — recolección de aspirado nasofaríngeo"
+          },
+          {
+            "code": "sct-225761000",
+            "display": "SN — según necesidad"
+          },
+          {
+            "code": "sct-226029000",
+            "display": "ej — ejercicios"
+          },
+          {
+            "code": "sct-22644003",
+            "display": "LDL-C — medición de lipoproteínas de baja densidad"
+          },
+          {
+            "code": "sct-22714008",
+            "display": "TR — prueba de captura de antígenos"
+          },
+          {
+            "code": "sct-22803001",
+            "display": "BMV — función respiratoria normal"
+          },
+          {
+            "code": "sct-229559001",
+            "display": "TENS — terapia de electroestimulación nerviosa transcutánea"
+          },
+          {
+            "code": "sct-229797004",
+            "display": "X1 — una vez por día"
+          },
+          {
+            "code": "sct-229798009",
+            "display": "X3 — tres veces por día"
+          },
+          {
+            "code": "sct-229799001",
+            "display": "X2 — dos veces por día"
+          },
+          {
+            "code": "sct-229862008",
+            "display": "Jbe. — jarabe"
+          },
+          {
+            "code": "sct-229912004",
+            "display": "NE — alimentación enteral"
+          },
+          {
+            "code": "sct-229913009",
+            "display": "SOG — alimentación por sonda orogástrica"
+          },
+          {
+            "code": "sct-230114001",
+            "display": "NPC — alimentación por vía parenteral central"
+          },
+          {
+            "code": "sct-230115000",
+            "display": "NPP — nutrición parenteral periférica"
+          },
+          {
+            "code": "sct-230270009",
+            "display": "DLFT — demencia frontotemporal"
+          },
+          {
+            "code": "sct-230690007",
+            "display": "ACV — accidente cerebrovascular"
+          },
+          {
+            "code": "sct-230869001",
+            "display": "DVE — procedimiento de drenaje externo de ventrículo cerebral"
+          },
+          {
+            "code": "sct-231629008",
+            "display": "DCR — dacriocistorrinostomía"
+          },
+          {
+            "code": "sct-231734003",
+            "display": "TPL — trabeculoplastia"
+          },
+          {
+            "code": "sct-231903005",
+            "display": "KLS — queratoconjuntivitis límbica superior"
+          },
+          {
+            "code": "sct-232016005",
+            "display": "PVR — vitreorretinopatía proliferativa"
+          },
+          {
+            "code": "sct-232048009",
+            "display": "EMOVR — oclusión de rama venosa retiniana con edema macular"
+          },
+          {
+            "code": "sct-232122003",
+            "display": "DPAR — defecto pupilar aferente relativo"
+          },
+          {
+            "code": "sct-232209000",
+            "display": "IVN — obstrucción nasal"
+          },
+          {
+            "code": "sct-232554003",
+            "display": "CMEP — epiglotopexia"
+          },
+          {
+            "code": "sct-232674004",
+            "display": "IOT — intubación orotraqueal"
+          },
+          {
+            "code": "sct-232702005",
+            "display": "AT — succión orotraqueal"
+          },
+          {
+            "code": "sct-2331003",
+            "display": "HC — carbohidrato"
+          },
+          {
+            "code": "sct-233527006",
+            "display": "AVC — inserción de una vía venosa central"
+          },
+          {
+            "code": "sct-233562001",
+            "display": "IO — infusión intraósea"
+          },
+          {
+            "code": "sct-233573008",
+            "display": "ECMO — oxigenación por membrana extracorpórea"
+          },
+          {
+            "code": "sct-233575001",
+            "display": "HDI — hemodiálisis intermitente"
+          },
+          {
+            "code": "sct-233580005",
+            "display": "HDCVV — hemodiálisis venovenosa continua"
+          },
+          {
+            "code": "sct-233585000",
+            "display": "HFCVV — hemofiltración venovenosa continua"
+          },
+          {
+            "code": "sct-233586004",
+            "display": "HDF — hemodiafiltración"
+          },
+          {
+            "code": "sct-233604007",
+            "display": "pna — neumonía"
+          },
+          {
+            "code": "sct-233703007",
+            "display": "EPID — enfermedad pulmonar intersticial"
+          },
+          {
+            "code": "sct-233821000",
+            "display": "ARC — angina de pecho, nuevo inicio"
+          },
+          {
+            "code": "sct-233835003",
+            "display": "IAME — infarto agudo de miocardio diseminado"
+          },
+          {
+            "code": "sct-233850007",
+            "display": "EI — endocarditis infecciosa"
+          },
+          {
+            "code": "sct-233873004",
+            "display": "MCH — miocardiopatía hipertrófica"
+          },
+          {
+            "code": "sct-233896004",
+            "display": "TRIN — taquicardia por reentrada del nódulo auriculoventricular"
+          },
+          {
+            "code": "sct-233917008",
+            "display": "BAV — bloqueo auriculoventricular"
+          },
+          {
+            "code": "sct-233962007",
+            "display": "ICMI — isquemia crítica de miembros inferiores"
+          },
+          {
+            "code": "sct-233985008",
+            "display": "aaa — aneurisma de aorta abdominal"
+          },
+          {
+            "code": "sct-234141001",
+            "display": "MAV — malformación arteriovenosa congénita"
+          },
+          {
+            "code": "sct-234172002",
+            "display": "AESP — AESP - actividad eléctrica sin pulso"
+          },
+          {
+            "code": "sct-23426006",
+            "display": "EFR — medición de la función respiratoria"
+          },
+          {
+            "code": "sct-234326005",
+            "display": "BM — toma de muestras de médula ósea"
+          },
+          {
+            "code": "sct-234646005",
+            "display": "GVH — enfermedad de injerto versus huésped"
+          },
+          {
+            "code": "sct-235159007",
+            "display": "GEP — gastrostomía endoscópica percutánea"
+          },
+          {
+            "code": "sct-235595009",
+            "display": "RGE — enfermedad por reflujo gastroesofágico"
+          },
+          {
+            "code": "sct-235823004",
+            "display": "TMD — trastorno de la motilidad intestinal"
+          },
+          {
+            "code": "sct-235919008",
+            "display": "LIVE — cálculo de la vesícula biliar"
+          },
+          {
+            "code": "sct-235978006",
+            "display": "F.Q.P — fibrosis quística del páncreas"
+          },
+          {
+            "code": "sct-236392004",
+            "display": "GNRP — glomerulonefritis rápidamente progresiva"
+          },
+          {
+            "code": "sct-236403004",
+            "display": "GNEFS — glomerulosclerosis segmentaria focal"
+          },
+          {
+            "code": "sct-236407003",
+            "display": "GNIGA — nefropatía por IgA"
+          },
+          {
+            "code": "sct-236648008",
+            "display": "RAO — retención aguda de orina"
+          },
+          {
+            "code": "sct-237055002",
+            "display": "SOP — síndrome de poliquistosis ovárica"
+          },
+          {
+            "code": "sct-23719005",
+            "display": "BMT — trasplante de médula ósea"
+          },
+          {
+            "code": "sct-237313003",
+            "display": "PVDC — parto vaginal después de operación cesárea anterior"
+          },
+          {
+            "code": "sct-237602007",
+            "display": "SMA — síndrome metabólico X"
+          },
+          {
+            "code": "sct-237603002",
+            "display": "DNT — diabetes mellitus transitoria del recién nacido"
+          },
+          {
+            "code": "sct-237659007",
+            "display": "PPHP — pseudopseudohipoparatiroidismo"
+          },
+          {
+            "code": "sct-237751000",
+            "display": "HAC — hiperplasia suprarrenal congénita"
+          },
+          {
+            "code": "sct-237813007",
+            "display": "RCCD — retraso constitucional de crecimiento y pubertad"
+          },
+          {
+            "code": "sct-238149007",
+            "display": "SIRS — síndrome de respuesta inflamatoria sistémica"
+          },
+          {
+            "code": "sct-238318009",
+            "display": "DPCA — diálisis peritoneal ambulatoria continua"
+          },
+          {
+            "code": "sct-238319001",
+            "display": "DPCC — diálisis peritoneal cíclica continua"
+          },
+          {
+            "code": "sct-23835007",
+            "display": "ECT — terapia electroconvulsiva"
+          },
+          {
+            "code": "sct-23959001",
+            "display": "TIROG — tiroglobulina"
+          },
+          {
+            "code": "sct-240131006",
+            "display": "RM/RABDO — rabdomiólisis"
+          },
+          {
+            "code": "sct-240215009",
+            "display": "HDC — prolapso de disco intervertebral cervical"
+          },
+          {
+            "code": "sct-240530001",
+            "display": "VEB — enfermedad causada por el virus de Epstein-Barr"
+          },
+          {
+            "code": "sct-240532009",
+            "display": "VPH — infección por papilomavirus humano"
+          },
+          {
+            "code": "sct-240658000",
+            "display": "EDC — enfermedad de Chagas crónica"
+          },
+          {
+            "code": "sct-24095001",
+            "display": "PPOP — placenta previa oclusiva parcial"
+          },
+          {
+            "code": "sct-241149003",
+            "display": "VDG — deglución por videofluoroscopia"
+          },
+          {
+            "code": "sct-241372008",
+            "display": "FPR — determinación del flujo plasmático renal efectivo"
+          },
+          {
+            "code": "sct-241426008",
+            "display": "VEC — medición del volumen de líquido extracelular"
+          },
+          {
+            "code": "sct-241696005",
+            "display": "TIVA — anestesia total intravenosa"
+          },
+          {
+            "code": "sct-243142003",
+            "display": "BIPAP — apoyo de ventilación espontánea con presión dual"
+          },
+          {
+            "code": "sct-243155002",
+            "display": "VAFO — ventilación oscilatoria a alta frecuencia"
+          },
+          {
+            "code": "sct-243179000",
+            "display": "SB — sostén vital básico"
+          },
+          {
+            "code": "sct-243185007",
+            "display": "SVA — apoyo vital avanzado"
+          },
+          {
+            "code": "sct-243365003",
+            "display": "AFB — bacilo ácido-alcohol resistente"
+          },
+          {
+            "code": "sct-243964006",
+            "display": "FII — fosa ilíaca izquierda"
+          },
+          {
+            "code": "sct-24526004",
+            "display": "EII — enfermedad inflamatoria intestinal"
+          },
+          {
+            "code": "sct-24596005",
+            "display": "ORVR — oclusión de rama venosa retiniana"
+          },
+          {
+            "code": "sct-246450006",
+            "display": "PROG — progresión"
+          },
+          {
+            "code": "sct-246544003",
+            "display": "CPSG — crisis epiléptica focal con progresión a crisis tónico-clónica bilateral"
+          },
+          {
+            "code": "sct-246985000",
+            "display": "CAF — cámara anterior - hallazgo"
+          },
+          {
+            "code": "sct-24700007",
+            "display": "EM — esclerosis múltiple"
+          },
+          {
+            "code": "sct-247081001",
+            "display": "DPV — desprendimiento vítreo posterior"
+          },
+          {
+            "code": "sct-247158001",
+            "display": "DEPM — desprendimiento epitelial del pigmento macular"
+          },
+          {
+            "code": "sct-247663003",
+            "display": "OTE — orientado"
+          },
+          {
+            "code": "sct-248152002",
+            "display": "fem — mujer"
+          },
+          {
+            "code": "sct-248153007",
+            "display": "masc — varón"
+          },
+          {
+            "code": "sct-248241002",
+            "display": "SCG — escala de coma de Glasgow"
+          },
+          {
+            "code": "sct-248342006",
+            "display": "bcp — bajo peso"
+          },
+          {
+            "code": "sct-248358009",
+            "display": "P/T — peso para la talla"
+          },
+          {
+            "code": "sct-24851008",
+            "display": "ADN — ácido desoxirribonucleico"
+          },
+          {
+            "code": "sct-248539004",
+            "display": "PRGPA — problemas de familia"
+          },
+          {
+            "code": "sct-248968007",
+            "display": "RMH — hallazgo relacionado con el patrón del ciclo menstrual"
+          },
+          {
+            "code": "sct-249040004",
+            "display": "MF — actividad de los movimientos fetales"
+          },
+          {
+            "code": "sct-249043002",
+            "display": "ACF — frecuencia cardíaca fetal"
+          },
+          {
+            "code": "sct-249045009",
+            "display": "LCF — ruidos cardíacos fetales presentes"
+          },
+          {
+            "code": "sct-249504006",
+            "display": "EEG — eliminación de gases"
+          },
+          {
+            "code": "sct-249543005",
+            "display": "bdi — abdomen blando"
+          },
+          {
+            "code": "sct-24985005",
+            "display": "CVC — examen y evaluación del campo visual, amplia"
+          },
+          {
+            "code": "sct-249982003",
+            "display": "BCE — balance"
+          },
+          {
+            "code": "sct-250231008",
+            "display": "HCT — medición de hematócrito"
+          },
+          {
+            "code": "sct-250466007",
+            "display": "UFC — recuento de unidades formadoras de colonias"
+          },
+          {
+            "code": "sct-250537006",
+            "display": "DHP — histopatología - hallazgo"
+          },
+          {
+            "code": "sct-250546000",
+            "display": "PO2 — medición de la presión parcial de oxígeno en sangre"
+          },
+          {
+            "code": "sct-250553009",
+            "display": "STO2 — medición de saturación capilar de oxígeno"
+          },
+          {
+            "code": "sct-250554003",
+            "display": "SAT — medición de la saturación periférica de oxígeno"
+          },
+          {
+            "code": "sct-250556001",
+            "display": "CaO2 — medición de la concentración de oxígeno en sangre arterial"
+          },
+          {
+            "code": "sct-250559008",
+            "display": "CvO2 — medición de la concentración de oxígeno en sangre venosa"
+          },
+          {
+            "code": "sct-250564007",
+            "display": "pco2 — medición de presión parcial de dióxido de carbono en sangre"
+          },
+          {
+            "code": "sct-250570001",
+            "display": "EAB — evaluación del equilibrio ácido-base"
+          },
+          {
+            "code": "sct-250637003",
+            "display": "TGP — medición de ALAT en sangre"
+          },
+          {
+            "code": "sct-250641004",
+            "display": "TGO — medición de AST en suero"
+          },
+          {
+            "code": "sct-250668004",
+            "display": "T3 — medición de triyodotironina"
+          },
+          {
+            "code": "sct-250725006",
+            "display": "FENA — medición de la excreción fraccional de sodio"
+          },
+          {
+            "code": "sct-250750009",
+            "display": "prot/creat — medición del índice proteína/creatinina"
+          },
+          {
+            "code": "sct-250768007",
+            "display": "PPS — presión sistólica de la arteria pulmonar"
+          },
+          {
+            "code": "sct-250854009",
+            "display": "PEEP — presión positiva al final de la espiración"
+          },
+          {
+            "code": "sct-250874002",
+            "display": "VTC — volumen corriente ventilatorio"
+          },
+          {
+            "code": "sct-250908004",
+            "display": "FEVI — fracción de eyección del ventrículo izquierdo"
+          },
+          {
+            "code": "sct-251120003",
+            "display": "BIRI — bloqueo incompleto de la rama izquierda del haz de His"
+          },
+          {
+            "code": "sct-251123001",
+            "display": "BCRD — bloqueo completo de la rama derecha del haz de His"
+          },
+          {
+            "code": "sct-251124007",
+            "display": "BIRD — bloqueo incompleto de la rama derecha del haz de His"
+          },
+          {
+            "code": "sct-251150006",
+            "display": "RS — ritmo sinusal"
+          },
+          {
+            "code": "sct-251664007",
+            "display": "ov — ovulatorio"
+          },
+          {
+            "code": "sct-251677003",
+            "display": "du — actividad uterina"
+          },
+          {
+            "code": "sct-251856003",
+            "display": "BH — equilibrio hídrico"
+          },
+          {
+            "code": "sct-251890007",
+            "display": "A/A PO2 — diferencia de tensión alveoloarterial de oxígeno"
+          },
+          {
+            "code": "sct-252156002",
+            "display": "SOMF — detección selectiva de sangre oculta en materia fecal"
+          },
+          {
+            "code": "sct-252160004",
+            "display": "pge — prueba de embarazo convencional"
+          },
+          {
+            "code": "sct-252319002",
+            "display": "IHQ — ensayo inmunohistoquímico"
+          },
+          {
+            "code": "sct-252426003",
+            "display": "VTG — ventriculografía cardíaca"
+          },
+          {
+            "code": "sct-252470007",
+            "display": "CEC — prueba progresiva de esfuerzo en la cinta ergométrica"
+          },
+          {
+            "code": "sct-252589005",
+            "display": "ATAF — audiometría de alta frecuencia"
+          },
+          {
+            "code": "sct-252592009",
+            "display": "LOGO — logoaudiometría"
+          },
+          {
+            "code": "sct-252777006",
+            "display": "PEA — audiometría de respuesta eléctrica"
+          },
+          {
+            "code": "sct-252822006",
+            "display": "RFG — angiografía de retina con fluoresceína"
+          },
+          {
+            "code": "sct-252828005",
+            "display": "KMT — queratometría"
+          },
+          {
+            "code": "sct-252830007",
+            "display": "TOPO — topografía corneal"
+          },
+          {
+            "code": "sct-252895004",
+            "display": "UD — estudios urodinámicos"
+          },
+          {
+            "code": "sct-252908007",
+            "display": "F/V — gráfico de volumen de frecuencia urinaria"
+          },
+          {
+            "code": "sct-252948004",
+            "display": "NST — cardiotocografía preparto"
+          },
+          {
+            "code": "sct-252952004",
+            "display": "IODI — prueba de desarrollo infantil"
+          },
+          {
+            "code": "sct-25322007",
+            "display": "DIL — dilatación"
+          },
+          {
+            "code": "sct-253528005",
+            "display": "DAVD — displasia arritmogénica del ventrículo derecho"
+          },
+          {
+            "code": "sct-25390005",
+            "display": "FAC — fosfatasa ácida"
+          },
+          {
+            "code": "sct-254290004",
+            "display": "PTLD — trastorno linfoproliferativo posterior a trasplante"
+          },
+          {
+            "code": "sct-254632001",
+            "display": "SCLC — carcinoma de células pequeñas de pulmón"
+          },
+          {
+            "code": "sct-254637007",
+            "display": "NSCLC — cáncer pulmonar de células no microcíticas"
+          },
+          {
+            "code": "sct-254894004",
+            "display": "VAIN — neoplasia intraepitelial vaginal"
+          },
+          {
+            "code": "sct-254901000",
+            "display": "PIN — neoplasia intraepitelial prostática"
+          },
+          {
+            "code": "sct-255021005",
+            "display": "MMC — melanoma maligno de coroides"
+          },
+          {
+            "code": "sct-255260001",
+            "display": "SIG — siguiente"
+          },
+          {
+            "code": "sct-255481003",
+            "display": "CSI — cuadrante superior izquierdo"
+          },
+          {
+            "code": "sct-255509001",
+            "display": "GDE — grande"
+          },
+          {
+            "code": "sct-255536004",
+            "display": "ext — extensión"
+          },
+          {
+            "code": "sct-255551008",
+            "display": "POST — posterior"
+          },
+          {
+            "code": "sct-25579001",
+            "display": "PAO2 — medición de oxígeno, presión parcial, arterial"
+          },
+          {
+            "code": "sct-256395009",
+            "display": "UPLQ — plaquetas"
+          },
+          {
+            "code": "sct-257472005",
+            "display": "AVF — derivación aVF"
+          },
+          {
+            "code": "sct-257475007",
+            "display": "V1 — sitio de la derivación V1"
+          },
+          {
+            "code": "sct-257479001",
+            "display": "V5 — sitio de la derivación V5"
+          },
+          {
+            "code": "sct-257480003",
+            "display": "V6 — sitio de la derivación V6"
+          },
+          {
+            "code": "sct-258215001",
+            "display": "EI — estadio 1"
+          },
+          {
+            "code": "sct-258343008",
+            "display": "abdom — abdomen"
+          },
+          {
+            "code": "sct-258352004",
+            "display": "G2 — grado 2"
+          },
+          {
+            "code": "sct-258705008",
+            "display": "SEM — semana"
+          },
+          {
+            "code": "sct-258770004",
+            "display": "lt — litro"
+          },
+          {
+            "code": "sct-259038000",
+            "display": "SM — /semana"
+          },
+          {
+            "code": "sct-259319003",
+            "display": "LD — lactato deshidrogenasa"
+          },
+          {
+            "code": "sct-26036001",
+            "display": "OBST — obstrucción"
+          },
+          {
+            "code": "sct-260385009",
+            "display": "NEG — negativo"
+          },
+          {
+            "code": "sct-260452000",
+            "display": "DEC — decúbito"
+          },
+          {
+            "code": "sct-260864003",
+            "display": "FREC — frecuencia"
+          },
+          {
+            "code": "sct-26091008",
+            "display": "AST/GOT — aspartato aminotransferasa"
+          },
+          {
+            "code": "sct-261055001",
+            "display": "AV — arteriovenoso"
+          },
+          {
+            "code": "sct-26107004",
+            "display": "SOMA — estructura del sistema musculoesquelético"
+          },
+          {
+            "code": "sct-261074009",
+            "display": "ext — externo"
+          },
+          {
+            "code": "sct-26146002",
+            "display": "TGV — transposición completa de los grandes vasos"
+          },
+          {
+            "code": "sct-261904005",
+            "display": "LBT — laboratorio"
+          },
+          {
+            "code": "sct-262068006",
+            "display": "PREOP — preoperatorio"
+          },
+          {
+            "code": "sct-26212005",
+            "display": "RVA — reemplazo de válvula aórtica"
+          },
+          {
+            "code": "sct-26412008",
+            "display": "TET — tubo endotraqueal"
+          },
+          {
+            "code": "sct-264180000",
+            "display": "DER — en el lado derecho"
+          },
+          {
+            "code": "sct-264217000",
+            "display": "SUP — superior"
+          },
+          {
+            "code": "sct-264312008",
+            "display": "LIQ — líquido"
+          },
+          {
+            "code": "sct-265764009",
+            "display": "TRS — diálisis renal"
+          },
+          {
+            "code": "sct-26604007",
+            "display": "CBC — hemograma completo"
+          },
+          {
+            "code": "sct-266096002",
+            "display": "SAMR — infección por Staphylococcus aureus resistente a la meticilina"
+          },
+          {
+            "code": "sct-266108008",
+            "display": "EMPB — estomatitis vesicular enteroviral con exantema"
+          },
+          {
+            "code": "sct-266257000",
+            "display": "AIT — ataque isquémico transitorio"
+          },
+          {
+            "code": "sct-266569009",
+            "display": "HPB — hiperplasia prostática benigna"
+          },
+          {
+            "code": "sct-266717002",
+            "display": "HRT — terapia de reemplazo hormonal"
+          },
+          {
+            "code": "sct-267045008",
+            "display": "SGI — síntoma gastrointestinal"
+          },
+          {
+            "code": "sct-267064002",
+            "display": "RUV — retención de orina"
+          },
+          {
+            "code": "sct-267718000",
+            "display": "MRE — degeneración macular relacionada con la edad"
+          },
+          {
+            "code": "sct-26800000",
+            "display": "MDZ — producto con midazolam"
+          },
+          {
+            "code": "sct-268379003",
+            "display": "CVT — capacidad vital"
+          },
+          {
+            "code": "sct-268970009",
+            "display": "SNC — examen del sistema nervioso central"
+          },
+          {
+            "code": "sct-26929004",
+            "display": "EAM — enfermedad de Alzheimer"
+          },
+          {
+            "code": "sct-26958001",
+            "display": "LFT — grupo de pruebas de la función hepática"
+          },
+          {
+            "code": "sct-269826008",
+            "display": "ABO — agrupamiento sanguíneo ABO"
+          },
+          {
+            "code": "sct-27051004",
+            "display": "PH — medición de pH, arterial"
+          },
+          {
+            "code": "sct-270992008",
+            "display": "PT — medición de proteínas totales séricas"
+          },
+          {
+            "code": "sct-271062006",
+            "display": "GLU — medición de glucemia en ayunas"
+          },
+          {
+            "code": "sct-271238006",
+            "display": "CLO — medición sérica de cloruro"
+          },
+          {
+            "code": "sct-271271005",
+            "display": "AOU — niveles de ácidos orgánicos en orina"
+          },
+          {
+            "code": "sct-271285000",
+            "display": "Mg++ — medición de magnesio en sangre"
+          },
+          {
+            "code": "sct-271541003",
+            "display": "PTHI — medición sérica de hormona paratiroidea"
+          },
+          {
+            "code": "sct-271649006",
+            "display": "TAS — presión sistólica"
+          },
+          {
+            "code": "sct-271650006",
+            "display": "PAD — presión diastólica"
+          },
+          {
+            "code": "sct-271653008",
+            "display": "IY — ingurgitación venosa yugular"
+          },
+          {
+            "code": "sct-271660002",
+            "display": "R1R2 — ruidos cardíacos"
+          },
+          {
+            "code": "sct-271719001",
+            "display": "HTE — presión intracraneal aumentada"
+          },
+          {
+            "code": "sct-271727005",
+            "display": "pbnr — borde de la papila, nítido"
+          },
+          {
+            "code": "sct-272390001",
+            "display": "DIL — dilución"
+          },
+          {
+            "code": "sct-272729005",
+            "display": "D1 — derivación I"
+          },
+          {
+            "code": "sct-272730000",
+            "display": "D2 — derivación II"
+          },
+          {
+            "code": "sct-273717007",
+            "display": "IDDA-EA — perfil del estado del ánimo"
+          },
+          {
+            "code": "sct-27479000",
+            "display": "azt — producto con zidovudina"
+          },
+          {
+            "code": "sct-275155009",
+            "display": "PBR — biopsia renal por punción"
+          },
+          {
+            "code": "sct-275227003",
+            "display": "CRM — revascularización miocárdica"
+          },
+          {
+            "code": "sct-27624003",
+            "display": "ECNT — enfermedad crónica"
+          },
+          {
+            "code": "sct-276341003",
+            "display": "ex cv — examen cardiovascular"
+          },
+          {
+            "code": "sct-276382003",
+            "display": "rha++ — ruidos hidroaéreos aumentados"
+          },
+          {
+            "code": "sct-276383008",
+            "display": "RHA — ruidos hidroaéreos intermitentes"
+          },
+          {
+            "code": "sct-276536005",
+            "display": "SDRN — síndrome de insuficiencia respiratoria neonatal"
+          },
+          {
+            "code": "sct-276610007",
+            "display": "BPN — bajo peso al nacer"
+          },
+          {
+            "code": "sct-276712009",
+            "display": "AEG — peso normal al nacimiento"
+          },
+          {
+            "code": "sct-276772001",
+            "display": "PSVD — presión sistólica del ventrículo derecho"
+          },
+          {
+            "code": "sct-276864007",
+            "display": "Da-vO2 — diferencia arteriovenosa de oxígeno"
+          },
+          {
+            "code": "sct-276900001",
+            "display": "IRVS — índice de resistencia vascular sistémica"
+          },
+          {
+            "code": "sct-276901002",
+            "display": "RVP — resistencia vascular pulmonar"
+          },
+          {
+            "code": "sct-276902009",
+            "display": "IRVP — índice de resistencia vascular pulmonar"
+          },
+          {
+            "code": "sct-277455002",
+            "display": "R3 — tercer ruido cardíaco"
+          },
+          {
+            "code": "sct-277605001",
+            "display": "SLT — síndrome de lisis tumoral"
+          },
+          {
+            "code": "sct-277762005",
+            "display": "LP — punción lumbar"
+          },
+          {
+            "code": "sct-278149003",
+            "display": "A+ — grupo sanguíneo A Rh(D) positivo"
+          },
+          {
+            "code": "sct-27885002",
+            "display": "BAVC — bloqueo auriculoventricular completo"
+          },
+          {
+            "code": "sct-27888000",
+            "display": "ARN — ácido ribonucleico"
+          },
+          {
+            "code": "sct-27913002",
+            "display": "PIM — presión inspiratoria máxima"
+          },
+          {
+            "code": "sct-27925004",
+            "display": "NOD — nódulo"
+          },
+          {
+            "code": "sct-281036007",
+            "display": "CTROL — consulta de seguimiento"
+          },
+          {
+            "code": "sct-281239006",
+            "display": "CRA — asma aguda"
+          },
+          {
+            "code": "sct-281255004",
+            "display": "OID — obstrucción del intestino delgado"
+          },
+          {
+            "code": "sct-281575007",
+            "display": "hf — antecedentes sociales familiares"
+          },
+          {
+            "code": "sct-281688001",
+            "display": "dip — diámetro biparietal fetal"
+          },
+          {
+            "code": "sct-281789004",
+            "display": "ATB — tratamiento con antibióticos"
+          },
+          {
+            "code": "sct-28347008",
+            "display": "oe — estructura del oído externo"
+          },
+          {
+            "code": "sct-284029005",
+            "display": "VCAP — control de dióxido de carbono espirado"
+          },
+          {
+            "code": "sct-285636001",
+            "display": "CIN — neoplasia intraepitelial cervical"
+          },
+          {
+            "code": "sct-286549009",
+            "display": "XMIN — por minuto"
+          },
+          {
+            "code": "sct-287664005",
+            "display": "LTB — ligadura bilateral de trompas de Falopio"
+          },
+          {
+            "code": "sct-289259007",
+            "display": "PNPEE — parto por vía vaginal"
+          },
+          {
+            "code": "sct-289431008",
+            "display": "MAF — movimientos fetales, presentes"
+          },
+          {
+            "code": "sct-289437007",
+            "display": "FCF — hallazgo relacionado con la frecuencia cardíaca fetal"
+          },
+          {
+            "code": "sct-289438002",
+            "display": "AC+ — frecuencia cardíaca fetal, presente"
+          },
+          {
+            "code": "sct-28944009",
+            "display": "CMV — infección por Cytomegalovirus"
+          },
+          {
+            "code": "sct-289682002",
+            "display": "AU — hallazgo relacionado con la altura del útero grávido"
+          },
+          {
+            "code": "sct-289701001",
+            "display": "DU negativa — contracciones uterinas ausentes"
+          },
+          {
+            "code": "sct-289887006",
+            "display": "FUM — hallazgo relacionado con la frecuencia del período menstrual"
+          },
+          {
+            "code": "sct-29303009",
+            "display": "ECG — procedimiento electrocardiográfico"
+          },
+          {
+            "code": "sct-29453004",
+            "display": "YST — yeyunostomía"
+          },
+          {
+            "code": "sct-298059007",
+            "display": "FI — fecha de inicio"
+          },
+          {
+            "code": "sct-299732003",
+            "display": "PI — hallazgo relacionado con la presión intracraneal"
+          },
+          {
+            "code": "sct-30065008",
+            "display": "ADA — adenosina desaminasa"
+          },
+          {
+            "code": "sct-30088009",
+            "display": "HC — hemocultivo"
+          },
+          {
+            "code": "sct-301127006",
+            "display": "R1 — hallazgo relacionado con el primer ruido cardíaco"
+          },
+          {
+            "code": "sct-301128001",
+            "display": "R2 — hallazgo relacionado con el segundo ruido cardíaco"
+          },
+          {
+            "code": "sct-301132007",
+            "display": "2R — ruidos cardíacos normales"
+          },
+          {
+            "code": "sct-301141002",
+            "display": "PAP — hallazgo relacionado con la presión arterial pulmonar"
+          },
+          {
+            "code": "sct-301151001",
+            "display": "PP+ — pulso periférico presente"
+          },
+          {
+            "code": "sct-301272007",
+            "display": "BEAB — hallazgo relacionado con la auscultación torácica"
+          },
+          {
+            "code": "sct-301273002",
+            "display": "RRA — sonidos respiratorios anormales"
+          },
+          {
+            "code": "sct-301459008",
+            "display": "HDE — hemodinamicamente estable"
+          },
+          {
+            "code": "sct-301898006",
+            "display": "ASC — superficie corporal"
+          },
+          {
+            "code": "sct-301945007",
+            "display": "rp+ — reacción pupilar aferente a la luz, normal"
+          },
+          {
+            "code": "sct-30212006",
+            "display": "PSS — posición de Fowler"
+          },
+          {
+            "code": "sct-302497006",
+            "display": "HMD — hemodiálisis"
+          },
+          {
+            "code": "sct-30250000",
+            "display": "OEA — otitis externa aguda"
+          },
+          {
+            "code": "sct-30288003",
+            "display": "CIV — defecto del tabique interventricular"
+          },
+          {
+            "code": "sct-3030002",
+            "display": "ST — segmento ST"
+          },
+          {
+            "code": "sct-30315005",
+            "display": "ID — estructura del intestino delgado"
+          },
+          {
+            "code": "sct-30326004",
+            "display": "MR-PROANP — factor natriurético auricular"
+          },
+          {
+            "code": "sct-303588003",
+            "display": "PBH — biopsia por punción del hígado"
+          },
+          {
+            "code": "sct-304253006",
+            "display": "ONR — no reanimar"
+          },
+          {
+            "code": "sct-304494000",
+            "display": "TPR — control de temperatura, frecuencia del pulso y frecuencia respiratoria"
+          },
+          {
+            "code": "sct-304631003",
+            "display": "CEF — hallazgo relacionado con la posición de la cabeza"
+          },
+          {
+            "code": "sct-304711006",
+            "display": "BAI — escala de ansiedad de Beck"
+          },
+          {
+            "code": "sct-305353001",
+            "display": "UCIP — admisión a unidad de cuidados intensivos pediátricos"
+          },
+          {
+            "code": "sct-305897005",
+            "display": "OYT — visto por el servicio de ortopedia"
+          },
+          {
+            "code": "sct-30630007",
+            "display": "NEU — recuento de neutrófilos"
+          },
+          {
+            "code": "sct-30662005",
+            "display": "IF — inmunoanálisis fluorescente"
+          },
+          {
+            "code": "sct-30714006",
+            "display": "RTTE — resistente"
+          },
+          {
+            "code": "sct-307148002",
+            "display": "MIE — miércoles"
+          },
+          {
+            "code": "sct-307163004",
+            "display": "CEN — cena"
+          },
+          {
+            "code": "sct-307294006",
+            "display": "AP — antecedentes personales - hallazgo"
+          },
+          {
+            "code": "sct-307439001",
+            "display": "X4 — cuatro veces por día"
+          },
+          {
+            "code": "sct-30746006",
+            "display": "ADP — linfadenopatía"
+          },
+          {
+            "code": "sct-307808008",
+            "display": "TNP — pruebas neuropsicológicas"
+          },
+          {
+            "code": "sct-308116003",
+            "display": "antihta — tratamiento antihipertensivo"
+          },
+          {
+            "code": "sct-31003009",
+            "display": "FSH — medición de hormona foliculoestimulante"
+          },
+          {
+            "code": "sct-31087008",
+            "display": "amp — producto con ampicilina"
+          },
+          {
+            "code": "sct-3110003",
+            "display": "OMA — otitis media aguda"
+          },
+          {
+            "code": "sct-312468003",
+            "display": "K+ — medición de potasio en sangre"
+          },
+          {
+            "code": "sct-312469006",
+            "display": "NA — medición de sodio en sangre"
+          },
+          {
+            "code": "sct-312471006",
+            "display": "BIC — medición de bicarbonato en sangre"
+          },
+          {
+            "code": "sct-312472004",
+            "display": "Ca++ — medición de calcio en sangre"
+          },
+          {
+            "code": "sct-312681000",
+            "display": "DO — estudio de densidad ósea"
+          },
+          {
+            "code": "sct-3127006",
+            "display": "5FU — producto con fluorouracilo"
+          },
+          {
+            "code": "sct-312912001",
+            "display": "EMD — edema de mácula debida a diabetes mellitus"
+          },
+          {
+            "code": "sct-312965008",
+            "display": "LASIK — queratomileusis in situ asistida con láser"
+          },
+          {
+            "code": "sct-312974005",
+            "display": "RPMPT — ruptura prematura pretérmino de membranas"
+          },
+          {
+            "code": "sct-313092005",
+            "display": "MGT — tratamiento con energía electromagnética"
+          },
+          {
+            "code": "sct-313193002",
+            "display": "FEP — flujo pico (respiratorio)"
+          },
+          {
+            "code": "sct-313194008",
+            "display": "P75 — prueba de tolerancia a la sobrecarga de glucosa"
+          },
+          {
+            "code": "sct-313274005",
+            "display": "VSNF — obtención de muestra por hisopado para prueba de virus sincicial respiratorio"
+          },
+          {
+            "code": "sct-313394004",
+            "display": "DSA — medición de anticuerpos específicos"
+          },
+          {
+            "code": "sct-313441007",
+            "display": "TSH — medición del nivel plasmático de TSH"
+          },
+          {
+            "code": "sct-3135009",
+            "display": "oe — otitis externa"
+          },
+          {
+            "code": "sct-313539008",
+            "display": "AMBG — medición de anticuerpos anti - membrana basal glomerular"
+          },
+          {
+            "code": "sct-313660005",
+            "display": "CD4 — procedimiento de recuento absoluto de células CD4"
+          },
+          {
+            "code": "sct-31384009",
+            "display": "PM — polimiositis"
+          },
+          {
+            "code": "sct-31394004",
+            "display": "LMT — fototerapia"
+          },
+          {
+            "code": "sct-314635004",
+            "display": "C-RM — colangiopancreatografía por resonancia magnética"
+          },
+          {
+            "code": "sct-31477000",
+            "display": "OIIP — posición occipitoilíaca izquierda posterior"
+          },
+          {
+            "code": "sct-31527000",
+            "display": "NaCl — cloruro de sodio (24-Na)"
+          },
+          {
+            "code": "sct-315353005",
+            "display": "SCP — catarata subcapsular posterior"
+          },
+          {
+            "code": "sct-31542002",
+            "display": "CO2 — medición del contenido de dióxido de carbono"
+          },
+          {
+            "code": "sct-31574009",
+            "display": "SS — soplo sistólico"
+          },
+          {
+            "code": "sct-31610004",
+            "display": "EPIT — epitelio"
+          },
+          {
+            "code": "sct-31636006",
+            "display": "CAM — estructura de la cámara anterior del ojo"
+          },
+          {
+            "code": "sct-31651002",
+            "display": "IGA — medición de inmunoglobulina A"
+          },
+          {
+            "code": "sct-31709000",
+            "display": "ANCA — medición de anticuerpos citoplasmáticos antineutrofílicos"
+          },
+          {
+            "code": "sct-31712002",
+            "display": "CBP — colangitis biliar primaria"
+          },
+          {
+            "code": "sct-31722008",
+            "display": "TdP — taquicardia ventricular en entorchado"
+          },
+          {
+            "code": "sct-317317009",
+            "display": "PANTO — producto con pantoprazol"
+          },
+          {
+            "code": "sct-32097002",
+            "display": "ECN — enteritis necrótica"
+          },
+          {
+            "code": "sct-321391000221100",
+            "display": "PSP — psicopedagogía"
+          },
+          {
+            "code": "sct-321481000221109",
+            "display": "TCG — tocoginecología"
+          },
+          {
+            "code": "sct-32185000",
+            "display": "DL — posición en decúbito lateral"
+          },
+          {
+            "code": "sct-32265006",
+            "display": "IVP — pielografía intravenosa"
+          },
+          {
+            "code": "sct-325238000",
+            "display": "GLICA — producto con gliclazida"
+          },
+          {
+            "code": "sct-327768006",
+            "display": "SF — producto con cloruro de sodio para administración parenteral"
+          },
+          {
+            "code": "sct-334251007",
+            "display": "ASP — aparato"
+          },
+          {
+            "code": "sct-3352000",
+            "display": "PTH — medición de hormona paratiroidea"
+          },
+          {
+            "code": "sct-3359009",
+            "display": "RAG — reacción inmunitaria de tipo humoral"
+          },
+          {
+            "code": "sct-33747003",
+            "display": "glic — medición de glucosa en sangre"
+          },
+          {
+            "code": "sct-34338003",
+            "display": "A/O — ambos oídos"
+          },
+          {
+            "code": "sct-34431008",
+            "display": "AKR — fisioterapia respiratoria"
+          },
+          {
+            "code": "sct-34521000087103",
+            "display": "KPC — infección causada por Enterobacteriaceae productora de carbapenemasa"
+          },
+          {
+            "code": "sct-34608000",
+            "display": "GPT — medición de alanina aminotransferasa"
+          },
+          {
+            "code": "sct-346447007",
+            "display": "UPFC — plasma fresco congelado"
+          },
+          {
+            "code": "sct-346628003",
+            "display": "PTZ — producto con piperacilina y tazobactam"
+          },
+          {
+            "code": "sct-34957004",
+            "display": "AC — ácido"
+          },
+          {
+            "code": "sct-349854005",
+            "display": "ISRS — producto con inhibidor selectivo de la recaptación de serotonina"
+          },
+          {
+            "code": "sct-3527003",
+            "display": "Ab — medición de anticuerpos"
+          },
+          {
+            "code": "sct-35455006",
+            "display": "NTA — necrosis tubular aguda"
+          },
+          {
+            "code": "sct-356076006",
+            "display": "PEG — producto con macrogol"
+          },
+          {
+            "code": "sct-35650009",
+            "display": "PFT — grupo de pruebas tiroideas"
+          },
+          {
+            "code": "sct-35919005",
+            "display": "TEA — trastorno del espectro autista"
+          },
+          {
+            "code": "sct-359788000",
+            "display": "ANA — dosaje de AAN"
+          },
+          {
+            "code": "sct-359979000",
+            "display": "TIBC — medición de la capacidad fijadora de hierro total"
+          },
+          {
+            "code": "sct-359986008",
+            "display": "BT — bilirrubina, dosaje total"
+          },
+          {
+            "code": "sct-36083008",
+            "display": "ENS — síndrome de disfunción sinusal"
+          },
+          {
+            "code": "sct-361222003",
+            "display": "WM — histerectomía abdominal de Wertheim-Meigs"
+          },
+          {
+            "code": "sct-36171008",
+            "display": "GMN — glomerulonefritis"
+          },
+          {
+            "code": "sct-36184004",
+            "display": "ASAR — aneurisma de arteria renal"
+          },
+          {
+            "code": "sct-363106000",
+            "display": "RETV — remoción endoscópica del aparato urinario"
+          },
+          {
+            "code": "sct-363346000",
+            "display": "CA — neoplasia maligna"
+          },
+          {
+            "code": "sct-363528007",
+            "display": "SMX — sulfametoxazol"
+          },
+          {
+            "code": "sct-363783003",
+            "display": "RH — tipificación sanguínea Rh"
+          },
+          {
+            "code": "sct-363812007",
+            "display": "PC — perímetro cefálico"
+          },
+          {
+            "code": "sct-364075005",
+            "display": "FC — frecuencia cardíaca"
+          },
+          {
+            "code": "sct-364095004",
+            "display": "RC — ritmo del pulso"
+          },
+          {
+            "code": "sct-36421003",
+            "display": "DLCO — medición de la capacidad de difusión del monóxido de carbono"
+          },
+          {
+            "code": "sct-364255009",
+            "display": "TU — consistencia uterina"
+          },
+          {
+            "code": "sct-365411005",
+            "display": "PR — intervalo PR - hallazgo"
+          },
+          {
+            "code": "sct-365415001",
+            "display": "QRS — hallazgo relacionado con el complejo QRS del electrocardiograma"
+          },
+          {
+            "code": "sct-365448001",
+            "display": "apf — hallazgo relacionado con antecedentes personales y sociales"
+          },
+          {
+            "code": "sct-365764008",
+            "display": "euc — niveles de electrólito en orina - hallazgo"
+          },
+          {
+            "code": "sct-365967005",
+            "display": "OH — ingesta de alcohol - hallazgo"
+          },
+          {
+            "code": "sct-365982000",
+            "display": "TBQ — tabaquismo - hallazgo"
+          },
+          {
+            "code": "sct-366087001",
+            "display": "MOE — hallazgo relacionado con patrones de movimiento ocular"
+          },
+          {
+            "code": "sct-366193007",
+            "display": "FSVD — función del ventrículo derecho - hallazgo"
+          },
+          {
+            "code": "sct-366282004",
+            "display": "VU — volumen urinario - hallazgo"
+          },
+          {
+            "code": "sct-366323009",
+            "display": "EG — hallazgo relacionado con la duración de la gestación"
+          },
+          {
+            "code": "sct-367336001",
+            "display": "QT — quimioterapia"
+          },
+          {
+            "code": "sct-367649002",
+            "display": "MLE — membrana epirretiniana"
+          },
+          {
+            "code": "sct-36823005",
+            "display": "DPE — dieta normal"
+          },
+          {
+            "code": "sct-36925002",
+            "display": "BO — obstrucción de bronquio"
+          },
+          {
+            "code": "sct-370365005",
+            "display": "SSVI — sobrecarga de ventrículo izquierdo en electrocardiograma"
+          },
+          {
+            "code": "sct-370477004",
+            "display": "ROA — ruptura auricular"
+          },
+          {
+            "code": "sct-370992007",
+            "display": "DLP — dislipidemia"
+          },
+          {
+            "code": "sct-371067004",
+            "display": "SHP — síndrome hepatopulmonar"
+          },
+          {
+            "code": "sct-371238005",
+            "display": "GATIF — producto con gatifloxacino"
+          },
+          {
+            "code": "sct-3718001",
+            "display": "LEV — leche de vaca"
+          },
+          {
+            "code": "sct-371857005",
+            "display": "FSVI — función sistólica y movilidad de la pared del ventrículo izquierdo, normales"
+          },
+          {
+            "code": "sct-371907003",
+            "display": "CN — administración de oxígeno por cánula nasal"
+          },
+          {
+            "code": "sct-37254006",
+            "display": "mchc — determinación de la concentración de hemoglobina corpuscular media"
+          },
+          {
+            "code": "sct-372574004",
+            "display": "AZA — azatioprina"
+          },
+          {
+            "code": "sct-372584003",
+            "display": "DEXA — dexametasona"
+          },
+          {
+            "code": "sct-372658000",
+            "display": "ENL — enalapril"
+          },
+          {
+            "code": "sct-372665008",
+            "display": "AINE — agente antiinflamatorio no esteroide"
+          },
+          {
+            "code": "sct-372687004",
+            "display": "AMX — amoxicilina"
+          },
+          {
+            "code": "sct-372793000",
+            "display": "DTZ — diltiazem"
+          },
+          {
+            "code": "sct-373121007",
+            "display": "nt — prueba no realizada"
+          },
+          {
+            "code": "sct-373304005",
+            "display": "ccb — bloqueador de los canales de calcio"
+          },
+          {
+            "code": "sct-373377004",
+            "display": "GH2 — grado histológico moderadamente diferenciado - hallazgo"
+          },
+          {
+            "code": "sct-373677008",
+            "display": "PaCO2 — presión parcial de dióxido de carbono arterial - hallazgo"
+          },
+          {
+            "code": "sct-37372002",
+            "display": "HDA — hemorragia gastrointestinal superior"
+          },
+          {
+            "code": "sct-373887005",
+            "display": "NILM — negativo para lesión intraepitelial o cáncer"
+          },
+          {
+            "code": "sct-37411004",
+            "display": "TPA — activador del plasminógeno tisular"
+          },
+          {
+            "code": "sct-37476000",
+            "display": "PVY — presión venosa yugular"
+          },
+          {
+            "code": "sct-37731000119108",
+            "display": "HMU — hipermovilidad uretral"
+          },
+          {
+            "code": "sct-37760005",
+            "display": "HAI — bloqueo de la rama izquierda anterior del haz de His"
+          },
+          {
+            "code": "sct-37852002",
+            "display": "BI — bilirrubina de reacción indirecta"
+          },
+          {
+            "code": "sct-3829006",
+            "display": "Fe++ — hierro"
+          },
+          {
+            "code": "sct-38341003",
+            "display": "HTA — hipertensión arterial"
+          },
+          {
+            "code": "sct-385055001",
+            "display": "COMP — comprimido"
+          },
+          {
+            "code": "sct-385093006",
+            "display": "NAC — neumonía extrahospitalaria"
+          },
+          {
+            "code": "sct-385101003",
+            "display": "UNG — ungüento"
+          },
+          {
+            "code": "sct-385194003",
+            "display": "SUPP — supositorio"
+          },
+          {
+            "code": "sct-385342005",
+            "display": "DMO — densidad ósea - hallazgo"
+          },
+          {
+            "code": "sct-385465001",
+            "display": "CBM — concentración bactericida mínima - hallazgo"
+          },
+          {
+            "code": "sct-385466000",
+            "display": "CIM — concentración inhibitoria mínima - hallazgo"
+          },
+          {
+            "code": "sct-385757000",
+            "display": "AVP — atención de catéter venoso"
+          },
+          {
+            "code": "sct-385982006",
+            "display": "THB — higiene bronquial"
+          },
+          {
+            "code": "sct-386103008",
+            "display": "LR — litiasis renal"
+          },
+          {
+            "code": "sct-386127005",
+            "display": "FLA — fórmula láctea"
+          },
+          {
+            "code": "sct-386356001",
+            "display": "IM — administración de fármaco o medicamento por vía intramuscular"
+          },
+          {
+            "code": "sct-386394001",
+            "display": "IVE — atención de la interrupción del embarazo"
+          },
+          {
+            "code": "sct-386534000",
+            "display": "PA — presión arterial"
+          },
+          {
+            "code": "sct-386557006",
+            "display": "GCS — hallazgo relacionado con la escala de coma de Glasgow"
+          },
+          {
+            "code": "sct-386558001",
+            "display": "BHCG — gonadotrofina coriónica, medición de la subunidad beta"
+          },
+          {
+            "code": "sct-386619000",
+            "display": "ds — dieta hiposódica"
+          },
+          {
+            "code": "sct-386667005",
+            "display": "PIR — pupilas simétricas, reactivas a la luz y a la acomodación"
+          },
+          {
+            "code": "sct-386806002",
+            "display": "DC — cognición alterada"
+          },
+          {
+            "code": "sct-386975001",
+            "display": "FK — tacrólimus"
+          },
+          {
+            "code": "sct-387092000",
+            "display": "UR — urea"
+          },
+          {
+            "code": "sct-387179001",
+            "display": "TMP — trimetoprima"
+          },
+          {
+            "code": "sct-387222003",
+            "display": "CBZ — carbamazepina"
+          },
+          {
+            "code": "sct-387318005",
+            "display": "CDDP — cisplatino"
+          },
+          {
+            "code": "sct-387404004",
+            "display": "NTG — nitroglicerina"
+          },
+          {
+            "code": "sct-38742007",
+            "display": "OACR — oclusión de la arteria retiniana central"
+          },
+          {
+            "code": "sct-387467008",
+            "display": "CSA — ciclosporina"
+          },
+          {
+            "code": "sct-387506000",
+            "display": "ATL — atenolol"
+          },
+          {
+            "code": "sct-387672006",
+            "display": "CTG — cardiotocografía"
+          },
+          {
+            "code": "sct-387713003",
+            "display": "OP — procedimiento quirúrgico"
+          },
+          {
+            "code": "sct-387727008",
+            "display": "PPI — tratamiento de respiración con presión positiva intermitente"
+          },
+          {
+            "code": "sct-387922007",
+            "display": "men — neoplasia de glándula endocrina"
+          },
+          {
+            "code": "sct-390846000",
+            "display": "DPTA — administración de dosis de refuerzo de vacuna contra difteria, tétanos y tos ferina acelular"
+          },
+          {
+            "code": "sct-390951007",
+            "display": "GAA — glucemia en ayunas alterada"
+          },
+          {
+            "code": "sct-390965009",
+            "display": "RSV — determinación de nivel de virus sincicial respiratorio"
+          },
+          {
+            "code": "sct-391084000",
+            "display": "CAI — medición del nivel de calcio ionizado en suero"
+          },
+          {
+            "code": "sct-39179006",
+            "display": "DSD — trastorno de diferenciación sexual"
+          },
+          {
+            "code": "sct-392003006",
+            "display": "COLPO — colposcopia"
+          },
+          {
+            "code": "sct-392010000",
+            "display": "OCT — tomografía de coherencia óptica"
+          },
+          {
+            "code": "sct-392163005",
+            "display": "ANR — anillo neurorretiniano - hallazgo"
+          },
+          {
+            "code": "sct-3926003",
+            "display": "LACT — medición de ácido láctico"
+          },
+          {
+            "code": "sct-394584008",
+            "display": "GASTRO — gastroenterología"
+          },
+          {
+            "code": "sct-394610002",
+            "display": "NC — neurocirugía"
+          },
+          {
+            "code": "sct-394659003",
+            "display": "SCA — síndrome coronario agudo"
+          },
+          {
+            "code": "sct-394801008",
+            "display": "TYO — traumatología y ortopedia"
+          },
+          {
+            "code": "sct-395134004",
+            "display": "DHEAS — determinación de nivel de sulfato de dehidroepiandrosterona"
+          },
+          {
+            "code": "sct-395889004",
+            "display": "STK — estreptoquinasa"
+          },
+          {
+            "code": "sct-396275006",
+            "display": "OA — artrosis"
+          },
+          {
+            "code": "sct-396331005",
+            "display": "EC — enfermedad celíaca"
+          },
+          {
+            "code": "sct-396451008",
+            "display": "CP — tiempo de protrombina"
+          },
+          {
+            "code": "sct-396487001",
+            "display": "BGC — biopsia de ganglio linfático centinela"
+          },
+          {
+            "code": "sct-397397002",
+            "display": "BAL — broncoscopia y lavado broncoalveolar"
+          },
+          {
+            "code": "sct-397423009",
+            "display": "DPIT — derivación portosistémica intrahepática transyugular"
+          },
+          {
+            "code": "sct-39748002",
+            "display": "BD — medición de bilirrubina directa"
+          },
+          {
+            "code": "sct-397549002",
+            "display": "DGM — disfunción de glándula de Meibomio"
+          },
+          {
+            "code": "sct-397587005",
+            "display": "RAST — prueba radioalergosorbente"
+          },
+          {
+            "code": "sct-397757002",
+            "display": "HLA — fenotipificación de antígeno leucocítico humano"
+          },
+          {
+            "code": "sct-397798009",
+            "display": "CK — medición del nivel de creatincinasa"
+          },
+          {
+            "code": "sct-397827003",
+            "display": "GHD — deficiencia de somatotrofina"
+          },
+          {
+            "code": "sct-397836004",
+            "display": "HN — hora de nacimiento"
+          },
+          {
+            "code": "sct-398049005",
+            "display": "EMTC/ETCM — enfermedad vascular mixta del colágeno"
+          },
+          {
+            "code": "sct-398161000",
+            "display": "URPA — unidad de cuidados anestésicos posquirúrgicos"
+          },
+          {
+            "code": "sct-398185008",
+            "display": "PRM — problema con el sistema de administración de fármacos"
+          },
+          {
+            "code": "sct-398204001",
+            "display": "BIS — índice biespectral"
+          },
+          {
+            "code": "sct-398248006",
+            "display": "BLEFARO — reparación de párpado"
+          },
+          {
+            "code": "sct-398705004",
+            "display": "THC — cannabis"
+          },
+          {
+            "code": "sct-398731002",
+            "display": "TMS — producto con sulfametoxazol y trimetoprima"
+          },
+          {
+            "code": "sct-398786001",
+            "display": "AMS — producto con ampicilina y sulbactam"
+          },
+          {
+            "code": "sct-39889007",
+            "display": "OAD — posición occipitoilíaca derecha anterior"
+          },
+          {
+            "code": "sct-399054005",
+            "display": "XT — exotropía"
+          },
+          {
+            "code": "sct-399208008",
+            "display": "RxTx — radiografía simple de tórax"
+          },
+          {
+            "code": "sct-39972003",
+            "display": "Na+ — sodio"
+          },
+          {
+            "code": "sct-399933001",
+            "display": "VIN — neoplasia intraepitelial vulvar"
+          },
+          {
+            "code": "sct-400047006",
+            "display": "EVP — enfermedad vascular periférica"
+          },
+          {
+            "code": "sct-401221002",
+            "display": "ITB — determinación de índice de presión braquial/tobillo"
+          },
+          {
+            "code": "sct-401303003",
+            "display": "STEMI — infarto agudo de miocardio con elevación del segmento ST"
+          },
+          {
+            "code": "sct-401314000",
+            "display": "NSTEMI — infarto agudo de miocardio sin elevación del segmento ST"
+          },
+          {
+            "code": "sct-401531000221109",
+            "display": "EPI — medición del índice de filtración glomerular estimada"
+          },
+          {
+            "code": "sct-40168006",
+            "display": "EBV — virus herpes humano tipo 4"
+          },
+          {
+            "code": "sct-40226000",
+            "display": "DET — deterioro"
+          },
+          {
+            "code": "sct-40468003",
+            "display": "hav — hepatitis viral, tipo A"
+          },
+          {
+            "code": "sct-40541001",
+            "display": "EAP — edema agudo de pulmón"
+          },
+          {
+            "code": "sct-40556005",
+            "display": "DFH — producto con fenitoína"
+          },
+          {
+            "code": "sct-40617009",
+            "display": "VM — ventilación artificial"
+          },
+          {
+            "code": "sct-40648001",
+            "display": "FNT — producto con fentanilo"
+          },
+          {
+            "code": "sct-406506008",
+            "display": "TDH — trastorno de hiperactividad con déficit de atención"
+          },
+          {
+            "code": "sct-406575008",
+            "display": "EVR — infección causada por enterococo resistente a vancomicina"
+          },
+          {
+            "code": "sct-407059007",
+            "display": "BNP — péptido natriurético cerebral"
+          },
+          {
+            "code": "sct-40743001",
+            "display": "ACE — medición de enzima convertidora de angiotensina"
+          },
+          {
+            "code": "sct-407479009",
+            "display": "VANF — virus influenza A"
+          },
+          {
+            "code": "sct-408258008",
+            "display": "PROBNP — nivel plasmático de propéptido natriurético cerebral"
+          },
+          {
+            "code": "sct-408470005",
+            "display": "OB — obstetricia"
+          },
+          {
+            "code": "sct-408719002",
+            "display": "VTD — volumen cardíaco telediastólico"
+          },
+          {
+            "code": "sct-408755005",
+            "display": "cg — coriogonadotrofina"
+          },
+          {
+            "code": "sct-408815001",
+            "display": "TN — ecografía para translucidez nucal fetal"
+          },
+          {
+            "code": "sct-409137002",
+            "display": "SAM — sin alergia medicamentosa conocida"
+          },
+          {
+            "code": "sct-40930008",
+            "display": "Hipot — hipotiroidismo"
+          },
+          {
+            "code": "sct-40932000",
+            "display": "mh — administración de rutina de la medicación"
+          },
+          {
+            "code": "sct-409331009",
+            "display": "MMF — producto con ácido micofenólico"
+          },
+          {
+            "code": "sct-409378005",
+            "display": "ON — producto con óxido nítrico"
+          },
+          {
+            "code": "sct-40939009",
+            "display": "CA19-9 — medición de CA 19 - 9"
+          },
+          {
+            "code": "sct-409407003",
+            "display": "AAG — producto con inhibidor de la angiogénesis"
+          },
+          {
+            "code": "sct-40956001",
+            "display": "SGB — síndrome de Guillain-Barré"
+          },
+          {
+            "code": "sct-40969002",
+            "display": "PPRIS — pulso periférico normal"
+          },
+          {
+            "code": "sct-410006001",
+            "display": "TR — tacto rectal"
+          },
+          {
+            "code": "sct-410191000",
+            "display": "TAX — evaluación de la medición de temperatura"
+          },
+          {
+            "code": "sct-41040004",
+            "display": "SD — síndrome de trisomía 21 completa"
+          },
+          {
+            "code": "sct-410429000",
+            "display": "PCR — paro cardíaco"
+          },
+          {
+            "code": "sct-410453006",
+            "display": "OBI — oftalmoscopia indirecta binocular"
+          },
+          {
+            "code": "sct-410455004",
+            "display": "f de o — examen de fondo de ojo con lámpara de hendidura"
+          },
+          {
+            "code": "sct-410502007",
+            "display": "A.R.J — artritis idiopática juvenil"
+          },
+          {
+            "code": "sct-410673009",
+            "display": "rg — región"
+          },
+          {
+            "code": "sct-410681005",
+            "display": "RTO — recuento"
+          },
+          {
+            "code": "sct-410747005",
+            "display": "TCS — hallazgo relacionado con el tejido celular subcutáneo"
+          },
+          {
+            "code": "sct-411191007",
+            "display": "DES — stent liberador de medicación"
+          },
+          {
+            "code": "sct-4120002",
+            "display": "BQL — bronquiolitis"
+          },
+          {
+            "code": "sct-412126005",
+            "display": "HCG — producto con gonadotrofina coriónica humana"
+          },
+          {
+            "code": "sct-412219004",
+            "display": "NPH — producto con insulina isófana"
+          },
+          {
+            "code": "sct-412989000",
+            "display": "AGCL — medición de ácidos grasos de cadena larga en suero"
+          },
+          {
+            "code": "sct-413153004",
+            "display": "MDPA — tensión arterial registrada por el paciente en su hogar"
+          },
+          {
+            "code": "sct-413347006",
+            "display": "ASA — hallazgo de la clasificación del estado físico de la Sociedad Estadounidense de Anestesistas"
+          },
+          {
+            "code": "sct-41339005",
+            "display": "ACTP — angioplastia transluminal percutánea de arteria coronaria con guía de diagnóstico por imágenes con contraste"
+          },
+          {
+            "code": "sct-413433006",
+            "display": "CTROL — control activo"
+          },
+          {
+            "code": "sct-41355003",
+            "display": "UV — radiación ultravioleta"
+          },
+          {
+            "code": "sct-413838009",
+            "display": "CIC — cardiopatía isquémica crónica"
+          },
+          {
+            "code": "sct-414033006",
+            "display": "SMR — trastorno del manguito rotador"
+          },
+          {
+            "code": "sct-414111007",
+            "display": "EIA — método de enzimoinmunoensayo"
+          },
+          {
+            "code": "sct-414341000",
+            "display": "ACG — arteritis de células gigantes"
+          },
+          {
+            "code": "sct-414545008",
+            "display": "CI — cardiopatía isquémica"
+          },
+          {
+            "code": "sct-414581006",
+            "display": "RFL — reflujo laringofaríngeo"
+          },
+          {
+            "code": "sct-414582004",
+            "display": "LASEK — Queratectomía Subepitelial Asistida con Láser"
+          },
+          {
+            "code": "sct-414667000",
+            "display": "MMC — mielomeningocele"
+          },
+          {
+            "code": "sct-415070008",
+            "display": "ATC — intervención coronaria percutánea"
+          },
+          {
+            "code": "sct-415105001",
+            "display": "DPNI — desprendimiento placentario"
+          },
+          {
+            "code": "sct-415125002",
+            "display": "PCP — neumonía por Pneumocystis jiroveci"
+          },
+          {
+            "code": "sct-415159003",
+            "display": "PGB — producto con pregabalina"
+          },
+          {
+            "code": "sct-415295002",
+            "display": "MCR — miocardiopatía restrictiva"
+          },
+          {
+            "code": "sct-415299008",
+            "display": "PBD — prueba de reversibilidad con broncodilatador"
+          },
+          {
+            "code": "sct-41545003",
+            "display": "EW — enfermedad de Whipple"
+          },
+          {
+            "code": "sct-41549009",
+            "display": "IECA — producto con inhibidor de la enzima convertidora de angiotensina"
+          },
+          {
+            "code": "sct-415796002",
+            "display": "UIBC — determinación de la capacidad no saturada de fijación del hierro"
+          },
+          {
+            "code": "sct-416089000",
+            "display": "INPHH — producto con insulina isófana humana"
+          },
+          {
+            "code": "sct-416234007",
+            "display": "TAAA — terapia antirretroviral altamente activa"
+          },
+          {
+            "code": "sct-41633001",
+            "display": "IOP — presión intraocular"
+          },
+          {
+            "code": "sct-416560009",
+            "display": "ESD — eritrosedimentación"
+          },
+          {
+            "code": "sct-41679006",
+            "display": "TORCH — síndrome de infección por toxoplasma, otras infecciones, rubéola, citomegalovirus y herpes simple"
+          },
+          {
+            "code": "sct-416838001",
+            "display": "ERS — determinación de la velocidad de eritrosedimentación"
+          },
+          {
+            "code": "sct-417324009",
+            "display": "VEGF — factor de crecimiento endotelial vascular"
+          },
+          {
+            "code": "sct-418268006",
+            "display": "BCG — producto con antígeno de bacilo de Calmette Guerin"
+          },
+          {
+            "code": "sct-418752001",
+            "display": "PCT — procalcitonina"
+          },
+          {
+            "code": "sct-418832007",
+            "display": "COCT — gammagrafía ósea de cuerpo entero"
+          },
+          {
+            "code": "sct-419045004",
+            "display": "LOC — pérdida de la consciencia"
+          },
+          {
+            "code": "sct-419416005",
+            "display": "CCG — angiografía de arteria coronaria con guía fluoroscópica con contraste"
+          },
+          {
+            "code": "sct-419473009",
+            "display": "c/ — cada"
+          },
+          {
+            "code": "sct-41960005",
+            "display": "IgE — medición de inmunoglobulina E"
+          },
+          {
+            "code": "sct-420155008",
+            "display": "clk — producto con cloruro de potasio"
+          },
+          {
+            "code": "sct-420225005",
+            "display": "UCG — cistouretrografía fluoroscópica con contraste"
+          },
+          {
+            "code": "sct-420422005",
+            "display": "CAD — cetoacidosis diabética"
+          },
+          {
+            "code": "sct-42059000",
+            "display": "DR — desprendimiento de retina"
+          },
+          {
+            "code": "sct-42082003",
+            "display": "VANCO — producto con vancomicina"
+          },
+          {
+            "code": "sct-42101009",
+            "display": "QPP — queratoplastia penetrante"
+          },
+          {
+            "code": "sct-421022008",
+            "display": "BUT — evaluación de la película lagrimal"
+          },
+          {
+            "code": "sct-422768004",
+            "display": "N/R — sin respuesta"
+          },
+          {
+            "code": "sct-423271002",
+            "display": "EBHGG — infección causada por Streptococcus del grupo G"
+          },
+          {
+            "code": "sct-42343007",
+            "display": "CHF — insuficiencia cardíaca congestiva"
+          },
+          {
+            "code": "sct-423827005",
+            "display": "END — endoscopia"
+          },
+          {
+            "code": "sct-423901009",
+            "display": "cod — código de identificación"
+          },
+          {
+            "code": "sct-424106006",
+            "display": "SITA — producto con sitagliptina"
+          },
+          {
+            "code": "sct-424285002",
+            "display": "IMI — producto con imipenem"
+          },
+          {
+            "code": "sct-42441008",
+            "display": "Ig — medición de inmunoglobulina"
+          },
+          {
+            "code": "sct-424411004",
+            "display": "PP — toma del pulso periférico"
+          },
+          {
+            "code": "sct-424525001",
+            "display": "CPN — atención prenatal"
+          },
+          {
+            "code": "sct-42457008",
+            "display": "VR — volumen residual"
+          },
+          {
+            "code": "sct-42513006",
+            "display": "KPS — queratitis punteada superficial"
+          },
+          {
+            "code": "sct-425196008",
+            "display": "PICC — colocación de catéter central de inserción periférica"
+          },
+          {
+            "code": "sct-42525009",
+            "display": "PTT — tiempo de tromboplastina parcial, activada"
+          },
+          {
+            "code": "sct-425333006",
+            "display": "SMP — trastorno mieloproliferativo"
+          },
+          {
+            "code": "sct-425464007",
+            "display": "NIH — neumonía hospitalaria"
+          },
+          {
+            "code": "sct-42550007",
+            "display": "CVU — cateterismo de la vena umbilical"
+          },
+          {
+            "code": "sct-426136000",
+            "display": "DGF — funcionamiento tardío de injerto renal"
+          },
+          {
+            "code": "sct-426216009",
+            "display": "MYF — micofenolato sódico"
+          },
+          {
+            "code": "sct-426224004",
+            "display": "OTEP — orientado en tiempo, espacio y persona"
+          },
+          {
+            "code": "sct-426329006",
+            "display": "FISH — hibridación in situ fluorescente"
+          },
+          {
+            "code": "sct-426749004",
+            "display": "FAC — fibrilación auricular crónica"
+          },
+          {
+            "code": "sct-427820006",
+            "display": "SUCC — hallazgo relacionado con la succión"
+          },
+          {
+            "code": "sct-42803009",
+            "display": "EMG — electromiografía"
+          },
+          {
+            "code": "sct-428255004",
+            "display": "NTI — nefritis tubulointersticial"
+          },
+          {
+            "code": "sct-428268007",
+            "display": "HED — hematoma epidural"
+          },
+          {
+            "code": "sct-428311008",
+            "display": "MNI — ventilación no invasiva"
+          },
+          {
+            "code": "sct-428698007",
+            "display": "EVE — everolimus"
+          },
+          {
+            "code": "sct-429098002",
+            "display": "TEV — tromboembolia venosa"
+          },
+          {
+            "code": "sct-429160000",
+            "display": "CF — capacidad funcional"
+          },
+          {
+            "code": "sct-429271009",
+            "display": "NAV — neumonía asociada con el uso de respirador"
+          },
+          {
+            "code": "sct-42950004",
+            "display": "FE — medición de hierro"
+          },
+          {
+            "code": "sct-431069006",
+            "display": "UGR — concentrado de eritrocitos"
+          },
+          {
+            "code": "sct-431109006",
+            "display": "AEVR — portador de enterococo resistente a la vancomicina"
+          },
+          {
+            "code": "sct-431231008",
+            "display": "RSA — rinosinusitis aguda"
+          },
+          {
+            "code": "sct-431266005",
+            "display": "HIP — hematoma intraparenquimatoso de cerebro"
+          },
+          {
+            "code": "sct-431267001",
+            "display": "ACLS — soporte vital cardíaco avanzado"
+          },
+          {
+            "code": "sct-431362005",
+            "display": "EHD — ecografía doppler de hígado y sistema porta"
+          },
+          {
+            "code": "sct-431729000",
+            "display": "DMSA — tomografía computarizada por emisión de fotón único de riñón con ácido dimercaptosuccínico"
+          },
+          {
+            "code": "sct-431938005",
+            "display": "VU — estructura de tracto urinario propiamente dicho"
+          },
+          {
+            "code": "sct-432043003",
+            "display": "ZT — zona de transformación de cuello uterino visible"
+          },
+          {
+            "code": "sct-432473000",
+            "display": "CFA — pellizcamiento femoroacetabular"
+          },
+          {
+            "code": "sct-432961000221107",
+            "display": "TMB — producto con trimebutina"
+          },
+          {
+            "code": "sct-433234005",
+            "display": "hbp — hiperplasia de próstata"
+          },
+          {
+            "code": "sct-433236007",
+            "display": "ETT — ecocardiograma transtorácico"
+          },
+          {
+            "code": "sct-43396009",
+            "display": "A1C — medición de hemoglobina A1c"
+          },
+          {
+            "code": "sct-43725001",
+            "display": "VAA — vía aérea artificial"
+          },
+          {
+            "code": "sct-437750002",
+            "display": "DEX — dexmedetomidina"
+          },
+          {
+            "code": "sct-4386001",
+            "display": "BCE — broncoespasmo"
+          },
+          {
+            "code": "sct-438950009",
+            "display": "MA — característica observable del medio ambiente"
+          },
+          {
+            "code": "sct-439351007",
+            "display": "ESPEC — especuloscopia"
+          },
+          {
+            "code": "sct-439470001",
+            "display": "FAV — fístula arteriovenosa"
+          },
+          {
+            "code": "sct-43953005",
+            "display": "NH3 — amoníaco"
+          },
+          {
+            "code": "sct-440084005",
+            "display": "KTV — evaluación de la suficiencia de la diálisis"
+          },
+          {
+            "code": "sct-44054006",
+            "display": "DM2 — diabetes mellitus tipo 2"
+          },
+          {
+            "code": "sct-440623000",
+            "display": "PAP — examen microscópico de extendido de Papanicolaou obtenido de cuello uterino"
+          },
+          {
+            "code": "sct-440685005",
+            "display": "INR — cálculo de la razón internacional normalizada"
+          },
+          {
+            "code": "sct-44088000",
+            "display": "SBGC — síndrome de bajo gasto cardíaco"
+          },
+          {
+            "code": "sct-441689006",
+            "display": "HB — medición de concentración de hemoglobina total"
+          },
+          {
+            "code": "sct-441799006",
+            "display": "IMRT — radioterapia de intensidad modulada"
+          },
+          {
+            "code": "sct-441829007",
+            "display": "RCG — evaluación del riesgo de enfermedad cardiovascular"
+          },
+          {
+            "code": "sct-442073005",
+            "display": "SAMS — infección causada por Staphylococcus aureus sensible a la meticilina"
+          },
+          {
+            "code": "sct-44219007",
+            "display": "PSX — pseudoexfoliación de cápsula del cristalino"
+          },
+          {
+            "code": "sct-442194005",
+            "display": "NAT — recuento de articulaciones tumefactas para evaluación de artritis reumatoide"
+          },
+          {
+            "code": "sct-44223004",
+            "display": "ROM — ruptura prematura de membranas"
+          },
+          {
+            "code": "sct-44236004",
+            "display": "RAW — determinación de la resistencia al flujo aéreo"
+          },
+          {
+            "code": "sct-442521001",
+            "display": "NAD — recuento de articulaciones con dolor a la palpación para evaluación de artritis reumatoide"
+          },
+          {
+            "code": "sct-442685003",
+            "display": "EHNA — esteatohepatitis asociada a disfunción metabólica"
+          },
+          {
+            "code": "sct-443351003",
+            "display": "HAQ — escala de evaluación de capacidad funcional"
+          },
+          {
+            "code": "sct-44345001",
+            "display": "ESWL — litotricia con onda de choque extracorpórea"
+          },
+          {
+            "code": "sct-44383000",
+            "display": "IC — derivación del paciente para interconsulta"
+          },
+          {
+            "code": "sct-444077007",
+            "display": "RT-PCR — análisis con técnica de reacción en cadena de la polimerasa de transcriptasa inversa"
+          },
+          {
+            "code": "sct-44441009",
+            "display": "RSCF — fibrosigmoidoscopia con fibroendoscopio flexible"
+          },
+          {
+            "code": "sct-444658006",
+            "display": "TVNS — taquicardia ventricular no sostenida"
+          },
+          {
+            "code": "sct-444954005",
+            "display": "RI — riñón izquierdo presente"
+          },
+          {
+            "code": "sct-445236007",
+            "display": "SCR — síndrome cardiorrenal"
+          },
+          {
+            "code": "sct-445627002",
+            "display": "NEWS — evaluación con sistema de puntaje de advertencia temprana para adultos"
+          },
+          {
+            "code": "sct-445649008",
+            "display": "PEWS — evaluación con el puntaje de advertencia temprana de Brighton para niños"
+          },
+          {
+            "code": "sct-446006001",
+            "display": "LOTCA — evaluación con utilización de las pruebas de evaluación cognitiva en terapia ocupacional de Loewenstein"
+          },
+          {
+            "code": "sct-446081009",
+            "display": "SIBO — síndrome de sobrecrecimiento bacteriano de intestino delgado"
+          },
+          {
+            "code": "sct-446184003",
+            "display": "EVA — evaluación con escala visual analógica"
+          },
+          {
+            "code": "sct-446682003",
+            "display": "PANDAS — trastorno neuropsiquiátrico pediátrico autoinmunitario asociado con infección estreptocócica"
+          },
+          {
+            "code": "sct-446765009",
+            "display": "IDB — evaluación con inventario de depresión de Beck"
+          },
+          {
+            "code": "sct-447788003",
+            "display": "ASPI — creación de anastomosis de arteria subclavia izquierda a arteria pulmonar izquierda"
+          },
+          {
+            "code": "sct-44785005",
+            "display": "GNCM — glomerulopatía con cambios mínimos"
+          },
+          {
+            "code": "sct-447958003",
+            "display": "ASPD — creación de anastomosis de arteria subclavia derecha a arteria pulmonar derecha"
+          },
+          {
+            "code": "sct-448765001",
+            "display": "DP — descenso de peso no intencional"
+          },
+          {
+            "code": "sct-449201002",
+            "display": "VATS — toracoscopia videoasistida"
+          },
+          {
+            "code": "sct-44991000119100",
+            "display": "SUA — sangrado uterino anormal"
+          },
+          {
+            "code": "sct-450742003",
+            "display": "NIHSS — evaluación con uso de la escala de accidente cerebrovascular de los Institutos Nacionales de Salud de Estados Unidos de Norteamérica"
+          },
+          {
+            "code": "sct-450918007",
+            "display": "RFL — rinofaringolaringoscopia"
+          },
+          {
+            "code": "sct-45227007",
+            "display": "ESHI — miocardiopatía obstructiva hipertrófica"
+          },
+          {
+            "code": "sct-45293001",
+            "display": "IGG — medición de inmunoglobulina G"
+          },
+          {
+            "code": "sct-45369008",
+            "display": "DI — diabetes insípida central"
+          },
+          {
+            "code": "sct-45460008",
+            "display": "TIU — transfusión intrauterina"
+          },
+          {
+            "code": "sct-45503006",
+            "display": "VU — ventrículo único"
+          },
+          {
+            "code": "sct-45595009",
+            "display": "COLELAP — colecistectomía laparoscópica"
+          },
+          {
+            "code": "sct-45764000",
+            "display": "IGM — medición de inmunoglobulina M"
+          },
+          {
+            "code": "sct-45896001",
+            "display": "AST — medición de aspartato aminotransferasa"
+          },
+          {
+            "code": "sct-459166009",
+            "display": "BCBA — embarazo gemelar bicoriónico, biamniótico"
+          },
+          {
+            "code": "sct-459168005",
+            "display": "MCBA — embarazo gemelar monocoriónico diamniótico"
+          },
+          {
+            "code": "sct-459171002",
+            "display": "MCMA — embarazo gemelar monocoriónico monoamniótico"
+          },
+          {
+            "code": "sct-45995003",
+            "display": "RET — recuento de reticulocitos"
+          },
+          {
+            "code": "sct-46085004",
+            "display": "TVCR — trombosis de vena retiniana"
+          },
+          {
+            "code": "sct-46109009",
+            "display": "ISE — isquemia subendocárdica"
+          },
+          {
+            "code": "sct-46123006",
+            "display": "ACD — producto con vitamina C"
+          },
+          {
+            "code": "sct-4613005",
+            "display": "RIA — radioinmunoensayo"
+          },
+          {
+            "code": "sct-46177005",
+            "display": "ERCT — insuficiencia renal en estadio terminal"
+          },
+          {
+            "code": "sct-46213005",
+            "display": "XII — duodécimo"
+          },
+          {
+            "code": "sct-463091000221103",
+            "display": "ANORO — ANORO ELLIPTA [UMECLIDINIO (COMO BROMURO) 62,5 MCG /dosis (55 mcg/disparo) + VILANTEROL (COMO TRIFENATATO) 25 MCG/dosis (22 mcg/disparo)] POLVO PARA INHALAR"
+          },
+          {
+            "code": "sct-46467001",
+            "display": "PUVA — fotoquimioterapia con psoralenos y rayos ultravioleta A"
+          },
+          {
+            "code": "sct-46511006",
+            "display": "CL- — medición de cloruro"
+          },
+          {
+            "code": "sct-46621007",
+            "display": "ATL — atelectasia"
+          },
+          {
+            "code": "sct-46635009",
+            "display": "DM1 — diabetes mellitus tipo 1"
+          },
+          {
+            "code": "sct-46724008",
+            "display": "NEM — neoplasia endocrina múltiple"
+          },
+          {
+            "code": "sct-46775006",
+            "display": "SDR — síndrome de distrés respiratorio neonatal"
+          },
+          {
+            "code": "sct-46973005",
+            "display": "TA — medir la presión arterial"
+          },
+          {
+            "code": "sct-47020004",
+            "display": "DVP — derivación ventriculoperitoneal"
+          },
+          {
+            "code": "sct-47079000",
+            "display": "ECO M — ecografía mamaria"
+          },
+          {
+            "code": "sct-471875005",
+            "display": "MCNC — miocardiopatía no compactada de miocardio ventricular"
+          },
+          {
+            "code": "sct-47295007",
+            "display": "EPM — agitación psicomotriz"
+          },
+          {
+            "code": "sct-47311000119103",
+            "display": "ECNE — encefalopatía estática"
+          },
+          {
+            "code": "sct-47340003",
+            "display": "PN — peso al nacer"
+          },
+          {
+            "code": "sct-47505003",
+            "display": "PTSD — trastorno por estrés postraumático"
+          },
+          {
+            "code": "sct-47545007",
+            "display": "CPAP — tratamiento de ventilación con presión positiva continua en la vía aérea"
+          },
+          {
+            "code": "sct-47758006",
+            "display": "HBS — medición del antígeno de superficie de la hepatitis B"
+          },
+          {
+            "code": "sct-4781000221109",
+            "display": "OEAS — otoemisiones acústicas"
+          },
+          {
+            "code": "sct-48194001",
+            "display": "HIE — hipertensión gestacional"
+          },
+          {
+            "code": "sct-4831000221103",
+            "display": "VDF — evaluación con video de la articulación del habla"
+          },
+          {
+            "code": "sct-48340000",
+            "display": "INCONT — incontinencia"
+          },
+          {
+            "code": "sct-48409008",
+            "display": "RSC — rales crepitantes"
+          },
+          {
+            "code": "sct-48440001",
+            "display": "GA — gota articular"
+          },
+          {
+            "code": "sct-4855003",
+            "display": "RD — retinopatía debida a diabetes mellitus"
+          },
+          {
+            "code": "sct-48635004",
+            "display": "AAF — biopsia con aguja fina"
+          },
+          {
+            "code": "sct-48723006",
+            "display": "SDT — hipogonadismo masculino"
+          },
+          {
+            "code": "sct-48745007",
+            "display": "WB — inmunotransferencia"
+          },
+          {
+            "code": "sct-48782003",
+            "display": "PE — parto normal"
+          },
+          {
+            "code": "sct-4903000",
+            "display": "PG — electroforesis de proteína sérica"
+          },
+          {
+            "code": "sct-49049000",
+            "display": "EP — enfermedad de Parkinson"
+          },
+          {
+            "code": "sct-49370004",
+            "display": "LAT — lateral"
+          },
+          {
+            "code": "sct-49401003",
+            "display": "BAM — procedimiento de aspiración de la médula ósea"
+          },
+          {
+            "code": "sct-49436004",
+            "display": "FA — fibrilación auricular"
+          },
+          {
+            "code": "sct-49466006",
+            "display": "ACTH — medición de hormona adenocorticotrófica"
+          },
+          {
+            "code": "sct-49601007",
+            "display": "ecv — trastorno del aparato cardiovascular"
+          },
+          {
+            "code": "sct-49823009",
+            "display": "OIN — oftalmoplejía internuclear"
+          },
+          {
+            "code": "sct-49944008",
+            "display": "aFP — alfafetoproteína"
+          },
+          {
+            "code": "sct-50352000",
+            "display": "C.O.F.A — compuesto de fósforo orgánico"
+          },
+          {
+            "code": "sct-50417007",
+            "display": "lrti — infección de vías respiratorias inferiores"
+          },
+          {
+            "code": "sct-50711007",
+            "display": "VHC — hepatitis viral tipo C"
+          },
+          {
+            "code": "sct-50834005",
+            "display": "CVF — capacidad vital forzada"
+          },
+          {
+            "code": "sct-51092000",
+            "display": "LLC — leucemia linfocítica crónica"
+          },
+          {
+            "code": "sct-51114001",
+            "display": "A/ART — estructura arterial"
+          },
+          {
+            "code": "sct-5113004",
+            "display": "T4L — medición de T4 libre"
+          },
+          {
+            "code": "sct-51178009",
+            "display": "SIDS — síndrome de muerte súbita del lactante"
+          },
+          {
+            "code": "sct-51292008",
+            "display": "SHR — síndrome hepatorrenal"
+          },
+          {
+            "code": "sct-51440002",
+            "display": "BILAT — bilateral"
+          },
+          {
+            "code": "sct-51601003",
+            "display": "VIII — octavo"
+          },
+          {
+            "code": "sct-51765001",
+            "display": "CO — monóxido de carbono"
+          },
+          {
+            "code": "sct-52019005",
+            "display": "re — rotación externa"
+          },
+          {
+            "code": "sct-52052004",
+            "display": "RHB — terapia de rehabilitación"
+          },
+          {
+            "code": "sct-52499004",
+            "display": "PAE — Pseudomonas aeruginosa"
+          },
+          {
+            "code": "sct-52501007",
+            "display": "WBC — leucocito"
+          },
+          {
+            "code": "sct-52612000",
+            "display": "lu — estructura de región lumbar de dorso"
+          },
+          {
+            "code": "sct-5262007",
+            "display": "AME — atrofia muscular espinal"
+          },
+          {
+            "code": "sct-52637005",
+            "display": "FIV — fertilización in vitro"
+          },
+          {
+            "code": "sct-52702003",
+            "display": "SFC — síndrome de fatiga crónica"
+          },
+          {
+            "code": "sct-52734007",
+            "display": "ATC — reemplazo total de cadera"
+          },
+          {
+            "code": "sct-52841006",
+            "display": "mma — ácido metil malónico"
+          },
+          {
+            "code": "sct-52889002",
+            "display": "CEC — raspado endocervical"
+          },
+          {
+            "code": "sct-5294002",
+            "display": "TGD — trastorno del desarrollo"
+          },
+          {
+            "code": "sct-53059001",
+            "display": "RVM — reemplazo de válvula mitral"
+          },
+          {
+            "code": "sct-53132006",
+            "display": "ZE — síndrome de Zollinger - Ellison"
+          },
+          {
+            "code": "sct-53304009",
+            "display": "PTX — paratiroidectomía"
+          },
+          {
+            "code": "sct-53524009",
+            "display": "FO — oftalmoscopia"
+          },
+          {
+            "code": "sct-536681000221102",
+            "display": "CUD — solicitud de CUD (certificado unico de discapacidad)"
+          },
+          {
+            "code": "sct-536791000221108",
+            "display": "BAAR — baciloscopia directa y cultivo de mycobacterium tuberculosis"
+          },
+          {
+            "code": "sct-537051000221101",
+            "display": "PPD — intradermorreacción de derivado proteico purificado"
+          },
+          {
+            "code": "sct-537061000221104",
+            "display": "ION — ionograma sérico"
+          },
+          {
+            "code": "sct-53741008",
+            "display": "CAD — arteriosclerosis coronaria"
+          },
+          {
+            "code": "sct-53843000",
+            "display": "FSD — estructura del fondo de saco de Douglas"
+          },
+          {
+            "code": "sct-54150009",
+            "display": "URI — infección de vías respiratorias superiores"
+          },
+          {
+            "code": "sct-54188006",
+            "display": "hpl — lactógeno placentario humano"
+          },
+          {
+            "code": "sct-54398005",
+            "display": "CVAS — infección aguda de vías respiratorias superiores"
+          },
+          {
+            "code": "sct-54550000",
+            "display": "EEG — electroencefalograma"
+          },
+          {
+            "code": "sct-54706004",
+            "display": "HCM — determinación de hemoglobina corpuscular media"
+          },
+          {
+            "code": "sct-5491000179105",
+            "display": "RHC — resumen de historia clínica"
+          },
+          {
+            "code": "sct-54921001",
+            "display": "RF — medición de factor reumatoideo"
+          },
+          {
+            "code": "sct-54956002",
+            "display": "GST — gastrostomía"
+          },
+          {
+            "code": "sct-55004003",
+            "display": "S.I.H.A.D — síndrome de secreción inadecuada de hormona antidiurética"
+          },
+          {
+            "code": "sct-55235003",
+            "display": "PCR — medición de proteína C - reactiva"
+          },
+          {
+            "code": "sct-552561000221105",
+            "display": "RSC — rectosigmoideoscopia"
+          },
+          {
+            "code": "sct-552861000221107",
+            "display": "KNT — sesión de kinesiología"
+          },
+          {
+            "code": "sct-552871000221103",
+            "display": "AKM — sesión de kinesiología motora"
+          },
+          {
+            "code": "sct-552901000221103",
+            "display": "act — sesión de terapia ocupacional"
+          },
+          {
+            "code": "sct-552931000221108",
+            "display": "RPG — RPG - reeducación postural global"
+          },
+          {
+            "code": "sct-553001000221108",
+            "display": "BXC — biopsia por congelación"
+          },
+          {
+            "code": "sct-55323000",
+            "display": "TT — tiempo de trombina"
+          },
+          {
+            "code": "sct-55394004",
+            "display": "BNM — bloqueo neuromuscular"
+          },
+          {
+            "code": "sct-5540006",
+            "display": "Ca++ — calcio"
+          },
+          {
+            "code": "sct-55442000",
+            "display": "DPN — disnea paroxística nocturna"
+          },
+          {
+            "code": "sct-55450009",
+            "display": "LEC — líquido extracelular"
+          },
+          {
+            "code": "sct-55464009",
+            "display": "LES — lupus eritematoso sistémico"
+          },
+          {
+            "code": "sct-55468007",
+            "display": "BMC — examen ocular con lámpara de hendidura"
+          },
+          {
+            "code": "sct-55634009",
+            "display": "HHI — hemianopsia homónima izquierda"
+          },
+          {
+            "code": "sct-55641003",
+            "display": "ICT — infarto"
+          },
+          {
+            "code": "sct-55735004",
+            "display": "VRS — infección por virus respiratorio sincicial"
+          },
+          {
+            "code": "sct-55827005",
+            "display": "HVI — hipertrofia ventricular izquierda"
+          },
+          {
+            "code": "sct-5591009",
+            "display": "HHD — hemianopsia homónima derecha"
+          },
+          {
+            "code": "sct-55918008",
+            "display": "mn — monocito"
+          },
+          {
+            "code": "sct-56027003",
+            "display": "TEG — tromboelastografía"
+          },
+          {
+            "code": "sct-56234005",
+            "display": "GH — producto con somatotrofina"
+          },
+          {
+            "code": "sct-56251003",
+            "display": "NBZ — terapia con nebulizador"
+          },
+          {
+            "code": "sct-56265001",
+            "display": "chd — cardiopatía"
+          },
+          {
+            "code": "sct-563001",
+            "display": "NY — nistagmo"
+          },
+          {
+            "code": "sct-56342008",
+            "display": "t° — medir la temperatura del paciente"
+          },
+          {
+            "code": "sct-56489006",
+            "display": "gs — sustancia de grupo sanguíneo"
+          },
+          {
+            "code": "sct-56516007",
+            "display": "VLDL — lipoproteína de muy baja densidad"
+          },
+          {
+            "code": "sct-56675007",
+            "display": "ICA — insuficiencia cardíaca aguda"
+          },
+          {
+            "code": "sct-56717001",
+            "display": "TB — tuberculosis"
+          },
+          {
+            "code": "sct-56783008",
+            "display": "i&d — incisión Y drenaje"
+          },
+          {
+            "code": "sct-56851009",
+            "display": "MAX — máximo"
+          },
+          {
+            "code": "sct-57054005",
+            "display": "AMI — infarto agudo de miocardio"
+          },
+          {
+            "code": "sct-57234000",
+            "display": "fp — reacción biológica falso - positiva"
+          },
+          {
+            "code": "sct-57406009",
+            "display": "STC — síndrome del túnel carpiano"
+          },
+          {
+            "code": "sct-57566009",
+            "display": "CPT — capacidad pulmonar total"
+          },
+          {
+            "code": "sct-57653000",
+            "display": "SDMO — insuficiencia multiorgánica"
+          },
+          {
+            "code": "sct-57891003",
+            "display": "NVT — recién nacido a término"
+          },
+          {
+            "code": "sct-58095006",
+            "display": "SIA — estructura del tabique interauricular"
+          },
+          {
+            "code": "sct-58322009",
+            "display": "ESP — espiración"
+          },
+          {
+            "code": "sct-58347006",
+            "display": "LLAO — resección de ganglio linfático"
+          },
+          {
+            "code": "sct-58703003",
+            "display": "DPP — depresión postparto"
+          },
+          {
+            "code": "sct-58776007",
+            "display": "TAMO — trasplante de médula ósea autógeno"
+          },
+          {
+            "code": "sct-5880005",
+            "display": "EF — examen físico"
+          },
+          {
+            "code": "sct-589001",
+            "display": "SIV — estructura del tabique interventricular"
+          },
+          {
+            "code": "sct-59118001",
+            "display": "BRD — bloqueo de la rama derecha del haz de His"
+          },
+          {
+            "code": "sct-5913000",
+            "display": "FMC — fractura de cuello de fémur"
+          },
+          {
+            "code": "sct-59282003",
+            "display": "EP — embolia pulmonar"
+          },
+          {
+            "code": "sct-59291004",
+            "display": "HMYR — feto muerto retenido"
+          },
+          {
+            "code": "sct-59328004",
+            "display": "FEV1 — volumen espiratorio forzado en el primer segundo"
+          },
+          {
+            "code": "sct-5933001",
+            "display": "CD — Clostridioides difficile"
+          },
+          {
+            "code": "sct-59427005",
+            "display": "SCMB — ventilación mandatoria intermitente sincronizada"
+          },
+          {
+            "code": "sct-59438005",
+            "display": "DA — estructura de la rama descendente anterior de la arteria coronaria izquierda"
+          },
+          {
+            "code": "sct-59594008",
+            "display": "RMND — producto con bloqueante neuromuscular no despolarizante"
+          },
+          {
+            "code": "sct-59927004",
+            "display": "IH — insuficiencia hepática"
+          },
+          {
+            "code": "sct-60046008",
+            "display": "DP — derrame pleural"
+          },
+          {
+            "code": "sct-60151004",
+            "display": "FEI — cribado neonatal"
+          },
+          {
+            "code": "sct-60153001",
+            "display": "GGT — gamma-glutamiltransferasa"
+          },
+          {
+            "code": "sct-60194009",
+            "display": "EPPC — pancreatectomía subtotal distal con esplenectomía"
+          },
+          {
+            "code": "sct-60234000",
+            "display": "IA — insuficiencia valvular aórtica"
+          },
+          {
+            "code": "sct-6025007",
+            "display": "APENDILAP — apendicectomía laparoscópica"
+          },
+          {
+            "code": "sct-60267001",
+            "display": "CEA — medición de antígeno carcinoembrionario"
+          },
+          {
+            "code": "sct-60554003",
+            "display": "PSG — polisomnografía"
+          },
+          {
+            "code": "sct-60621009",
+            "display": "BMI — índice de masa corporal"
+          },
+          {
+            "code": "sct-60700002",
+            "display": "HNS — pérdida de la audición neurosensorial"
+          },
+          {
+            "code": "sct-609022008",
+            "display": "epf — examen microscópico de espécimen obtenido de materia fecal para identificación de parásitos"
+          },
+          {
+            "code": "sct-609565001",
+            "display": "DNP — diabetes mellitus neonatal permanente"
+          },
+          {
+            "code": "sct-609588000",
+            "display": "PTR — artroplastia protésica total de articulación de rodilla"
+          },
+          {
+            "code": "sct-61277005",
+            "display": "RIVA — ritmo idioventricular acelerado"
+          },
+          {
+            "code": "sct-6145002",
+            "display": "FPRE — flujo plasmático renal efectivo"
+          },
+          {
+            "code": "sct-61539000",
+            "display": "RHA+ — ruidos intestinales normales"
+          },
+          {
+            "code": "sct-61685007",
+            "display": "MI — estructura de miembro inferior"
+          },
+          {
+            "code": "sct-61746007",
+            "display": "SV — toma de signos vitales del paciente"
+          },
+          {
+            "code": "sct-6180003",
+            "display": "BCRI — bloqueo total de la rama izquierda del haz de His"
+          },
+          {
+            "code": "sct-61928009",
+            "display": "PQ — recuento de plaquetas"
+          },
+          {
+            "code": "sct-61966007",
+            "display": "ADH — medición de hormona antidiurética"
+          },
+          {
+            "code": "sct-62014003",
+            "display": "RAM — reacción adversa causada por fármaco"
+          },
+          {
+            "code": "sct-62026008",
+            "display": "HPI — bloqueo de la rama izquierda posterior del haz de His"
+          },
+          {
+            "code": "sct-62067003",
+            "display": "SCIH — síndrome de corazón izquierdo hipoplásico"
+          },
+          {
+            "code": "sct-62141006",
+            "display": "VRM — resección radical"
+          },
+          {
+            "code": "sct-62359004",
+            "display": "PCW/PW/PWCP — determinación de la presión de enclavamiento de la arteria pulmonar"
+          },
+          {
+            "code": "sct-62479008",
+            "display": "SIDA — SIDA"
+          },
+          {
+            "code": "sct-62484002",
+            "display": "fh — fibrosis hepática"
+          },
+          {
+            "code": "sct-627961000005109",
+            "display": "PFE — peso fetal estimado"
+          },
+          {
+            "code": "sct-62889000",
+            "display": "HVB — medición del virus de la hepatitis B"
+          },
+          {
+            "code": "sct-62894000",
+            "display": "ECOG — electrococleografía"
+          },
+          {
+            "code": "sct-62970001",
+            "display": "OSM — osmolaridad"
+          },
+          {
+            "code": "sct-63107007",
+            "display": "PEV — estudio de potenciales evocados visuales"
+          },
+          {
+            "code": "sct-63302006",
+            "display": "PCN — pielonefritis crónica"
+          },
+          {
+            "code": "sct-63467002",
+            "display": "BRI — bloqueo de la rama izquierda del haz de His"
+          },
+          {
+            "code": "sct-63476009",
+            "display": "APE — medición de antígeno prostático específico"
+          },
+          {
+            "code": "sct-63593006",
+            "display": "esv — latidos supraventriculares prematuros"
+          },
+          {
+            "code": "sct-6374002",
+            "display": "BCRD/ — bloqueo de rama"
+          },
+          {
+            "code": "sct-63987006",
+            "display": "TDBH — medición de la liberación de histamina por los basófilos"
+          },
+          {
+            "code": "sct-6415009",
+            "display": "RSV — virus sincicial respiratorio humano"
+          },
+          {
+            "code": "sct-64487008",
+            "display": "POE — prueba de potenciales evocados cerebrales"
+          },
+          {
+            "code": "sct-6456007",
+            "display": "SVT — taquicardia supraventricular"
+          },
+          {
+            "code": "sct-64572001",
+            "display": "ENF — enfermedad"
+          },
+          {
+            "code": "sct-6471000179103",
+            "display": "TXPR — trasplante de riñón y páncreas"
+          },
+          {
+            "code": "sct-64766004",
+            "display": "CU — colitis ulcerosa"
+          },
+          {
+            "code": "sct-65200003",
+            "display": "DIU — inserción de dispositivo anticonceptivo intrauterino"
+          },
+          {
+            "code": "sct-65216001",
+            "display": "CSF — líquido cefalorraquídeo"
+          },
+          {
+            "code": "sct-65275009",
+            "display": "CCA — colecistitis aguda"
+          },
+          {
+            "code": "sct-65323003",
+            "display": "PMR — polimialgia reumática"
+          },
+          {
+            "code": "sct-65363002",
+            "display": "OM — otitis media"
+          },
+          {
+            "code": "sct-65636009",
+            "display": "KC — queratocono"
+          },
+          {
+            "code": "sct-65825000",
+            "display": "CRF — capacidad residual funcional"
+          },
+          {
+            "code": "sct-66019005",
+            "display": "EXTRE — estructura de la extremidad"
+          },
+          {
+            "code": "sct-66071002",
+            "display": "VHB — hepatitis viral tipo B"
+          },
+          {
+            "code": "sct-66622006",
+            "display": "HAVA — hipertrofia de amígdalas Y adenoides"
+          },
+          {
+            "code": "sct-66721000052106",
+            "display": "RIBA — técnica de análisis de inmunotransferencia recombinante"
+          },
+          {
+            "code": "sct-66842004",
+            "display": "RDW — determinación de ancho de distribución eritrocitaria"
+          },
+          {
+            "code": "sct-66893008",
+            "display": "ESA — endocarditis subaguda"
+          },
+          {
+            "code": "sct-66999008",
+            "display": "hpt — hiperparatiroidismo"
+          },
+          {
+            "code": "sct-67166004",
+            "display": "CABG — injerto puente aortocoronario"
+          },
+          {
+            "code": "sct-67198005",
+            "display": "TPS — taquicardia supraventricular paroxística"
+          },
+          {
+            "code": "sct-67241009",
+            "display": "PDF — prueba de los productos de degradación de fibrina - fibrinógeno"
+          },
+          {
+            "code": "sct-67246004",
+            "display": "ACE/CEA — antígeno carcinoembrionario"
+          },
+          {
+            "code": "sct-67487000",
+            "display": "be — medición del exceso de base"
+          },
+          {
+            "code": "sct-67569000",
+            "display": "DBP — displasia broncopulmonar neonatal"
+          },
+          {
+            "code": "sct-67776007",
+            "display": "mo — recuento de monocitos"
+          },
+          {
+            "code": "sct-67782005",
+            "display": "ARDS — síndrome de distrés respiratorio agudo"
+          },
+          {
+            "code": "sct-67866001",
+            "display": "ins — insulina"
+          },
+          {
+            "code": "sct-67900009",
+            "display": "HCG — medición de gonadotrofina coriónica humana"
+          },
+          {
+            "code": "sct-6797001",
+            "display": "PAM — presión arterial media"
+          },
+          {
+            "code": "sct-68267002",
+            "display": "PTC — hipertensión intracraneal benigna"
+          },
+          {
+            "code": "sct-68297005",
+            "display": "IL/E — relación de lecitina/esfingomielina en el líquido amniótico"
+          },
+          {
+            "code": "sct-68478007",
+            "display": "OVCR — oclusión de la vena retiniana central"
+          },
+          {
+            "code": "sct-68498002",
+            "display": "Ab — anticuerpo"
+          },
+          {
+            "code": "sct-68544003",
+            "display": "GMNPE — glomerulonefritis aguda posestreptocócica"
+          },
+          {
+            "code": "sct-68566005",
+            "display": "ITU — infección urinaria"
+          },
+          {
+            "code": "sct-687005",
+            "display": "A/G — relación de albúmina/globulina"
+          },
+          {
+            "code": "sct-68887009",
+            "display": "MTX — producto con metotrexato"
+          },
+          {
+            "code": "sct-69236009",
+            "display": "ATLANSIL — producto con amiodarona"
+          },
+          {
+            "code": "sct-6942003",
+            "display": "LOC — nivel de consciencia"
+          },
+          {
+            "code": "sct-69480007",
+            "display": "ãGT — medición de gamma glutamil transferasa"
+          },
+          {
+            "code": "sct-69527006",
+            "display": "LH — medición de hormona luteinizante"
+          },
+          {
+            "code": "sct-69536005",
+            "display": "CA — estructura de la cabeza"
+          },
+          {
+            "code": "sct-69776003",
+            "display": "GEA — gastroenteritis aguda"
+          },
+          {
+            "code": "sct-698074000",
+            "display": "SLEED — diálisis sostenida de baja eficiencia"
+          },
+          {
+            "code": "sct-69896004",
+            "display": "AR — artritis reumatoide"
+          },
+          {
+            "code": "sct-699028006",
+            "display": "PNET — tumor neuroectodérmico primitivo"
+          },
+          {
+            "code": "sct-700132008",
+            "display": "VDVP — derivación ventriculoperitoneal in situ"
+          },
+          {
+            "code": "sct-700250006",
+            "display": "FPI — fibrosis pulmonar idiopática"
+          },
+          {
+            "code": "sct-7011001",
+            "display": "AL/ALUC — alucinaciones"
+          },
+          {
+            "code": "sct-70142008",
+            "display": "ASD — comunicación interauricular"
+          },
+          {
+            "code": "sct-702445005",
+            "display": "ARSACS — ataxia espástica autosómica recesiva de Charlevoix-Saguenay"
+          },
+          {
+            "code": "sct-702519004",
+            "display": "TCMCF — tomografía computarizada de cabeza y huesos faciales"
+          },
+          {
+            "code": "sct-703248002",
+            "display": "Asp — aspecto"
+          },
+          {
+            "code": "sct-703421000",
+            "display": "Tº — temperatura"
+          },
+          {
+            "code": "sct-70379000",
+            "display": "CLNA — producto con cloruro de sodio"
+          },
+          {
+            "code": "sct-704044002",
+            "display": "BMS — inserción endovascular de stent de metal"
+          },
+          {
+            "code": "sct-70443007",
+            "display": "FG — medición de depuración renal"
+          },
+          {
+            "code": "sct-70454002",
+            "display": "PRL — prolactina"
+          },
+          {
+            "code": "sct-70536003",
+            "display": "TX R — trasplante de riñón"
+          },
+          {
+            "code": "sct-707341005",
+            "display": "HDV — hepatitis viral, tipo D"
+          },
+          {
+            "code": "sct-708514004",
+            "display": "VC — volumen de recambio"
+          },
+          {
+            "code": "sct-708691004",
+            "display": "PESS — estudio de potencial evocado somatosensitivo"
+          },
+          {
+            "code": "sct-7087005",
+            "display": "ITT — intermitente"
+          },
+          {
+            "code": "sct-70901006",
+            "display": "CR — medición de creatinina"
+          },
+          {
+            "code": "sct-709044004",
+            "display": "ERC — enfermedad renal crónica"
+          },
+          {
+            "code": "sct-70905002",
+            "display": "III — tercero"
+          },
+          {
+            "code": "sct-709082007",
+            "display": "DSEK — queratoplastia endotelial"
+          },
+          {
+            "code": "sct-70995007",
+            "display": "HTP — hipertensión pulmonar"
+          },
+          {
+            "code": "sct-710829000",
+            "display": "ROMA — evaluación de rango de movilidad activa"
+          },
+          {
+            "code": "sct-710830005",
+            "display": "ROMP — evaluación de la amplitud de movimiento articular pasivo"
+          },
+          {
+            "code": "sct-711223003",
+            "display": "DVC — ecografía Doppler de estructura vascular del cuello"
+          },
+          {
+            "code": "sct-711333009",
+            "display": "DCG — dacriocistografía fluoroscópica con contraste"
+          },
+          {
+            "code": "sct-71192002",
+            "display": "DP — diálisis peritoneal"
+          },
+          {
+            "code": "sct-712470002",
+            "display": "CPRE — colangiopancreatografía retrógrada endoscópica con guía fluoroscópica con contraste"
+          },
+          {
+            "code": "sct-713443004",
+            "display": "AINES — terapia con agente antiinflamatorio no esteroide"
+          },
+          {
+            "code": "sct-713492005",
+            "display": "GH — hormona somatotrófica humana"
+          },
+          {
+            "code": "sct-713651007",
+            "display": "A1 — antecedente de embarazo con desenlace de aborto"
+          },
+          {
+            "code": "sct-71420008",
+            "display": "PVC — presión venosa central"
+          },
+          {
+            "code": "sct-71530002",
+            "display": "A1A — medición de antitripsina alfa 1"
+          },
+          {
+            "code": "sct-715881003",
+            "display": "EPC — Enterobacteriaceae productoras de carbapenemasa"
+          },
+          {
+            "code": "sct-716186003",
+            "display": "SAC — sin alergia conocida"
+          },
+          {
+            "code": "sct-71651007",
+            "display": "MX — mamografía"
+          },
+          {
+            "code": "sct-716793005",
+            "display": "FIM — evaluación con la escala Medición de Independencia Funcional"
+          },
+          {
+            "code": "sct-71770007",
+            "display": "I.M.A.O — producto con inhibidor de la monoamino oxidasa"
+          },
+          {
+            "code": "sct-717799003",
+            "display": "DCSS — síndrome de dehiscencia de conducto semicircular superior"
+          },
+          {
+            "code": "sct-71819008",
+            "display": "act — tiempo de coagulación, Lee White"
+          },
+          {
+            "code": "sct-718347000",
+            "display": "PA-TMG — plan de cuidados de salud mental"
+          },
+          {
+            "code": "sct-718475004",
+            "display": "ILA — ecografía para determinación del Índice de Líquido Amniótico"
+          },
+          {
+            "code": "sct-718520009",
+            "display": "FEEV — infusión intravenosa de hierro"
+          },
+          {
+            "code": "sct-71878006",
+            "display": "CA — medición de calcio"
+          },
+          {
+            "code": "sct-71908006",
+            "display": "FV — fibrilación ventricular"
+          },
+          {
+            "code": "sct-719218000",
+            "display": "cop — neumonía criptogénica organizada"
+          },
+          {
+            "code": "sct-71932004",
+            "display": "DCD — dilatación cardíaca"
+          },
+          {
+            "code": "sct-71960002",
+            "display": "eo — recuento de eosinófilos"
+          },
+          {
+            "code": "sct-71971001",
+            "display": "CRH — hormona liberadora de corticotrofina"
+          },
+          {
+            "code": "sct-72092001",
+            "display": "ECAE — vasculopatía arteriosclerótica"
+          },
+          {
+            "code": "sct-721743009",
+            "display": "EBH — infección causada por Streptococcus beta-hemolítico"
+          },
+          {
+            "code": "sct-72196001",
+            "display": "RHY — reflujo hepatoyugular"
+          },
+          {
+            "code": "sct-722491009",
+            "display": "RCHOP — régimen de quimioterapia R-CHOP"
+          },
+          {
+            "code": "sct-722742002",
+            "display": "A/A — respira aire ambiente"
+          },
+          {
+            "code": "sct-72313002",
+            "display": "PAS — presión arterial sistólica"
+          },
+          {
+            "code": "sct-723189000",
+            "display": "ARF — insuficiencia renal aguda"
+          },
+          {
+            "code": "sct-72352009",
+            "display": "BAV — válvula aórtica bicúspide"
+          },
+          {
+            "code": "sct-72366004",
+            "display": "TCA — trastorno de la conducta alimentaria"
+          },
+          {
+            "code": "sct-723868007",
+            "display": "OAA — oclusión aguda de arteria"
+          },
+          {
+            "code": "sct-72406003",
+            "display": "TS — tiempo de sangría"
+          },
+          {
+            "code": "sct-72506001",
+            "display": "ICD — desfibrilador implantable"
+          },
+          {
+            "code": "sct-726097000",
+            "display": "NMPI — neoplasia mucinosa papilar intraductal"
+          },
+          {
+            "code": "sct-72704001",
+            "display": "Fx — fractura"
+          },
+          {
+            "code": "sct-72717003",
+            "display": "Mg++ — magnesio"
+          },
+          {
+            "code": "sct-72900001",
+            "display": "FAP — síndrome de poliposis múltiple familiar"
+          },
+          {
+            "code": "sct-73211009",
+            "display": "DM — diabetes mellitus"
+          },
+          {
+            "code": "sct-732978007",
+            "display": "amp — ampolla"
+          },
+          {
+            "code": "sct-732981002",
+            "display": "puff — disparo"
+          },
+          {
+            "code": "sct-732986007",
+            "display": "Fco. — frasco"
+          },
+          {
+            "code": "sct-732990009",
+            "display": "Env. — envase"
+          },
+          {
+            "code": "sct-733001005",
+            "display": "Liof. — liofilizado"
+          },
+          {
+            "code": "sct-733503001",
+            "display": "PAI — control directo de la presión en la aurícula izquierda"
+          },
+          {
+            "code": "sct-73368009",
+            "display": "FPM — catéter de Foley"
+          },
+          {
+            "code": "sct-733829007",
+            "display": "hg — hemoglobina glicada"
+          },
+          {
+            "code": "sct-73430006",
+            "display": "SAHS — apnea del sueño"
+          },
+          {
+            "code": "sct-734844004",
+            "display": "AMC — producto con amoxicilina y ácido clavulánico"
+          },
+          {
+            "code": "sct-736169004",
+            "display": "RPA — manejo de la atención postanestesia"
+          },
+          {
+            "code": "sct-73632009",
+            "display": "CTL — laparoscopia"
+          },
+          {
+            "code": "sct-73761001",
+            "display": "VCC — colonoscopia"
+          },
+          {
+            "code": "sct-738998008",
+            "display": "EMUL — emulsión"
+          },
+          {
+            "code": "sct-74040009",
+            "display": "PROT — medición de proteína"
+          },
+          {
+            "code": "sct-74162007",
+            "display": "CFIP — colestasis intrahepática progresiva"
+          },
+          {
+            "code": "sct-74390002",
+            "display": "WPW — patrón de Wolff-Parkinson-White"
+          },
+          {
+            "code": "sct-74474003",
+            "display": "SGI — hemorragia digestiva"
+          },
+          {
+            "code": "sct-74732009",
+            "display": "TMG — trastorno mental"
+          },
+          {
+            "code": "sct-74765001",
+            "display": "ln — recuento de linfocitos"
+          },
+          {
+            "code": "sct-7520000",
+            "display": "FOD — fiebre de origen desconocido"
+          },
+          {
+            "code": "sct-7550008",
+            "display": "SDR2 — taquipnea transitoria neonatal"
+          },
+          {
+            "code": "sct-75635009",
+            "display": "UB — urobilina"
+          },
+          {
+            "code": "sct-75672003",
+            "display": "VPM — determinación del volumen plaquetario medio"
+          },
+          {
+            "code": "sct-75890000",
+            "display": "HPLC — medición por cromatografía líquida de alto rendimiento"
+          },
+          {
+            "code": "sct-75969007",
+            "display": "LHRH — producto con hormona liberadora de gonadotrofinas"
+          },
+          {
+            "code": "sct-75971007",
+            "display": "NVC — neovascularización de coroides y retina"
+          },
+          {
+            "code": "sct-76009000",
+            "display": "EDA — esofagogastroduodenoscopia"
+          },
+          {
+            "code": "sct-762998009",
+            "display": "NYHA — evaluación con la Clasificación de la New York Heart Association"
+          },
+          {
+            "code": "sct-765172009",
+            "display": "dop — ultrasonido Doppler"
+          },
+          {
+            "code": "sct-765330003",
+            "display": "APKD — enfermedad renal poliquística autosómica dominante"
+          },
+          {
+            "code": "sct-76572000",
+            "display": "VMP — medición del volumen pulmonar"
+          },
+          {
+            "code": "sct-767002",
+            "display": "GB — recuento de leucocitos"
+          },
+          {
+            "code": "sct-76711004",
+            "display": "ATP — adenosina trifosfato"
+          },
+          {
+            "code": "sct-767111007",
+            "display": "O2 — producto con oxígeno"
+          },
+          {
+            "code": "sct-76742009",
+            "display": "MPM — metrorragia postmenopáusica"
+          },
+          {
+            "code": "sct-767525000",
+            "display": "UD — unidad"
+          },
+          {
+            "code": "sct-767562003",
+            "display": "IRSN — producto que contiene inhibidor de la recaptación de noradrenalina e inhibidor de la recaptación de serotonina"
+          },
+          {
+            "code": "sct-768532006",
+            "display": "T4 — producto con levotiroxina"
+          },
+          {
+            "code": "sct-768962006",
+            "display": "NTE — síndrome de Lyell"
+          },
+          {
+            "code": "sct-76949005",
+            "display": "GONIO — gonioscopia"
+          },
+          {
+            "code": "sct-77020008",
+            "display": "PCD — prueba de Coombs directa"
+          },
+          {
+            "code": "sct-77047003",
+            "display": "MVC — murmullo vesicular"
+          },
+          {
+            "code": "sct-77068002",
+            "display": "COL — medición de colesterol"
+          },
+          {
+            "code": "sct-77182004",
+            "display": "GNMB — glomerulonefritis membranosa"
+          },
+          {
+            "code": "sct-771981005",
+            "display": "CBD — producto con cannabidiol"
+          },
+          {
+            "code": "sct-773592005",
+            "display": "ART — plan de atención de salud laboral"
+          },
+          {
+            "code": "sct-77386006",
+            "display": "EMB — embarazada"
+          },
+          {
+            "code": "sct-773996000",
+            "display": "TAVI — implante de válvula aórtica transcatéter"
+          },
+          {
+            "code": "sct-774097001",
+            "display": "IAH — evaluación con Índice de Apnea-Hipopnea"
+          },
+          {
+            "code": "sct-77465005",
+            "display": "TPTE — trasplante"
+          },
+          {
+            "code": "sct-77477000",
+            "display": "TC — tomografía computarizada"
+          },
+          {
+            "code": "sct-77480004",
+            "display": "AVB — atresia biliar"
+          },
+          {
+            "code": "sct-778377008",
+            "display": "AAS — producto con aspirina para administración oral como único ingrediente"
+          },
+          {
+            "code": "sct-7786006",
+            "display": "VDRL — prueba del Venereal Disease Research Laboratory"
+          },
+          {
+            "code": "sct-78067005",
+            "display": "PLAC — estructura placentaria"
+          },
+          {
+            "code": "sct-782672006",
+            "display": "TGE — germinoma extragonadal"
+          },
+          {
+            "code": "sct-78275009",
+            "display": "SAOS — síndrome de apnea obstructiva de sueño"
+          },
+          {
+            "code": "sct-78316004",
+            "display": "DHEA — dehidroepiandrosterona"
+          },
+          {
+            "code": "sct-786901003",
+            "display": "NIRS — espectroscopia de infrarrojo cercano"
+          },
+          {
+            "code": "sct-789660001",
+            "display": "SUHA — síndrome urémico hemolítico atípico"
+          },
+          {
+            "code": "sct-789709006",
+            "display": "NPT — administración de nutrición parenteral total"
+          },
+          {
+            "code": "sct-7928001",
+            "display": "CONS O2 — consumo de oxígeno"
+          },
+          {
+            "code": "sct-792805006",
+            "display": "AY — ayuno"
+          },
+          {
+            "code": "sct-79440004",
+            "display": "CTC — producto con corticosteroide y/o derivado de corticosteroide"
+          },
+          {
+            "code": "sct-7947003",
+            "display": "ASS — producto con aspirina"
+          },
+          {
+            "code": "sct-79607001",
+            "display": "FHC — fibrosis hepática congénita"
+          },
+          {
+            "code": "sct-79688008",
+            "display": "OFA — obstrucción de la vía aérea"
+          },
+          {
+            "code": "sct-79706000",
+            "display": "BIL — bilirrubina"
+          },
+          {
+            "code": "sct-79720007",
+            "display": "HGNA — hepatopatía crónica no asociada al alcohol"
+          },
+          {
+            "code": "sct-79884007",
+            "display": "FPD — posición frontoilíaca derecha posterior"
+          },
+          {
+            "code": "sct-80146002",
+            "display": "APEX — apendicectomía"
+          },
+          {
+            "code": "sct-80248007",
+            "display": "MI — estructura de la mama izquierda"
+          },
+          {
+            "code": "sct-80274001",
+            "display": "GFR — tasa de filtración glomerular"
+          },
+          {
+            "code": "sct-80321008",
+            "display": "GNMP — glomerulonefritis mesangiocapilar"
+          },
+          {
+            "code": "sct-80327007",
+            "display": "OME — otitis media serosa"
+          },
+          {
+            "code": "sct-80774000",
+            "display": "HP — Helicobacter pylori"
+          },
+          {
+            "code": "sct-8098009",
+            "display": "ETS — enfermedad infecciosa transmitida por vía sexual"
+          },
+          {
+            "code": "sct-81827009",
+            "display": "DIAM — diámetro"
+          },
+          {
+            "code": "sct-82271004",
+            "display": "TCE — traumatismo craneoencefálico"
+          },
+          {
+            "code": "sct-82681007",
+            "display": "DELTA4 — medición de androstenediona"
+          },
+          {
+            "code": "sct-827181004",
+            "display": "FRC — riesgo de enfermedad cardiovascular"
+          },
+          {
+            "code": "sct-82799009",
+            "display": "GC — gasto cardíaco"
+          },
+          {
+            "code": "sct-82918005",
+            "display": "PET — tomografía por emisión de positrones"
+          },
+          {
+            "code": "sct-83330001",
+            "display": "DAP — conducto arterioso persistente"
+          },
+          {
+            "code": "sct-83490000",
+            "display": "HCQ — producto con hidroxicloroquina"
+          },
+          {
+            "code": "sct-836380007",
+            "display": "hib — vacuna con antígeno de Haemophilus influenzae tipo b"
+          },
+          {
+            "code": "sct-83694000",
+            "display": "QPL — queratoplastia laminar"
+          },
+          {
+            "code": "sct-83723009",
+            "display": "CMA — Mycobacterium avium"
+          },
+          {
+            "code": "sct-83729008",
+            "display": "VITD — medición de vitamina D"
+          },
+          {
+            "code": "sct-83909001",
+            "display": "TGI — tránsito gastrointestinal"
+          },
+          {
+            "code": "sct-840539006",
+            "display": "COVID — COVID-19"
+          },
+          {
+            "code": "sct-84089009",
+            "display": "HH — hernia hiatal"
+          },
+          {
+            "code": "sct-84114007",
+            "display": "ccf — insuficiencia cardíaca"
+          },
+          {
+            "code": "sct-84301002",
+            "display": "CAE — estructura de conducto auditivo externo"
+          },
+          {
+            "code": "sct-84478008",
+            "display": "ot — terapia ocupacional"
+          },
+          {
+            "code": "sct-84812008",
+            "display": "HNF — producto con heparina"
+          },
+          {
+            "code": "sct-8517006",
+            "display": "Ex TBQ — ex-fumador"
+          },
+          {
+            "code": "sct-8537005",
+            "display": "sol — solución"
+          },
+          {
+            "code": "sct-85548006",
+            "display": "epf — episiotomía"
+          },
+          {
+            "code": "sct-85600001",
+            "display": "TG/TAG — triglicérido"
+          },
+          {
+            "code": "sct-85765000",
+            "display": "FBC — fibrobroncoscopia"
+          },
+          {
+            "code": "sct-85898001",
+            "display": "MCP — miocardiopatía"
+          },
+          {
+            "code": "sct-85899009",
+            "display": "li — litio"
+          },
+          {
+            "code": "sct-86044005",
+            "display": "ALS — esclerosis lateral amiotrófica"
+          },
+          {
+            "code": "sct-860914002",
+            "display": "DSE — disfunción eréctil"
+          },
+          {
+            "code": "sct-8612007",
+            "display": "TNF — factor de necrosis tumoral"
+          },
+          {
+            "code": "sct-86228006",
+            "display": "AC URICO — medición de ácido úrico"
+          },
+          {
+            "code": "sct-86273004",
+            "display": "Bx — biopsia"
+          },
+          {
+            "code": "sct-86299006",
+            "display": "TF — tetralogía de Fallot"
+          },
+          {
+            "code": "sct-86377001",
+            "display": "V/Q — relación ventilación - perfusión"
+          },
+          {
+            "code": "sct-86406008",
+            "display": "B24 — infección por virus de la inmunodeficiencia humana"
+          },
+          {
+            "code": "sct-86481000",
+            "display": "LAP — laparotomía"
+          },
+          {
+            "code": "sct-866002000",
+            "display": "MELD — evaluación con MELD (Modelo para Enfermedad Hepática Terminal)"
+          },
+          {
+            "code": "sct-86777004",
+            "display": "VII — séptimo"
+          },
+          {
+            "code": "sct-868271000221106",
+            "display": "VNG — videonistagmografia"
+          },
+          {
+            "code": "sct-870562001",
+            "display": "MBL — bacterias productoras de metalobetalactamasas"
+          },
+          {
+            "code": "sct-870569005",
+            "display": "FEESST — evaluación de la deglución mediante endoscopio flexible con prueba sensitiva"
+          },
+          {
+            "code": "sct-871489002",
+            "display": "PIF — estructura de articulación interfalángica proximal de dígito"
+          },
+          {
+            "code": "sct-871831003",
+            "display": "MMR — vacuna con antígenos de Morbilivirus del sarampión, Ortorubulavirus de la parotiditis y virus de la Rubéola como únicos ingredientes"
+          },
+          {
+            "code": "sct-871875004",
+            "display": "DPT — vacuna que contiene antígenos de Bordetella pertussis, Clostridium tetani y Corynebacterium diphtheriae como únicos ingredientes"
+          },
+          {
+            "code": "sct-87233003",
+            "display": "HBPM — producto con heparina de bajo peso molecular"
+          },
+          {
+            "code": "sct-87387006",
+            "display": "BTB — fibrobroncoscopia con biopsia de bronquio"
+          },
+          {
+            "code": "sct-87557004",
+            "display": "IOA — incontinencia urinaria de urgencia"
+          },
+          {
+            "code": "sct-87612001",
+            "display": "SGRE — sangre"
+          },
+          {
+            "code": "sct-87708000",
+            "display": "VIT — vitamina"
+          },
+          {
+            "code": "sct-87763006",
+            "display": "HDB — hemorragia digestiva baja"
+          },
+          {
+            "code": "sct-87878005",
+            "display": "VI — estructura del ventrículo izquierdo del corazón"
+          },
+          {
+            "code": "sct-88323005",
+            "display": "ADEC — adecuado"
+          },
+          {
+            "code": "sct-88480006",
+            "display": "K+ — potasio"
+          },
+          {
+            "code": "sct-88594005",
+            "display": "HSV — herpes simple"
+          },
+          {
+            "code": "sct-88645003",
+            "display": "H3 — medición de bicarbonato"
+          },
+          {
+            "code": "sct-88810008",
+            "display": "FA — medición de fosfatasa alcalina"
+          },
+          {
+            "code": "sct-89581000221101",
+            "display": "SSF — SUERO FISIOLOGICO"
+          },
+          {
+            "code": "sct-89666000",
+            "display": "RCP — reanimación cardiopulmonar"
+          },
+          {
+            "code": "sct-89792004",
+            "display": "HVD — hipertrofia ventricular derecha"
+          },
+          {
+            "code": "sct-90199006",
+            "display": "RTUP — resección transuretral de próstata"
+          },
+          {
+            "code": "sct-90560007",
+            "display": "gt — gota"
+          },
+          {
+            "code": "sct-91143003",
+            "display": "b2 — producto con salbutamol"
+          },
+          {
+            "code": "sct-91251008",
+            "display": "FKT — procedimiento de fisioterapia"
+          },
+          {
+            "code": "sct-91302008",
+            "display": "SSP// — sepsis"
+          },
+          {
+            "code": "sct-91308007",
+            "display": "ABG — medición arterial de gases en sangre"
+          },
+          {
+            "code": "sct-91428005",
+            "display": "hib — infección por Haemophilus influenzae"
+          },
+          {
+            "code": "sct-91478007",
+            "display": "HPT2 — hiperparatiroidismo secundario"
+          },
+          {
+            "code": "sct-9153009",
+            "display": "NEO — servicio de atención neonatal"
+          },
+          {
+            "code": "sct-91573000",
+            "display": "TIMP — timpanometría"
+          },
+          {
+            "code": "sct-91598004",
+            "display": "PB — peróxido de benzoilo"
+          },
+          {
+            "code": "sct-91667005",
+            "display": "HCTZ — producto con hidroclorotiazida"
+          },
+          {
+            "code": "sct-91857003",
+            "display": "ALL — leucemia linfoide aguda"
+          },
+          {
+            "code": "sct-91861009",
+            "display": "AML — leucemia mieloide aguda"
+          },
+          {
+            "code": "sct-9232009",
+            "display": "FTA-ABS — prueba de absorción fluorescente de anticuerpos anti - treponémicos"
+          },
+          {
+            "code": "sct-928000",
+            "display": "POMA — trastorno del sistema musculoesquelético"
+          },
+          {
+            "code": "sct-92814006",
+            "display": "CLL — leucemia linfoide crónica, enfermedad"
+          },
+          {
+            "code": "sct-92818009",
+            "display": "CML — leucemia mieloide crónica"
+          },
+          {
+            "code": "sct-93445007",
+            "display": "ESHD — estenosis subaórtica dinámica"
+          },
+          {
+            "code": "sct-9482002",
+            "display": "HPV — papilomavirus humano"
+          },
+          {
+            "code": "sct-95217000",
+            "display": "PSF — pseudofaquia"
+          },
+          {
+            "code": "sct-95453001",
+            "display": "HSD — hematoma subdural intracraneal"
+          },
+          {
+            "code": "sct-95605009",
+            "display": "HELLP — síndrome HELLP"
+          },
+          {
+            "code": "sct-95883001",
+            "display": "MB — meningitis bacteriana"
+          },
+          {
+            "code": "sct-96308008",
+            "display": "ARA — producto con antagonista del receptor de angiotensina II"
+          },
+          {
+            "code": "sct-9718006",
+            "display": "PCR — análisis de reacción en cadena de la polimerasa"
+          },
+          {
+            "code": "sct-9964006",
+            "display": "FLEX — flexión"
+          }
+        ],
+        "system": "urn:semantiar:ontolex:2.0.0:CodeSystem:fichas-clinicas-ar",
+        "version": "2.0.0"
+      }
+    ]
+  },
+  "contact": [
+    {
+      "name": "Proyecto SemantIAr (Universidad Nacional de La Plata)",
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://github.com/manwithbarba/Onto-Lex-SemantIAr"
+        }
+      ]
+    }
+  ],
+  "copyright": "Uso local restringido: referencia conceptos de SNOMED CT® (marca registrada de SNOMED International). No redistribuir sin autorización.",
+  "date": "2026-12-24",
+  "description": "ValueSet experimental local que agrupa exactamente las 1.451 fichas con vínculo SNOMED CT (1.128 en alcance de 3 ramas y 323 fuera de alcance) referenciadas en ConceptMap.sourceUri.",
+  "experimental": true,
+  "id": "ontolex-semantiar-ar-v2-0-codificadas",
+  "name": "OntoLexSemantIArCodedRecordsVS20",
+  "publisher": "Proyecto SemantIAr (Universidad Nacional de La Plata)",
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "title": "Fichas codificadas de Onto-Lex 2.0.0 (uso local, no redistribuir)",
+  "url": "urn:semantiar:ontolex:2.0.0:ValueSet:fichas-clinicas-ar-codificadas",
+  "version": "2.0.0"
+}

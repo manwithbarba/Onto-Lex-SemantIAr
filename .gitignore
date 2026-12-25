@@ -1,16 +1,6 @@
-# Evitar subir credenciales, entornos locales o datos privados
-.env
-.env.*
-*.key
-*.pem
-*.p12
-*.pfx
-*.db
-*.sqlite
-*.sqlite3
-*.dump
-*.sql
-__pycache__/
-.venv/
 .DS_Store
 Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+*.tmp

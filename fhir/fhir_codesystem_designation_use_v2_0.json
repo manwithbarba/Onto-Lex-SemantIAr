@@ -1,0 +1,42 @@
+{
+  "caseSensitive": true,
+  "concept": [
+    {
+      "code": "canonical-form",
+      "display": "Forma principal de la ficha"
+    },
+    {
+      "code": "orthographic-variant",
+      "display": "Variante ortográfica o forma breve normalizada"
+    },
+    {
+      "code": "original-surface-form",
+      "display": "Grafía original agrupada"
+    }
+  ],
+  "contact": [
+    {
+      "name": "Proyecto SemantIAr (Universidad Nacional de La Plata)",
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://github.com/manwithbarba/Onto-Lex-SemantIAr"
+        }
+      ]
+    }
+  ],
+  "content": "complete",
+  "copyright": "Copyright (c) 2026 Autores confirmados del Proyecto SemantIAr — CC BY-NC 4.0.",
+  "count": 3,
+  "date": "2026-12-24",
+  "description": "Sistema auxiliar local que define los códigos de uso de designación empleados en los CodeSystem de Onto-Lex 2.0.0 (sin reclamar dominios externos no registrados).",
+  "experimental": true,
+  "id": "semantiar-designation-use-v2-0",
+  "name": "SemantIArDesignationUseV20",
+  "publisher": "Proyecto SemantIAr (Universidad Nacional de La Plata)",
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "title": "Tipos de designación léxica utilizados por Onto-Lex 2.0.0 (SemantIAr)",
+  "url": "urn:semantiar:ontolex:2.0.0:CodeSystem:designation-use",
+  "version": "2.0.0"
+}

@@ -1,0 +1,17 @@
+NOTICE — Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr)
+
+1. Atribución: ver CITATION.cff y .zenodo.json. Los 32 creadores reproducen los créditos
+   publicados en Onto-Lex 1.9 (10.5281/zenodo.25538829), confirmados por el investigador principal
+   el 24 de diciembre de 2026 para la versión 2.0.0 (10.5281/zenodo.25605162).
+2. Marcas y propiedad intelectual de terceros: SNOMED® y SNOMED CT® son marcas registradas
+   de SNOMED International (IHTSDO). SNOMED CT® fue creado originalmente por el College of
+   American Pathologists. La Edición Argentina (20260520, módulo 11000221109) es mantenida
+   por el Centro Nacional de Terminología en Salud (Ministerio de Salud de la Nación, Argentina).
+   Los vínculos incluidos en este portal y repositorio se ofrecen únicamente con fines docentes
+   y de investigación científica no comercial bajo la versión argentina y no se relicencian bajo
+   Creative Commons.
+3. Global Patient Set (GPS): las condiciones CC BY-ND 4.0 del GPS aplican únicamente al
+   subconjunto inglés de la Edición Internacional sin jerarquías ni extensiones nacionales;
+   NO se extrapolan a SNOMED CT Argentina 20260520 ni a sus relaciones is-a.
+4. OntoLex-Lemon y LIME: especificaciones del informe final del grupo comunitario
+   Ontology-Lexica del W3C (10 de mayo de 2016); no constituyen Recomendación formal del W3C.

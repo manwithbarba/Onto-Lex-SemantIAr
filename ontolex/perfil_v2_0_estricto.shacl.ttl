@@ -1,0 +1,137 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix o: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix l: <http://www.w3.org/ns/lemon/lime#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix p: <urn:semantiar:perfil:> .
+@prefix sem: <urn:semantiar:ontolex:vocab:> .
+
+p:Glosario a sh:NodeShape ;
+    sh:targetClass l:Lexicon ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path l:language ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue "es-AR" ] ;
+    sh:property [ sh:path l:entry ; sh:class o:LexicalEntry ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:sparql [
+        sh:message "Inversa sense/isSenseOf rota en el grafo." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            SELECT $this ?e ?s WHERE {
+                { ?e o:sense ?s . FILTER NOT EXISTS { ?s o:isSenseOf ?e . } }
+                UNION
+                { ?s o:isSenseOf ?e . FILTER NOT EXISTS { ?e o:sense ?s . } }
+            }
+        """ ;
+    ] ;
+    sh:sparql [
+        sh:message "Inversa evokes/isEvokedBy rota en el grafo." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            SELECT $this ?e ?c WHERE {
+                { ?e o:evokes ?c . FILTER NOT EXISTS { ?c o:isEvokedBy ?e . } }
+                UNION
+                { ?c o:isEvokedBy ?e . FILTER NOT EXISTS { ?e o:evokes ?c . } }
+            }
+        """ ;
+    ] ;
+    sh:sparql [
+        sh:message "Inversa lexicalizedSense/isLexicalizedSenseOf rota en el grafo." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            SELECT $this ?s ?c WHERE {
+                { ?s o:isLexicalizedSenseOf ?c . FILTER NOT EXISTS { ?c o:lexicalizedSense ?s . } }
+                UNION
+                { ?c o:lexicalizedSense ?s . FILTER NOT EXISTS { ?s o:isLexicalizedSenseOf ?c . } }
+            }
+        """ ;
+    ] ;
+    sh:sparql [
+        sh:message "Triangulo evokes inconsistente con LexicalSense." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            SELECT $this ?e ?c WHERE {
+                {
+                    ?e o:evokes ?c .
+                    FILTER NOT EXISTS { ?e o:sense ?s . ?s o:isLexicalizedSenseOf ?c . }
+                } UNION {
+                    ?e o:sense ?s . ?s o:isLexicalizedSenseOf ?c .
+                    FILTER NOT EXISTS { ?e o:evokes ?c . }
+                }
+            }
+        """ ;
+    ] ;
+    sh:sparql [
+        sh:message "Inconsistencia entre alcance del concepto y presencia de ontolex:reference." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            PREFIX p: <urn:semantiar:perfil:>
+            SELECT $this ?s WHERE {
+                ?s a o:LexicalSense ; o:isLexicalizedSenseOf ?c .
+                ?c p:alcance ?a .
+                BIND(EXISTS { ?s o:reference ?r } AS ?hasRef)
+                FILTER((?a = "solo_escritura" && ?hasRef) || (?a != "solo_escritura" && !?hasRef))
+            }
+        """ ;
+    ] ;
+    sh:sparql [
+        sh:message "Dos conceptos distintos comparten la misma referencia SNOMED CT." ;
+        sh:select """
+            PREFIX o: <http://www.w3.org/ns/lemon/ontolex#>
+            SELECT $this ?ref WHERE {
+                ?s a o:LexicalSense ; o:isLexicalizedSenseOf ?c ; o:reference ?ref .
+            }
+            GROUP BY $this ?ref
+            HAVING (COUNT(DISTINCT ?c) > 1)
+        """ ;
+    ] ;
+    .
+
+p:Entrada a sh:NodeShape ;
+    sh:targetClass o:LexicalEntry ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path [ sh:inversePath l:entry ] ; sh:class l:Lexicon ; sh:minCount 1 ] ;
+    sh:property [ sh:path o:canonicalForm ; sh:class o:Form ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path o:sense ; sh:class o:LexicalSense ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path o:evokes ; sh:class o:LexicalConcept ; sh:minCount 1 ; sh:nodeKind sh:IRI ] .
+
+p:Forma a sh:NodeShape ;
+    sh:targetClass o:Form ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path [ sh:inversePath o:canonicalForm ] ; sh:class o:LexicalEntry ; sh:minCount 1 ] ;
+    sh:property [
+        sh:path o:writtenRep ;
+        sh:minCount 1 ;
+        sh:minLength 1 ;
+        sh:pattern "\\S" ;
+        sh:languageIn ("es-AR") ;
+    ] .
+
+p:Sentido a sh:NodeShape ;
+    sh:targetClass o:LexicalSense ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path o:isSenseOf ; sh:class o:LexicalEntry ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path o:isLexicalizedSenseOf ; sh:class o:LexicalConcept ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [
+        sh:path o:reference ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:pattern "^http://snomed\\.info/id/[0-9]+$" ;
+    ] ;
+    .
+
+p:Concepto a sh:NodeShape ;
+    sh:targetClass o:LexicalConcept ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:minLength 1 ;
+        sh:pattern "\\S" ;
+        sh:languageIn ("es-AR") ;
+    ] ;
+    sh:property [ sh:path skos:definition ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ; sh:languageIn ("es-AR") ] ;
+    sh:property [ sh:path o:isEvokedBy ; sh:class o:LexicalEntry ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path o:lexicalizedSense ; sh:class o:LexicalSense ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path p:alcance ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "emitible_3j" "fuera_de_alcance_3j" "solo_escritura" ) ] ;
+    sh:property [ sh:path sem:dominio ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path sem:siglaEstandar ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] .

@@ -1,0 +1,5046 @@
+{
+  "103744005": [
+    {
+      "forma": "p h p",
+      "reglas": [
+        "SEM-0795"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "php sf",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "104157003": [
+    {
+      "forma": "b m c",
+      "reglas": [
+        "SEM-0101#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "104780002": [
+    {
+      "forma": "l d l",
+      "reglas": [
+        "SEM-0584"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "105011006": [
+    {
+      "forma": "b u n",
+      "reglas": [
+        "IP-ABBR-0857"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "106146005": [
+    {
+      "forma": "rots",
+      "reglas": [
+        "IP-ABBR-0694"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "10743008": [
+    {
+      "forma": "s i i",
+      "reglas": [
+        "IP-ABBR-0553"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "109995007": [
+    {
+      "forma": "m d s",
+      "reglas": [
+        "IP-ABBR-0359"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "111407006": [
+    {
+      "forma": "s h u",
+      "reglas": [
+        "IP-ABBR-0154"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s u h",
+      "reglas": [
+        "V11-INS-898"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "111541001": [
+    {
+      "forma": "v p p b",
+      "reglas": [
+        "IP-ABBR-0162"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "112802009": [
+    {
+      "forma": "c c v",
+      "reglas": [
+        "IP-ABBR-0559"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "113076002": [
+    {
+      "forma": "i g t",
+      "reglas": [
+        "IP-ABBR-0330"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p t g",
+      "reglas": [
+        "IP-ABBR-0100"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "113079009": [
+    {
+      "forma": "c l d l",
+      "reglas": [
+        "IP-ABBR-0262"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "113091000": [
+    {
+      "forma": "i r m",
+      "reglas": [
+        "IP-ABBR-0558"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "m r i",
+      "reglas": [
+        "IP-ABBR-0547"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "11429006": [
+    {
+      "forma": "v i s",
+      "reglas": [
+        "IP-ABBR-0623"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1145419005": [
+    {
+      "forma": "a t o r v a",
+      "reglas": [
+        "SEM-0078"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1149092001": [
+    {
+      "forma": "v p p",
+      "reglas": [
+        "IP-ABBR-0389"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1156420003": [
+    {
+      "forma": "t d c p r",
+      "reglas": [
+        "IP-ABBR-0196"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1156736000": [
+    {
+      "forma": "e p o",
+      "reglas": [
+        "IP-ABBR-0116"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "116032002": [
+    {
+      "forma": "r t u",
+      "reglas": [
+        "IP-ABBR-0269"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "116143008": [
+    {
+      "forma": "h a t",
+      "reglas": [
+        "IP-ABBR-0090"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t a h",
+      "reglas": [
+        "IP-ABBR-0091"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1163215007": [
+    {
+      "forma": "l p p",
+      "reglas": [
+        "IP-ABBR-0155"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "u p p",
+      "reglas": [
+        "IP-ABBR-0784"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "116361007": [
+    {
+      "forma": "b v s",
+      "reglas": [
+        "IP-ABBR-0386"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "116708001": [
+    {
+      "forma": "p m n",
+      "reglas": [
+        "IP-ABBR-0609"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "11687002": [
+    {
+      "forma": "dbtg",
+      "reglas": [
+        "V11-INS-211"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g d m",
+      "reglas": [
+        "IP-ABBR-0346"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "117010004": [
+    {
+      "forma": "u r o",
+      "reglas": [
+        "V11-HC-103"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "11836002": [
+    {
+      "forma": "p b e",
+      "reglas": [
+        "IP-ABBR-0519"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "118601006": [
+    {
+      "forma": "l n h",
+      "reglas": [
+        "V11-INS-553"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "119266004": [
+    {
+      "forma": "c o a g",
+      "reglas": [
+        "V11-INS-174"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1197612007": [
+    {
+      "forma": "i m v",
+      "reglas": [
+        "V11-INS-484"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "121868005": [
+    {
+      "forma": "col",
+      "reglas": [
+        "SEM-0213"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "12579009": [
+    {
+      "forma": "f m f",
+      "reglas": [
+        "V11-INS-376"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1258985005": [
+    {
+      "forma": "v m i",
+      "reglas": [
+        "IP-ABBR-0113"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1258999009": [
+    {
+      "forma": "l m e",
+      "reglas": [
+        "IP-ABBR-0177"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1259025002": [
+    {
+      "forma": "c a f o",
+      "reglas": [
+        "R4-1940"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "128462008": [
+    {
+      "forma": "m t s",
+      "reglas": [
+        "IP-ABBR-0551"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "m t t s",
+      "reglas": [
+        "V11-HC-067"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1286877004": [
+    {
+      "forma": "c c r",
+      "reglas": [
+        "IP-ABBR-0259"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1287742003": [
+    {
+      "forma": "r x t",
+      "reglas": [
+        "V11-INS-838"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "129721000119106": [
+    {
+      "forma": "i r a d",
+      "reglas": [
+        "IP-ABBR-0264"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "133879001": [
+    {
+      "forma": "t e m p",
+      "reglas": [
+        "SEM-1033"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "133893008": [
+    {
+      "forma": "c n e",
+      "reglas": [
+        "IP-ABBR-0594"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "135815002": [
+    {
+      "forma": "b e g",
+      "reglas": [
+        "SEM-0096"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "135817005": [
+    {
+      "forma": "r e g",
+      "reglas": [
+        "IP-ABBR-0555"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "13645005": [
+    {
+      "forma": "c o p d",
+      "reglas": [
+        "IP-ABBR-0830"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e p o c",
+      "reglas": [
+        "IP-ABBR-0014"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1371409000": [
+    {
+      "forma": "r n p",
+      "reglas": [
+        "IP-ABBR-0650"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "r n p t",
+      "reglas": [
+        "IP-ABBR-0641"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "14669001": [
+    {
+      "forma": "a k i",
+      "reglas": [
+        "IP-ABBR-0902"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i r a",
+      "reglas": [
+        "SEM-0558#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1488000": [
+    {
+      "forma": "p o n v",
+      "reglas": [
+        "V11-INS-717"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "150541000119104": [
+    {
+      "forma": "t f d",
+      "reglas": [
+        "IP-ABBR-0523"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "15220000": [
+    {
+      "forma": "l a b",
+      "reglas": [
+        "SEM-0574"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l a b o",
+      "reglas": [
+        "SEM-0575"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "15663008": [
+    {
+      "forma": "p p o t",
+      "reglas": [
+        "V11-INS-726"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "16076005": [
+    {
+      "forma": "t t o",
+      "reglas": [
+        "SEM-1067"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "16310003": [
+    {
+      "forma": "u s g",
+      "reglas": [
+        "IP-ABBR-0220"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "16319561000119105": [
+    {
+      "forma": "o p g",
+      "reglas": [
+        "IP-ABBR-0227"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "16434071000119108": [
+    {
+      "forma": "frc+",
+      "reglas": [],
+      "vista": "canonico"
+    },
+    {
+      "forma": "r c v",
+      "reglas": [
+        "IP-ABBR-0218"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "165197003": [
+    {
+      "forma": "d g c",
+      "reglas": [
+        "IP-ABBR-0159"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "165891004": [
+    {
+      "forma": "a c a",
+      "reglas": [
+        "IP-ABBR-0200"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "166832000": [
+    {
+      "forma": "h d l",
+      "reglas": [
+        "SEM-0501"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "167217005": [
+    {
+      "forma": "e g o",
+      "reglas": [
+        "IP-ABBR-0629"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "16814004": [
+    {
+      "forma": "e n i",
+      "reglas": [
+        "IP-ABBR-0577"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "171121004": [
+    {
+      "forma": "h i v",
+      "reglas": [
+        "SEM-0524"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "171122006": [
+    {
+      "forma": "h b v",
+      "reglas": [
+        "SEM-0495"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "h e p b",
+      "reglas": [
+        "SEM-0509"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "176820000": [
+    {
+      "forma": "l e m",
+      "reglas": [
+        "V11-HC-057"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "1776003": [
+    {
+      "forma": "a t r",
+      "reglas": [
+        "V11-INS-088"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "18027006": [
+    {
+      "forma": "txh",
+      "reglas": [
+        "V11-INS-958"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "182744004": [
+    {
+      "forma": "c e c",
+      "reglas": [
+        "V11-INS-145#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "182764009": [
+    {
+      "forma": "t a o",
+      "reglas": [
+        "IP-ABBR-0572"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "182923009": [
+    {
+      "forma": "n p o",
+      "reglas": [
+        "IP-ABBR-0959"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "18312004": [
+    {
+      "forma": "p f c",
+      "reglas": [
+        "IP-ABBR-0181"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "18504008": [
+    {
+      "forma": "s s t",
+      "reglas": [
+        "IP-ABBR-0235"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t s s",
+      "reglas": [
+        "IP-ABBR-0234"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "187192000": [
+    {
+      "forma": "t o x o p l",
+      "reglas": [
+        "V11-H-056"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "189878003": [
+    {
+      "forma": "o s c",
+      "reglas": [
+        "V11-INS-667"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "190687004": [
+    {
+      "forma": "f c u",
+      "reglas": [
+        "IP-ABBR-0085"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p k u",
+      "reglas": [
+        "IP-ABBR-0086"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "191736004": [
+    {
+      "forma": "o c d",
+      "reglas": [
+        "IP-ABBR-0883"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t o c",
+      "reglas": [
+        "IP-ABBR-0506"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "195069001": [
+    {
+      "forma": "t a p",
+      "reglas": [
+        "IP-ABBR-0088"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "195528001": [
+    {
+      "forma": "r f a",
+      "reglas": [
+        "IP-ABBR-0052"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "195647007": [
+    {
+      "forma": "i r a",
+      "reglas": [
+        "SEM-0558#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "195742007": [
+    {
+      "forma": "i r a b",
+      "reglas": [
+        "IP-ABBR-0544"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "19585003": [
+    {
+      "forma": "p o p",
+      "reglas": [
+        "SEM-0806"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "197441003": [
+    {
+      "forma": "c e p",
+      "reglas": [
+        "V11-INS-148"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "197811007": [
+    {
+      "forma": "r v u",
+      "reglas": [
+        "V11-INS-836"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "198130006": [
+    {
+      "forma": "e p i",
+      "reglas": [
+        "IP-ABBR-0783#S1"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p i d",
+      "reglas": [
+        "IP-ABBR-0949"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "203468000": [
+    {
+      "forma": "q o a",
+      "reglas": [
+        "V11-INS-771"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "204942005": [
+    {
+      "forma": "a r u",
+      "reglas": [
+        "IP-ABBR-0566"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "20552003": [
+    {
+      "forma": "p p g",
+      "reglas": [
+        "IP-ABBR-0581"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "205788004": [
+    {
+      "forma": "f a s",
+      "reglas": [
+        "IP-ABBR-0480"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s a f",
+      "reglas": [
+        "IP-ABBR-0118"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "21186006": [
+    {
+      "forma": "o m c",
+      "reglas": [
+        "V11-INS-660"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "213257006": [
+    {
+      "forma": "m e g",
+      "reglas": [
+        "IP-ABBR-0677"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "21454007": [
+    {
+      "forma": "h s a",
+      "reglas": [
+        "IP-ABBR-0524"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s a h",
+      "reglas": [
+        "IP-ABBR-0525"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "22033007": [
+    {
+      "forma": "r c i u",
+      "reglas": [
+        "IP-ABBR-0649"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "225414002": [
+    {
+      "forma": "o b s",
+      "reglas": [
+        "IP-ABBR-0573"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "229912004": [
+    {
+      "forma": "n e t",
+      "reglas": [
+        "IP-ABBR-0590"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "230115000": [
+    {
+      "forma": "n p p",
+      "reglas": [
+        "V11-INS-631"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "230270009": [
+    {
+      "forma": "d l f t",
+      "reglas": [
+        "IP-ABBR-0239"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "230690007": [
+    {
+      "forma": "a c v",
+      "reglas": [
+        "IP-ABBR-0011"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "a c v a",
+      "reglas": [
+        "IP-ABBR-0012"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "c v a",
+      "reglas": [
+        "IP-ABBR-0102"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e c v a",
+      "reglas": [
+        "IP-ABBR-0587"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e v c",
+      "reglas": [
+        "IP-ABBR-0624"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "231629008": [
+    {
+      "forma": "d c r",
+      "reglas": [
+        "V11-INS-217"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "231734003": [
+    {
+      "forma": "t p l",
+      "reglas": [
+        "V11-INS-948"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "232048009": [
+    {
+      "forma": "e m o v r",
+      "reglas": [
+        "IP-ABBR-0482"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "232122003": [
+    {
+      "forma": "d p a r",
+      "reglas": [
+        "V11-INS-251"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233527006": [
+    {
+      "forma": "c v c",
+      "reglas": [
+        "SEM-0222#S2"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "c v c s",
+      "reglas": [
+        "IP-ABBR-0246"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v v c",
+      "reglas": [
+        "IP-ABBR-0449"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233573008": [
+    {
+      "forma": "e c m o",
+      "reglas": [
+        "IP-ABBR-0130"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233586004": [
+    {
+      "forma": "h d f",
+      "reglas": [
+        "V11-INS-434"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233604007": [
+    {
+      "forma": "p n a",
+      "reglas": [
+        "IP-ABBR-0324"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233703007": [
+    {
+      "forma": "e p i d",
+      "reglas": [
+        "IP-ABBR-0502"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233835003": [
+    {
+      "forma": "i a m e",
+      "reglas": [
+        "IP-ABBR-0628"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233873004": [
+    {
+      "forma": "m c h",
+      "reglas": [
+        "V11-INS-569"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233917008": [
+    {
+      "forma": "b a v",
+      "reglas": [
+        "SEM-0090#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "233962007": [
+    {
+      "forma": "i c m i",
+      "reglas": [
+        "IP-ABBR-0023"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "234172002": [
+    {
+      "forma": "a e s p",
+      "reglas": [
+        "IP-ABBR-0636"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "23426006": [
+    {
+      "forma": "p f p",
+      "reglas": [
+        "IP-ABBR-0621"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "234646005": [
+    {
+      "forma": "e i c h",
+      "reglas": [
+        "IP-ABBR-0230"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g v h d",
+      "reglas": [
+        "IP-ABBR-0231"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "235159007": [
+    {
+      "forma": "g e p",
+      "reglas": [
+        "IP-ABBR-0144"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "235595009": [
+    {
+      "forma": "e r g e",
+      "reglas": [
+        "IP-ABBR-0107"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g e r d",
+      "reglas": [
+        "IP-ABBR-0842"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "r g e",
+      "reglas": [
+        "IP-ABBR-0490"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "235823004": [
+    {
+      "forma": "t m d",
+      "reglas": [
+        "IP-ABBR-0578"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "237055002": [
+    {
+      "forma": "s o p",
+      "reglas": [
+        "IP-ABBR-0489"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "23719005": [
+    {
+      "forma": "b m t",
+      "reglas": [
+        "IP-ABBR-0068"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t m o",
+      "reglas": [
+        "IP-ABBR-0067"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "txmo",
+      "reglas": [
+        "V11-INS-960"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "237313003": [
+    {
+      "forma": "p v d c",
+      "reglas": [
+        "IP-ABBR-0781"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "237602007": [
+    {
+      "forma": "s m a",
+      "reglas": [
+        "IP-ABBR-0268"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "237603002": [
+    {
+      "forma": "d n t",
+      "reglas": [
+        "IP-ABBR-0208"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "237659007": [
+    {
+      "forma": "p p h p",
+      "reglas": [
+        "V11-INS-721"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "238149007": [
+    {
+      "forma": "s i r s",
+      "reglas": [
+        "IP-ABBR-0143"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "23835007": [
+    {
+      "forma": "e c t",
+      "reglas": [
+        "IP-ABBR-0132"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "240215009": [
+    {
+      "forma": "h d c",
+      "reglas": [
+        "IP-ABBR-0696"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "240530001": [
+    {
+      "forma": "v e b",
+      "reglas": [
+        "IP-ABBR-0606"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "240532009": [
+    {
+      "forma": "v p h",
+      "reglas": [
+        "IP-ABBR-0515"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "240658000": [
+    {
+      "forma": "e d c",
+      "reglas": [
+        "IP-ABBR-0534"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "24095001": [
+    {
+      "forma": "p p o p",
+      "reglas": [
+        "V11-INS-725"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "241426008": [
+    {
+      "forma": "v e c",
+      "reglas": [
+        "IP-ABBR-0486"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "243142003": [
+    {
+      "forma": "b i p a p",
+      "reglas": [
+        "IP-ABBR-0676"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "243179000": [
+    {
+      "forma": "s v b",
+      "reglas": [
+        "IP-ABBR-0601"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "243185007": [
+    {
+      "forma": "s v a",
+      "reglas": [
+        "IP-ABBR-0514"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "24526004": [
+    {
+      "forma": "e i i",
+      "reglas": [
+        "IP-ABBR-0152"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e i i c",
+      "reglas": [
+        "IP-ABBR-0499"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i b d",
+      "reglas": [
+        "IP-ABBR-0851"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "248152002": [
+    {
+      "forma": "f e m",
+      "reglas": [
+        "IP-ABBR-0552"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "248153007": [
+    {
+      "forma": "m a s c",
+      "reglas": [
+        "IP-ABBR-0655"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "248342006": [
+    {
+      "forma": "b c p",
+      "reglas": [
+        "IP-ABBR-0298"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "249045009": [
+    {
+      "forma": "l f c",
+      "reglas": [
+        "SEM-0596"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "lfc+",
+      "reglas": [
+        "SEM-0596"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "24985005": [
+    {
+      "forma": "c v c",
+      "reglas": [
+        "SEM-0222#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "250231008": [
+    {
+      "forma": "h t o",
+      "reglas": [
+        "SEM-0528"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "hcto",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "250466007": [
+    {
+      "forma": "u f c",
+      "reglas": [
+        "IP-ABBR-0430"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "250554003": [
+    {
+      "forma": "s a t",
+      "reglas": [
+        "SEM-0964"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "sto2",
+      "reglas": [
+        "SEM-0965"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "250570001": [
+    {
+      "forma": "e a b",
+      "reglas": [
+        "SEM-0297"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "250637003": [
+    {
+      "forma": "t g p",
+      "reglas": [
+        "SEM-1044"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "250641004": [
+    {
+      "forma": "t g o",
+      "reglas": [
+        "SEM-1043"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "251120003": [
+    {
+      "forma": "b i r i",
+      "reglas": [
+        "IP-ABBR-0565"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "251123001": [
+    {
+      "forma": "b c r d",
+      "reglas": [
+        "IP-ABBR-0618"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "251124007": [
+    {
+      "forma": "b i r d",
+      "reglas": [
+        "IP-ABBR-0622"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "251150006": [
+    {
+      "forma": "rs/r/",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "252470007": [
+    {
+      "forma": "c e c",
+      "reglas": [
+        "V11-INS-145#S3"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "252828005": [
+    {
+      "forma": "k m t",
+      "reglas": [
+        "V11-INS-513"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "252830007": [
+    {
+      "forma": "t o p o",
+      "reglas": [
+        "V11-INS-945"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "253528005": [
+    {
+      "forma": "d a v d",
+      "reglas": [
+        "IP-ABBR-0040"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "254632001": [
+    {
+      "forma": "s c l c",
+      "reglas": [
+        "IP-ABBR-0263"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "254637007": [
+    {
+      "forma": "n s c l c",
+      "reglas": [
+        "IP-ABBR-0516"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "254894004": [
+    {
+      "forma": "v a i n",
+      "reglas": [
+        "V11-INS-989"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "254901000": [
+    {
+      "forma": "p i n",
+      "reglas": [
+        "IP-ABBR-0025"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "255021005": [
+    {
+      "forma": "m m c",
+      "reglas": [
+        "V11-INS-589#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "265764009": [
+    {
+      "forma": "t r s",
+      "reglas": [
+        "IP-ABBR-0586"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t s r",
+      "reglas": [
+        "IP-ABBR-0585"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "26604007": [
+    {
+      "forma": "c b c",
+      "reglas": [
+        "IP-ABBR-0869"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "h m g",
+      "reglas": [
+        "SEM-0525"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "266108008": [
+    {
+      "forma": "e m p b",
+      "reglas": [
+        "IP-ABBR-0701"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "266257000": [
+    {
+      "forma": "a i t",
+      "reglas": [
+        "IP-ABBR-0013"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t i a",
+      "reglas": [
+        "IP-ABBR-0845"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "266569009": [
+    {
+      "forma": "h p b",
+      "reglas": [
+        "IP-ABBR-0165"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "266717002": [
+    {
+      "forma": "h r t",
+      "reglas": [
+        "IP-ABBR-0833"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t r h",
+      "reglas": [
+        "IP-ABBR-0058"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "267064002": [
+    {
+      "forma": "r u v",
+      "reglas": [
+        "IP-ABBR-0765"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "267718000": [
+    {
+      "forma": "d m a e",
+      "reglas": [
+        "IP-ABBR-0261"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "268970009": [
+    {
+      "forma": "s n c",
+      "reglas": [
+        "SEM-1002"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "26929004": [
+    {
+      "forma": "e a m",
+      "reglas": [
+        "IP-ABBR-0046"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "26958001": [
+    {
+      "forma": "l f t",
+      "reglas": [
+        "IP-ABBR-0918"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p f h",
+      "reglas": [
+        "IP-ABBR-0668"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "271062006": [
+    {
+      "forma": "g l u",
+      "reglas": [
+        "SEM-0432"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g l u c",
+      "reglas": [
+        "SEM-0433"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "27479000": [
+    {
+      "forma": "a z t",
+      "reglas": [
+        "IP-ABBR-0279"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "275227003": [
+    {
+      "forma": "c r m",
+      "reglas": [
+        "IP-ABBR-0243"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "27624003": [
+    {
+      "forma": "e c n t",
+      "reglas": [
+        "IP-ABBR-0790"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "276383008": [
+    {
+      "forma": "r h a",
+      "reglas": [
+        "SEM-0933"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "rha+",
+      "reglas": [
+        "SEM-0933"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "rha++",
+      "reglas": [
+        "SEM-0933"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "276536005": [
+    {
+      "forma": "s d r n",
+      "reglas": [
+        "IP-ABBR-0228"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "276610007": [
+    {
+      "forma": "b p n",
+      "reglas": [
+        "IP-ABBR-0187"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "277605001": [
+    {
+      "forma": "s l t",
+      "reglas": [
+        "V11-INS-873"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "27885002": [
+    {
+      "forma": "b a v c",
+      "reglas": [
+        "V11-INS-101"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "281036007": [
+    {
+      "forma": "c t r o l",
+      "reglas": [
+        "SEM-0214#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "281239006": [
+    {
+      "forma": "c r a",
+      "reglas": [
+        "IP-ABBR-0635"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "281255004": [
+    {
+      "forma": "o i d",
+      "reglas": [
+        "IP-ABBR-0042"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s b o",
+      "reglas": [
+        "IP-ABBR-0826"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "281789004": [
+    {
+      "forma": "a t b",
+      "reglas": [
+        "SEM-0076"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "285636001": [
+    {
+      "forma": "c i n",
+      "reglas": [
+        "IP-ABBR-0236"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "289259007": [
+    {
+      "forma": "p n p e e",
+      "reglas": [
+        "SEM-0803"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "289437007": [
+    {
+      "forma": "f c f",
+      "reglas": [
+        "IP-ABBR-0104"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "28944009": [
+    {
+      "forma": "c m v",
+      "reglas": [
+        "IP-ABBR-0207"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "289701001": [
+    {
+      "forma": "du neg",
+      "reglas": [
+        "OLX2-P400-049#S1"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "du-",
+      "reglas": [
+        "OLX2-P400-049#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "289887006": [
+    {
+      "forma": "f u m",
+      "reglas": [
+        "SEM-0417"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "29303009": [
+    {
+      "forma": "e c g",
+      "reglas": [
+        "SEM-0299"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e k g",
+      "reglas": [
+        "IP-ABBR-0875"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "29453004": [
+    {
+      "forma": "y s t",
+      "reglas": [
+        "V11-INS-1033"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "30088009": [
+    {
+      "forma": "h m c",
+      "reglas": [
+        "IP-ABBR-0507"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "hcx",
+      "reglas": [],
+      "vista": "canonico"
+    },
+    {
+      "forma": "hcx2",
+      "reglas": [],
+      "vista": "canonico"
+    },
+    {
+      "forma": "hmcx1",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "301132007": [
+    {
+      "forma": "rscsrs",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "301272007": [
+    {
+      "forma": "b e a b",
+      "reglas": [
+        "SEM-0095"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "301273002": [
+    {
+      "forma": "r r a",
+      "reglas": [
+        "IP-ABBR-0512"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "302497006": [
+    {
+      "forma": "h m d",
+      "reglas": [
+        "IP-ABBR-0049"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "304253006": [
+    {
+      "forma": "d n r",
+      "reglas": [
+        "IP-ABBR-0834"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "o n r",
+      "reglas": [
+        "IP-ABBR-0615"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "304494000": [
+    {
+      "forma": "t p r",
+      "reglas": [
+        "IP-ABBR-0939"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "304631003": [
+    {
+      "forma": "c e f",
+      "reglas": [
+        "SEM-0146"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "308116003": [
+    {
+      "forma": "anti hta",
+      "reglas": [
+        "OLX2-P400-061#S1"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "anti-hta",
+      "reglas": [
+        "OLX2-P400-061#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "31003009": [
+    {
+      "forma": "f s h",
+      "reglas": [
+        "IP-ABBR-0083"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "312471006": [
+    {
+      "forma": "b i c",
+      "reglas": [
+        "SEM-0097"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "312912001": [
+    {
+      "forma": "e m d",
+      "reglas": [
+        "IP-ABBR-0248"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "313274005": [
+    {
+      "forma": "v s n f",
+      "reglas": [
+        "IP-ABBR-0711"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "313441007": [
+    {
+      "forma": "t s h",
+      "reglas": [
+        "SEM-1066"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "31709000": [
+    {
+      "forma": "a n c a",
+      "reglas": [
+        "IP-ABBR-0223"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "31722008": [
+    {
+      "forma": "t d p",
+      "reglas": [
+        "IP-ABBR-0761"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "32265006": [
+    {
+      "forma": "p i v",
+      "reglas": [
+        "V11-INS-712"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "325238000": [
+    {
+      "forma": "g l i c a",
+      "reglas": [
+        "SEM-0431"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "3352000": [
+    {
+      "forma": "p t h",
+      "reglas": [
+        "IP-ABBR-0054"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "33747003": [
+    {
+      "forma": "g l i c",
+      "reglas": [
+        "V11-HC-033"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "34431008": [
+    {
+      "forma": "k t r",
+      "reglas": [
+        "V11-INS-517"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "34608000": [
+    {
+      "forma": "g p t",
+      "reglas": [
+        "SEM-0437"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "tgp",
+      "reglas": [
+        "SEM-0437"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "346447007": [
+    {
+      "forma": "f f p",
+      "reglas": [
+        "IP-ABBR-0362"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "349854005": [
+    {
+      "forma": "i s r s",
+      "reglas": [
+        "IP-ABBR-0172"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s s r i",
+      "reglas": [
+        "IP-ABBR-0858"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "35455006": [
+    {
+      "forma": "n t a",
+      "reglas": [
+        "IP-ABBR-0079"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "35650009": [
+    {
+      "forma": "p f t",
+      "reglas": [
+        "IP-ABBR-0925"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "359788000": [
+    {
+      "forma": "a n a",
+      "reglas": [
+        "IP-ABBR-0481"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "36171008": [
+    {
+      "forma": "g m n",
+      "reglas": [
+        "IP-ABBR-0098"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "365415001": [
+    {
+      "forma": "q r s",
+      "reglas": [
+        "SEM-0887"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "365764008": [
+    {
+      "forma": "e u c",
+      "reglas": [
+        "IP-ABBR-0364"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "365982000": [
+    {
+      "forma": "t b q",
+      "reglas": [
+        "SEM-1031"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "tabaq",
+      "reglas": [
+        "SEM-1031"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "366087001": [
+    {
+      "forma": "m o e",
+      "reglas": [
+        "SEM-0686"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "370365005": [
+    {
+      "forma": "s v i",
+      "reglas": [
+        "V11-HC-094"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "370477004": [
+    {
+      "forma": "r o a",
+      "reglas": [
+        "IP-ABBR-0484"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "370992007": [
+    {
+      "forma": "d l p",
+      "reglas": [
+        "SEM-0282"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "371067004": [
+    {
+      "forma": "s h p",
+      "reglas": [
+        "V11-INS-865"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "37254006": [
+    {
+      "forma": "m c h c",
+      "reglas": [
+        "IP-ABBR-0872"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "37372002": [
+    {
+      "forma": "h d a",
+      "reglas": [
+        "IP-ABBR-0707"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "37731000119108": [
+    {
+      "forma": "h m u",
+      "reglas": [
+        "V11-INS-449"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "37760005": [
+    {
+      "forma": "h a i",
+      "reglas": [
+        "IP-ABBR-0245"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "38341003": [
+    {
+      "forma": "h t a",
+      "reglas": [
+        "SEM-0527"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "385093006": [
+    {
+      "forma": "n a c",
+      "reglas": [
+        "IP-ABBR-0674"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "n c p",
+      "reglas": [
+        "IP-ABBR-0675"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "385342005": [
+    {
+      "forma": "d m o",
+      "reglas": [
+        "IP-ABBR-0713"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "385757000": [
+    {
+      "forma": "a v p",
+      "reglas": [
+        "SEM-0083"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "386667005": [
+    {
+      "forma": "moe",
+      "reglas": [
+        "IP-ABBR-0810"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p i r",
+      "reglas": [
+        "R4-1993"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "387672006": [
+    {
+      "forma": "c t g",
+      "reglas": [
+        "IP-ABBR-0070"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "387922007": [
+    {
+      "forma": "m e n",
+      "reglas": [
+        "IP-ABBR-0354"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "390965009": [
+    {
+      "forma": "r s v",
+      "reglas": [
+        "IP-ABBR-0891"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "392003006": [
+    {
+      "forma": "c o l p o",
+      "reglas": [
+        "IP-ABBR-0131"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "3926003": [
+    {
+      "forma": "l a c t",
+      "reglas": [
+        "SEM-0579"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "394659003": [
+    {
+      "forma": "s c a",
+      "reglas": [
+        "IP-ABBR-0097"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "396487001": [
+    {
+      "forma": "b g c",
+      "reglas": [
+        "IP-ABBR-0251"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "b s g c",
+      "reglas": [
+        "IP-ABBR-0252"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "397587005": [
+    {
+      "forma": "r a s t",
+      "reglas": [
+        "IP-ABBR-0548"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "397757002": [
+    {
+      "forma": "h l a",
+      "reglas": [
+        "IP-ABBR-0267"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "397798009": [
+    {
+      "forma": "c p k",
+      "reglas": [
+        "SEM-0200"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "398786001": [
+    {
+      "forma": "a m s",
+      "reglas": [
+        "SEM-0048"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "399208008": [
+    {
+      "forma": "r x t x",
+      "reglas": [
+        "IP-ABBR-0580"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "399933001": [
+    {
+      "forma": "v i n",
+      "reglas": [
+        "IP-ABBR-0076"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "400047006": [
+    {
+      "forma": "e v p",
+      "reglas": [
+        "IP-ABBR-0122"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p v d",
+      "reglas": [
+        "IP-ABBR-0843"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "401303003": [
+    {
+      "forma": "s t e m i",
+      "reglas": [
+        "IP-ABBR-0532"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "401314000": [
+    {
+      "forma": "n s t e m i",
+      "reglas": [
+        "IP-ABBR-0521"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "401531000221109": [
+    {
+      "forma": "e p i",
+      "reglas": [
+        "IP-ABBR-0783#S2"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t f g",
+      "reglas": [
+        "IP-ABBR-0176"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40226000": [
+    {
+      "forma": "d e t",
+      "reglas": [
+        "V11-H-015"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40468003": [
+    {
+      "forma": "h a v",
+      "reglas": [
+        "IP-ABBR-0322"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40541001": [
+    {
+      "forma": "e a p",
+      "reglas": [
+        "IP-ABBR-0044"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40617009": [
+    {
+      "forma": "a v m",
+      "reglas": [
+        "V11-INS-094"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "r a b",
+      "reglas": [
+        "IP-ABBR-0745"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "406506008": [
+    {
+      "forma": "a d h d",
+      "reglas": [
+        "IP-ABBR-0889"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t a d h",
+      "reglas": [
+        "IP-ABBR-0253"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t d a h",
+      "reglas": [
+        "IP-ABBR-0517"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40743001": [
+    {
+      "forma": "a c e",
+      "reglas": [
+        "IP-ABBR-0150"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e c a",
+      "reglas": [
+        "IP-ABBR-0151"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40939009": [
+    {
+      "forma": "ca 19 - 9",
+      "reglas": [
+        "OLX2-P400-063#S1"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "ca 19-9",
+      "reglas": [
+        "OLX2-P400-063#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "40956001": [
+    {
+      "forma": "s g b",
+      "reglas": [
+        "IP-ABBR-0768"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "410191000": [
+    {
+      "forma": "t a x",
+      "reglas": [
+        "SEM-1028"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "410429000": [
+    {
+      "forma": "p c r",
+      "reglas": [
+        "SEM-0783#S3"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "412126005": [
+    {
+      "forma": "h c g",
+      "reglas": [
+        "IP-ABBR-0222#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "412219004": [
+    {
+      "forma": "n p h",
+      "reglas": [
+        "SEM-0727"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "413153004": [
+    {
+      "forma": "m d p a",
+      "reglas": [
+        "IP-ABBR-0670"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "41339005": [
+    {
+      "forma": "a c t p",
+      "reglas": [
+        "IP-ABBR-0575"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p t c a",
+      "reglas": [
+        "IP-ABBR-0900"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "413433006": [
+    {
+      "forma": "c t r o l",
+      "reglas": [
+        "SEM-0214#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "414111007": [
+    {
+      "forma": "e i a",
+      "reglas": [
+        "IP-ABBR-0617"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "414341000": [
+    {
+      "forma": "a c g",
+      "reglas": [
+        "V11-INS-032"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "414545008": [
+    {
+      "forma": "i h d",
+      "reglas": [
+        "IP-ABBR-0862"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "414581006": [
+    {
+      "forma": "r f l",
+      "reglas": [
+        "V11-INS-797#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "414667000": [
+    {
+      "forma": "m m c",
+      "reglas": [
+        "V11-INS-589#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "415070008": [
+    {
+      "forma": "a t c",
+      "reglas": [
+        "V11-INS-084#S3"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "415125002": [
+    {
+      "forma": "p c p",
+      "reglas": [
+        "IP-ABBR-0860"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "415295002": [
+    {
+      "forma": "m c r",
+      "reglas": [
+        "V11-INS-574"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "41549009": [
+    {
+      "forma": "i e c a",
+      "reglas": [
+        "IP-ABBR-0089"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "416234007": [
+    {
+      "forma": "t a a a",
+      "reglas": [
+        "IP-ABBR-0505"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t a r g a",
+      "reglas": [
+        "IP-ABBR-0009"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "41679006": [
+    {
+      "forma": "t o r c h",
+      "reglas": [
+        "IP-ABBR-0645"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "416838001": [
+    {
+      "forma": "e s r",
+      "reglas": [
+        "IP-ABBR-0388"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v s e",
+      "reglas": [
+        "IP-ABBR-0598"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v s g",
+      "reglas": [
+        "SEM-1112"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "418268006": [
+    {
+      "forma": "b c g",
+      "reglas": [
+        "IP-ABBR-0733"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "419045004": [
+    {
+      "forma": "l o c",
+      "reglas": [
+        "IP-ABBR-0954"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p d c",
+      "reglas": [
+        "IP-ABBR-0752"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "41960005": [
+    {
+      "forma": "i g e",
+      "reglas": [
+        "IP-ABBR-0030"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "420225005": [
+    {
+      "forma": "u c g",
+      "reglas": [
+        "IP-ABBR-0663"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "420422005": [
+    {
+      "forma": "c a d",
+      "reglas": [
+        "SEM-0119#S1"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "d k a",
+      "reglas": [
+        "IP-ABBR-0828"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42082003": [
+    {
+      "forma": "v a n c o",
+      "reglas": [
+        "SEM-1095"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42101009": [
+    {
+      "forma": "q p p",
+      "reglas": [
+        "V11-INS-774"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42343007": [
+    {
+      "forma": "c h f",
+      "reglas": [
+        "IP-ABBR-0825"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i c c",
+      "reglas": [
+        "IP-ABBR-0017"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "424106006": [
+    {
+      "forma": "s i t a",
+      "reglas": [
+        "SEM-0997"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "425196008": [
+    {
+      "forma": "p i c c",
+      "reglas": [
+        "IP-ABBR-0616"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42525009": [
+    {
+      "forma": "t t p",
+      "reglas": [
+        "IP-ABBR-0569"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t t p a",
+      "reglas": [
+        "IP-ABBR-0510"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42550007": [
+    {
+      "forma": "c v u",
+      "reglas": [
+        "IP-ABBR-0221"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "42803009": [
+    {
+      "forma": "e m g",
+      "reglas": [
+        "IP-ABBR-0841"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "428268007": [
+    {
+      "forma": "h e d",
+      "reglas": [
+        "V11-INS-437"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "428311008": [
+    {
+      "forma": "m n i",
+      "reglas": [
+        "IP-ABBR-0806"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "n i v",
+      "reglas": [
+        "IP-ABBR-0092"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v n i",
+      "reglas": [
+        "IP-ABBR-0093"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "429098002": [
+    {
+      "forma": "e t e v",
+      "reglas": [
+        "IP-ABBR-0485"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t e v",
+      "reglas": [
+        "IP-ABBR-0024"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "429271009": [
+    {
+      "forma": "n a v",
+      "reglas": [
+        "IP-ABBR-0706"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v a p",
+      "reglas": [
+        "IP-ABBR-0929"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "431231008": [
+    {
+      "forma": "r s a",
+      "reglas": [
+        "V11-INS-824"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "431267001": [
+    {
+      "forma": "a c l s",
+      "reglas": [
+        "IP-ABBR-0582"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s v c a",
+      "reglas": [
+        "IP-ABBR-0583"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "433234005": [
+    {
+      "forma": "h b p",
+      "reglas": [
+        "IP-ABBR-0351"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "433236007": [
+    {
+      "forma": "e t t",
+      "reglas": [
+        "SEM-0361"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t t e",
+      "reglas": [
+        "IP-ABBR-0060"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "4386001": [
+    {
+      "forma": "b c e",
+      "reglas": [
+        "V11-HC-011"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "c b o",
+      "reglas": [
+        "V13-DIR-0004"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "439351007": [
+    {
+      "forma": "e s p e c",
+      "reglas": [
+        "V11-INS-327"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "44054006": [
+    {
+      "forma": "d m n i d",
+      "reglas": [
+        "IP-ABBR-0714"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "dmt2",
+      "reglas": [
+        "SEM-0228"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "440685005": [
+    {
+      "forma": "i n r",
+      "reglas": [
+        "SEM-0551"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "r i n",
+      "reglas": [
+        "SEM-0938"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "441689006": [
+    {
+      "forma": "h b g",
+      "reglas": [
+        "IP-ABBR-0282"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "44383000": [
+    {
+      "forma": "ic/",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "444658006": [
+    {
+      "forma": "t v n s",
+      "reglas": [
+        "V11-INS-957"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "446184003": [
+    {
+      "forma": "e v a",
+      "reglas": [
+        "IP-ABBR-0255"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "446682003": [
+    {
+      "forma": "p a n d a s",
+      "reglas": [
+        "IP-ABBR-0504"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "446765009": [
+    {
+      "forma": "i d b",
+      "reglas": [
+        "IP-ABBR-0232"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "450918007": [
+    {
+      "forma": "r f l",
+      "reglas": [
+        "V11-INS-797#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "45460008": [
+    {
+      "forma": "t i u",
+      "reglas": [
+        "V11-INS-935"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "45896001": [
+    {
+      "forma": "a s t",
+      "reglas": [
+        "SEM-0072"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g o t",
+      "reglas": [
+        "SEM-0436"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "tgo",
+      "reglas": [
+        "SEM-0436"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "46177005": [
+    {
+      "forma": "e r c t",
+      "reglas": [
+        "IP-ABBR-0626"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e s r d",
+      "reglas": [
+        "IP-ABBR-0880"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i r c t",
+      "reglas": [
+        "IP-ABBR-0543"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "463091000221103": [
+    {
+      "forma": "a n o r o",
+      "reglas": [
+        "SEM-0055"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "47020004": [
+    {
+      "forma": "d v p",
+      "reglas": [
+        "IP-ABBR-0148"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "47079000": [
+    {
+      "forma": "ecom",
+      "reglas": [
+        "V11-INS-285"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "47295007": [
+    {
+      "forma": "e p m",
+      "reglas": [
+        "V11-INS-315"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "47505003": [
+    {
+      "forma": "p t s d",
+      "reglas": [
+        "IP-ABBR-0876"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t e p t",
+      "reglas": [
+        "IP-ABBR-0266"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t p e t",
+      "reglas": [
+        "IP-ABBR-0202"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "47545007": [
+    {
+      "forma": "c p a p",
+      "reglas": [
+        "IP-ABBR-0614"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "4781000221109": [
+    {
+      "forma": "o e a s",
+      "reglas": [
+        "SEM-0734"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "48194001": [
+    {
+      "forma": "h i e",
+      "reglas": [
+        "IP-ABBR-0545"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "48723006": [
+    {
+      "forma": "s d t",
+      "reglas": [
+        "IP-ABBR-0561"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "49401003": [
+    {
+      "forma": "b a m",
+      "reglas": [
+        "IP-ABBR-0666"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "49601007": [
+    {
+      "forma": "e c v",
+      "reglas": [
+        "IP-ABBR-0374"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "49823009": [
+    {
+      "forma": "o i n",
+      "reglas": [
+        "V11-INS-657"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "50417007": [
+    {
+      "forma": "l r t i",
+      "reglas": [
+        "IP-ABBR-0347"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "50711007": [
+    {
+      "forma": "v h c",
+      "reglas": [
+        "IP-ABBR-0062"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "5113004": [
+    {
+      "forma": "t4",
+      "reglas": [
+        "IP-ABBR-0562"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "51178009": [
+    {
+      "forma": "s i d s",
+      "reglas": [
+        "IP-ABBR-0850"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s m s l",
+      "reglas": [
+        "IP-ABBR-0149"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "5262007": [
+    {
+      "forma": "a m e",
+      "reglas": [
+        "IP-ABBR-0171"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "52637005": [
+    {
+      "forma": "f i v",
+      "reglas": [
+        "IP-ABBR-0557"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i v f",
+      "reglas": [
+        "IP-ABBR-0915"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "52702003": [
+    {
+      "forma": "s f c",
+      "reglas": [
+        "IP-ABBR-0188"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "52734007": [
+    {
+      "forma": "a t c",
+      "reglas": [
+        "V11-INS-084#S2"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "r t c",
+      "reglas": [
+        "V11-INS-829"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "52889002": [
+    {
+      "forma": "c e c",
+      "reglas": [
+        "V11-INS-145#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "53304009": [
+    {
+      "forma": "p t x",
+      "reglas": [
+        "V11-INS-758"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "536681000221102": [
+    {
+      "forma": "c u d",
+      "reglas": [
+        "IP-ABBR-0672"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "536791000221108": [
+    {
+      "forma": "b a a r",
+      "reglas": [
+        "SEM-0085"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "b s c",
+      "reglas": [
+        "R4-1938"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "537051000221101": [
+    {
+      "forma": "p p d",
+      "reglas": [
+        "SEM-0810"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "53741008": [
+    {
+      "forma": "c a d",
+      "reglas": [
+        "SEM-0119#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "54150009": [
+    {
+      "forma": "i v a s",
+      "reglas": [
+        "IP-ABBR-0265"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "u r i",
+      "reglas": [
+        "IP-ABBR-0881"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "54956002": [
+    {
+      "forma": "g s t",
+      "reglas": [
+        "V11-INS-416"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55235003": [
+    {
+      "forma": "p c r",
+      "reglas": [
+        "SEM-0783#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "552901000221103": [
+    {
+      "forma": "a c t",
+      "reglas": [
+        "IP-ABBR-0327#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "553001000221108": [
+    {
+      "forma": "b x c",
+      "reglas": [
+        "V11-INS-125"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55442000": [
+    {
+      "forma": "d p n",
+      "reglas": [
+        "IP-ABBR-0142"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p n d",
+      "reglas": [
+        "IP-ABBR-0849"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55464009": [
+    {
+      "forma": "s l e",
+      "reglas": [
+        "IP-ABBR-0835"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55468007": [
+    {
+      "forma": "b m c",
+      "reglas": [
+        "SEM-0101#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55634009": [
+    {
+      "forma": "h h i",
+      "reglas": [
+        "V11-INS-443"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55735004": [
+    {
+      "forma": "v r s",
+      "reglas": [
+        "IP-ABBR-0526"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v s r",
+      "reglas": [
+        "IP-ABBR-0527"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "55827005": [
+    {
+      "forma": "h v i",
+      "reglas": [
+        "IP-ABBR-0051"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l v h",
+      "reglas": [
+        "IP-ABBR-0864"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "5591009": [
+    {
+      "forma": "h h d",
+      "reglas": [
+        "V11-INS-442"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "56265001": [
+    {
+      "forma": "c h d",
+      "reglas": [
+        "IP-ABBR-0371"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "56675007": [
+    {
+      "forma": "i c a",
+      "reglas": [
+        "IP-ABBR-0061"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "56717001": [
+    {
+      "forma": "t b c",
+      "reglas": [
+        "SEM-1029"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "57054005": [
+    {
+      "forma": "a m i",
+      "reglas": [
+        "IP-ABBR-0156"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i a m",
+      "reglas": [
+        "IP-ABBR-0016"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "57406009": [
+    {
+      "forma": "s t c",
+      "reglas": [
+        "V11-INS-893"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "57891003": [
+    {
+      "forma": "r n t",
+      "reglas": [
+        "IP-ABBR-0189"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "58703003": [
+    {
+      "forma": "d p p",
+      "reglas": [
+        "IP-ABBR-0199"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "59282003": [
+    {
+      "forma": "t e p",
+      "reglas": [
+        "IP-ABBR-0019"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "60267001": [
+    {
+      "forma": "c e a",
+      "reglas": [
+        "IP-ABBR-0164"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "609022008": [
+    {
+      "forma": "e p f",
+      "reglas": [
+        "IP-ABBR-0332#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "609565001": [
+    {
+      "forma": "d n p",
+      "reglas": [
+        "IP-ABBR-0204"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "61746007": [
+    {
+      "forma": "c s v",
+      "reglas": [
+        "SEM-0212"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "6180003": [
+    {
+      "forma": "b c r i",
+      "reglas": [
+        "IP-ABBR-0570"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "61928009": [
+    {
+      "forma": "p l a q",
+      "reglas": [
+        "SEM-0799"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p l q",
+      "reglas": [
+        "SEM-0801"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p q t",
+      "reglas": [
+        "SEM-0811"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "61966007": [
+    {
+      "forma": "a d h",
+      "reglas": [
+        "IP-ABBR-0066"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "62014003": [
+    {
+      "forma": "r a m",
+      "reglas": [
+        "IP-ABBR-0665"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "62479008": [
+    {
+      "forma": "s i d a",
+      "reglas": [
+        "IP-ABBR-0528"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "62894000": [
+    {
+      "forma": "e c o g",
+      "reglas": [
+        "V11-INS-283"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "63302006": [
+    {
+      "forma": "p c n",
+      "reglas": [
+        "IP-ABBR-0074"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p n c",
+      "reglas": [
+        "IP-ABBR-0075"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "63476009": [
+    {
+      "forma": "a p e",
+      "reglas": [
+        "IP-ABBR-0140"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "p s a",
+      "reglas": [
+        "SEM-0875"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "63593006": [
+    {
+      "forma": "e s v",
+      "reglas": [
+        "IP-ABBR-0399"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "6374002": [
+    {
+      "forma": "bcrd/",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "6456007": [
+    {
+      "forma": "s v t",
+      "reglas": [
+        "IP-ABBR-0827"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t s v",
+      "reglas": [
+        "IP-ABBR-0045"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "65200003": [
+    {
+      "forma": "i u c d",
+      "reglas": [
+        "IP-ABBR-0352"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "65275009": [
+    {
+      "forma": "c c a",
+      "reglas": [
+        "IP-ABBR-0064"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "65323003": [
+    {
+      "forma": "p m r",
+      "reglas": [
+        "IP-ABBR-0169"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "66071002": [
+    {
+      "forma": "hep b",
+      "reglas": [],
+      "vista": "canonico"
+    },
+    {
+      "forma": "v h b",
+      "reglas": [
+        "IP-ABBR-0056"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "66999008": [
+    {
+      "forma": "h p t",
+      "reglas": [
+        "IP-ABBR-0270"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "67166004": [
+    {
+      "forma": "c a b g",
+      "reglas": [
+        "IP-ABBR-0870"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "67241009": [
+    {
+      "forma": "p d f",
+      "reglas": [
+        "IP-ABBR-0229"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "67569000": [
+    {
+      "forma": "d b p",
+      "reglas": [
+        "IP-ABBR-0492"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "67782005": [
+    {
+      "forma": "a r d s",
+      "reglas": [
+        "IP-ABBR-0892"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s d r a",
+      "reglas": [
+        "IP-ABBR-0529"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "67900009": [
+    {
+      "forma": "h c g",
+      "reglas": [
+        "IP-ABBR-0222#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "68566005": [
+    {
+      "forma": "i t u",
+      "reglas": [
+        "IP-ABBR-0015"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i v u",
+      "reglas": [
+        "IP-ABBR-0612"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "69776003": [
+    {
+      "forma": "g e a",
+      "reglas": [
+        "IP-ABBR-0039"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "699028006": [
+    {
+      "forma": "p n e t",
+      "reglas": [
+        "IP-ABBR-0197"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "700250006": [
+    {
+      "forma": "f p i",
+      "reglas": [
+        "IP-ABBR-0073"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "70142008": [
+    {
+      "forma": "c i a",
+      "reglas": [
+        "SEM-0152"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "702445005": [
+    {
+      "forma": "a r s a c s",
+      "reglas": [
+        "IP-ABBR-0250"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "70536003": [
+    {
+      "forma": "txr",
+      "reglas": [
+        "V11-INS-962"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "70901006": [
+    {
+      "forma": "c r e a t",
+      "reglas": [
+        "SEM-0204"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "c r e a t i",
+      "reglas": [
+        "SEM-0205"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "709044004": [
+    {
+      "forma": "e r c",
+      "reglas": [
+        "IP-ABBR-0108"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "i r c",
+      "reglas": [
+        "IP-ABBR-0018"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "k d i g o",
+      "reglas": [
+        "IP-ABBR-0791"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "709082007": [
+    {
+      "forma": "d s e k",
+      "reglas": [
+        "V11-INS-262"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "70995007": [
+    {
+      "forma": "h t p",
+      "reglas": [
+        "IP-ABBR-0109"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "h t t p",
+      "reglas": [
+        "V11-INS-466"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "712470002": [
+    {
+      "forma": "c p r e",
+      "reglas": [
+        "IP-ABBR-0037"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e r c p",
+      "reglas": [
+        "IP-ABBR-0907"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "713443004": [
+    {
+      "forma": "n s a i d",
+      "reglas": [
+        "IP-ABBR-0868"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "71770007": [
+    {
+      "forma": "m a o i",
+      "reglas": [
+        "IP-ABBR-0300"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "71819008": [
+    {
+      "forma": "a c t",
+      "reglas": [
+        "IP-ABBR-0327#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "719218000": [
+    {
+      "forma": "c o p",
+      "reglas": [
+        "IP-ABBR-0350"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "72196001": [
+    {
+      "forma": "r h y",
+      "reglas": [
+        "V11-INS-800"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "723189000": [
+    {
+      "forma": "a r f",
+      "reglas": [
+        "IP-ABBR-0832"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "72352009": [
+    {
+      "forma": "b a v",
+      "reglas": [
+        "SEM-0090#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "72900001": [
+    {
+      "forma": "f a p",
+      "reglas": [
+        "IP-ABBR-0256"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "73211009": [
+    {
+      "forma": "d b t",
+      "reglas": [
+        "SEM-0227"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "d m i d",
+      "reglas": [
+        "IP-ABBR-0680"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "73632009": [
+    {
+      "forma": "c t l",
+      "reglas": [
+        "V11-INS-193"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "73761001": [
+    {
+      "forma": "v c c",
+      "reglas": [
+        "IP-ABBR-0021"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "74390002": [
+    {
+      "forma": "w p w",
+      "reglas": [
+        "IP-ABBR-0237"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "74765001": [
+    {
+      "forma": "l i n f",
+      "reglas": [
+        "R4-1960"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "7520000": [
+    {
+      "forma": "f o d",
+      "reglas": [
+        "IP-ABBR-0095"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "f u b",
+      "reglas": [
+        "IP-ABBR-0216"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "f u o",
+      "reglas": [
+        "IP-ABBR-0838"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "7550008": [
+    {
+      "forma": "sdrt",
+      "reglas": [
+        "V11-H-048"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "75672003": [
+    {
+      "forma": "v p m",
+      "reglas": [
+        "V11-H-059"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "75971007": [
+    {
+      "forma": "n v c",
+      "reglas": [
+        "IP-ABBR-0493"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "76009000": [
+    {
+      "forma": "e d a",
+      "reglas": [
+        "IP-ABBR-0737"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e g d",
+      "reglas": [
+        "IP-ABBR-0082"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v e d a",
+      "reglas": [
+        "IP-ABBR-0020"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "762998009": [
+    {
+      "forma": "n y h a",
+      "reglas": [
+        "IP-ABBR-0689"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "765172009": [
+    {
+      "forma": "d o p",
+      "reglas": [
+        "IP-ABBR-0335"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "767002": [
+    {
+      "forma": "b c o s",
+      "reglas": [
+        "SEM-0092"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l e u c",
+      "reglas": [
+        "SEM-0590"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l e u c o s",
+      "reglas": [
+        "SEM-0593"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "luco",
+      "reglas": [
+        "V154-Q77-018A"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "767562003": [
+    {
+      "forma": "i r s n",
+      "reglas": [
+        "IP-ABBR-0603"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s n r i",
+      "reglas": [
+        "IP-ABBR-0604"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "76949005": [
+    {
+      "forma": "g o n i o",
+      "reglas": [
+        "V11-INS-412"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "77020008": [
+    {
+      "forma": "p c d",
+      "reglas": [
+        "V11-HC-075"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "77047003": [
+    {
+      "forma": "mv conservado",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "77068002": [
+    {
+      "forma": "c o l",
+      "reglas": [
+        "SEM-0166"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "77182004": [
+    {
+      "forma": "g n m b",
+      "reglas": [
+        "V11-INS-409"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "774097001": [
+    {
+      "forma": "i a h",
+      "reglas": [
+        "IP-ABBR-0029"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "77477000": [
+    {
+      "forma": "t a c",
+      "reglas": [
+        "SEM-1020"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "778377008": [
+    {
+      "forma": "a a s",
+      "reglas": [
+        "SEM-0004"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "ass",
+      "reglas": [
+        "SEM-0004"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "7786006": [
+    {
+      "forma": "v d r l",
+      "reglas": [
+        "SEM-1097"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "vdrl nr",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "782672006": [
+    {
+      "forma": "t g e",
+      "reglas": [
+        "IP-ABBR-0491"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "78275009": [
+    {
+      "forma": "s a o s",
+      "reglas": [
+        "IP-ABBR-0173"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "789660001": [
+    {
+      "forma": "s u h a",
+      "reglas": [
+        "V11-INS-899"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "789709006": [
+    {
+      "forma": "n p t",
+      "reglas": [
+        "IP-ABBR-0520"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t p n",
+      "reglas": [
+        "IP-ABBR-0890"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "79607001": [
+    {
+      "forma": "f h c",
+      "reglas": [
+        "V11-INS-364"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "79688008": [
+    {
+      "forma": "o f a",
+      "reglas": [
+        "IP-ABBR-0535"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "o v r",
+      "reglas": [
+        "IP-ABBR-0487"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "8098009": [
+    {
+      "forma": "e t s",
+      "reglas": [
+        "IP-ABBR-0542"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s t d",
+      "reglas": [
+        "IP-ABBR-0896"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "s t i",
+      "reglas": [
+        "IP-ABBR-0908"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "82271004": [
+    {
+      "forma": "t c e",
+      "reglas": [
+        "IP-ABBR-0186"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "t e c",
+      "reglas": [
+        "IP-ABBR-0762"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "82918005": [
+    {
+      "forma": "p e t",
+      "reglas": [
+        "IP-ABBR-0096"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "836380007": [
+    {
+      "forma": "h i b",
+      "reglas": [
+        "IP-ABBR-0325#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "83729008": [
+    {
+      "forma": "vit d",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "84114007": [
+    {
+      "forma": "c c f",
+      "reglas": [
+        "IP-ABBR-0353"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "84812008": [
+    {
+      "forma": "h e p",
+      "reglas": [
+        "IP-ABBR-0286"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "h n f",
+      "reglas": [
+        "IP-ABBR-0595"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "8517006": [
+    {
+      "forma": "ex-tbq",
+      "reglas": [
+        "OLX2-P400-031#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "85548006": [
+    {
+      "forma": "e p f",
+      "reglas": [
+        "IP-ABBR-0332#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "85765000": [
+    {
+      "forma": "f b c",
+      "reglas": [
+        "V11-INS-348"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "85898001": [
+    {
+      "forma": "m c p",
+      "reglas": [
+        "IP-ABBR-0078"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "86044005": [
+    {
+      "forma": "a l s",
+      "reglas": [
+        "IP-ABBR-0853"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "e l a",
+      "reglas": [
+        "IP-ABBR-0163"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "86228006": [
+    {
+      "forma": "ac urico",
+      "reglas": [],
+      "vista": "canonico"
+    }
+  ],
+  "86406008": [
+    {
+      "forma": "v i h",
+      "reglas": [
+        "IP-ABBR-0069"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "87233003": [
+    {
+      "forma": "h b p m",
+      "reglas": [
+        "IP-ABBR-0112"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "87763006": [
+    {
+      "forma": "h d b",
+      "reglas": [
+        "IP-ABBR-0166"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "88594005": [
+    {
+      "forma": "h s v",
+      "reglas": [
+        "IP-ABBR-0494"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "v h s",
+      "reglas": [
+        "IP-ABBR-0495"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "88810008": [
+    {
+      "forma": "a l p",
+      "reglas": [
+        "IP-ABBR-0323"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "f a l",
+      "reglas": [
+        "SEM-0387"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "89666000": [
+    {
+      "forma": "r c p",
+      "reglas": [
+        "IP-ABBR-0119"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "90199006": [
+    {
+      "forma": "r t u p",
+      "reglas": [
+        "IP-ABBR-0513"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "91308007": [
+    {
+      "forma": "a b g",
+      "reglas": [
+        "IP-ABBR-0943"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "g s a",
+      "reglas": [
+        "IP-ABBR-0759"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "91428005": [
+    {
+      "forma": "h i b",
+      "reglas": [
+        "IP-ABBR-0325#S1"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "91857003": [
+    {
+      "forma": "a l l",
+      "reglas": [
+        "IP-ABBR-0215"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l a l",
+      "reglas": [
+        "IP-ABBR-0209"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l f a",
+      "reglas": [
+        "IP-ABBR-0212"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l l a",
+      "reglas": [
+        "IP-ABBR-0210"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "91861009": [
+    {
+      "forma": "a m l",
+      "reglas": [
+        "IP-ABBR-0031"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l m a",
+      "reglas": [
+        "IP-ABBR-0048"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "92814006": [
+    {
+      "forma": "c l l",
+      "reglas": [
+        "IP-ABBR-0257"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "92818009": [
+    {
+      "forma": "c m l",
+      "reglas": [
+        "IP-ABBR-0033"
+      ],
+      "vista": "ejecutable"
+    },
+    {
+      "forma": "l m c",
+      "reglas": [
+        "IP-ABBR-0094"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "95217000": [
+    {
+      "forma": "p s f",
+      "reglas": [
+        "V11-INS-742"
+      ],
+      "vista": "ejecutable"
+    }
+  ],
+  "9718006": [
+    {
+      "forma": "p c r",
+      "reglas": [
+        "SEM-0783#S2"
+      ],
+      "vista": "ejecutable"
+    }
+  ]
+}

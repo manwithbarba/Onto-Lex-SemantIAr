@@ -1,21 +1,5 @@
-# Onto-Lex · Versión 1.9 — Grafo de Conocimiento SNOMED CT Argentina
+# Grafos completos — Onto-Lex 2.0.0 (uso local, no redistribuir)
 
-Este subdirectorio reúne las exportaciones estructuradas del grafo heterogéneo de **Onto-Lex v1.9** (Proyecto SemantIAr) vinculado a **SNOMED CT Edición Argentina (`20260520`)**, sin fragmentos clínicos de pacientes.
-
-## Composición verificada
-
-| Elemento | Conteo |
-|---|---:|
-| Especialidades clínicas (`specialty`) | **14** |
-| Familias sintácticas (`family`) | **6** |
-| Entradas léxicas (`lexical_entry`) | **2.554** |
-| Conceptos activos SNOMED CT `20260520` (`snomed_concept`) | **1.423** |
-| Ancestros puente (`snomed_ancestor`, ≥ 3 hijos) | **94** |
-| Aristas jerárquicas `snomed_is_a` | **594** (205 directas + 389 hacia ancestros) |
-| Total nodos / aristas | **4.091 / 7.590** |
-
-## Archivos
-
-- `semantiar_grafo_conocimiento.json`: formato nativo JSON con nodos, aristas y layout orbital determinista (`seed=42`).
-- `semantiar_ontolex_grafo.graphml`: XML GraphML compatible con Gephi, yEd y NetworkX.
-- `semantiar_ontolex_cytoscape.json`: formato estándar `elements.nodes` / `elements.edges` para Cytoscape.
+- `semantiar_ontolex_v2_0_grafo.json`: `3666` nodos, `1663` aristas (`212` enlaces `snomed_is_a` verificados en SNOMED CT Argentina `20260520`).
+- `semantiar_ontolex_v2_0_grafo.graphml`: XML GraphML con los 11 atributos de nodo preservados (sin pérdida frente a JSON) y metadato de edición.
+- `semantiar_ontolex_v2_0_cytoscape.json`: formato Cytoscape.

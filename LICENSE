@@ -1,19 +1,30 @@
-Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+Licencia y condiciones de uso — Onto-Lex 2.0.0 (SemantIAr)
 
-Onto-Lex · Versión 1.9 — Proyecto SemantIAr
-Copyright (c) 2026 Julián Sánchez Viamonte — Proyecto SemantIAr
-Universidad Nacional de La Plata (UNLP)
+Onto-Lex 2.0.0 — Léxico clínico rioplatense organizado por significado y vinculado con SNOMED CT Argentina (SemantIAr)
+Copyright (c) 2026 Autores acreditados en CITATION.cff / .zenodo.json — Proyecto SemantIAr
+(32 creadores confirmados el 24 de diciembre de 2026; continuidad de Onto-Lex 1.9, 10.5281/zenodo.25538829)
 
-Los criterios editoriales, expansiones léxicas rioplatenses, pistas contextuales,
-modelos OntoLex-Lemon / SHACL / FHIR / RF2, exportaciones de grafo, documentación
-y portal web estático se distribuyen bajo la licencia Creative Commons Atribución 4.0
-Internacional (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/deed.es
+1. APORTE ORIGINAL DE SEMANTIAR (CC BY-NC 4.0):
+La licencia Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0,
+https://creativecommons.org/licenses/by-nc/4.0/) aplica exclusivamente al material
+original creado por SemantIAr: formas breves rioplatenses, variantes ortográficas,
+expansiones propias, pistas contextuales, reglas de desambiguación, esquemas,
+código, documentación y portal web. Permite compartir y adaptar con fines no
+comerciales citando a los 32 autores; todo uso comercial requiere autorización
+previa y por escrito de los titulares.
 
-AVISO DE PROPIEDAD INTELECTUAL SOBRE SNOMED CT®:
-SNOMED® y SNOMED CT® son marcas registradas de SNOMED International
-(International Health Terminology Standards Development Organisation — IHTSDO).
-Este recurso referencia identificadores y términos preferidos de SNOMED CT®
-Edición Argentina (20260520) únicamente con fines de interoperabilidad terminológica,
-docencia e investigación científica reproducible. Su uso fuera de dicho alcance está
-sujeto a la licencia vigente de SNOMED International o del Centro Nacional de Referencia
-(Ministerio de Salud de la Nación — República Argentina).
+2. CONTENIDO REFERENCIADO DE SNOMED CT® EDICIÓN ARGENTINA (20260520):
+SNOMED® y SNOMED CT® son marcas registradas de SNOMED International (IHTSDO).
+La Edición Argentina (20260520, módulo 11000221109) es mantenida por el Centro
+Nacional de Terminología en Salud (Ministerio de Salud de la Nación, Argentina).
+Los 1.451 identificadores principales, 233 códigos alternativos activos, términos
+preferidos oficiales en español, etiquetas semánticas y 212 relaciones jerárquicas
+snomed_is_a se incorporan exclusivamente con fines docentes y de investigación
+científica no comercial bajo la versión argentina, y NO quedan sublicenciados
+bajo CC BY-NC 4.0. Su utilización permanece sujeta a las condiciones vigentes de
+SNOMED International y del Centro Nacional de Referencia de Argentina.
+
+3. DEPÓSITO SIN CONTENIDO DE TERCEROS EN ZENODO:
+El archivo depositado en Zenodo (DOI 10.5281/zenodo.25605162) contiene únicamente
+el aporte original de SemantIAr bajo CC BY-NC 4.0 junto con el script de
+reconstrucción local (scripts/reconstruir_local_snomed_ar.py).

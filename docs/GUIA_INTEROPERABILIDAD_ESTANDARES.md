@@ -1,66 +1,37 @@
-# Guía de interoperabilidad y consumo programático — Onto-Lex v1.9
+# Guía de uso e interoperabilidad — Onto-Lex 2.0.0 (con SNOMED CT® Argentina 20260520)
 
-Todos los artefactos del paquete utilizan codificación **UTF-8**, formato determinista y referencias oficiales a **SNOMED CT® Edición Argentina (`20260520`)**.
+Todos los archivos usan UTF-8 y saltos de línea LF. Las comprobaciones locales no sustituyen un validador oficial externo de HL7 FHIR R4 ni un servidor terminológico. El contenido SNOMED CT® Argentina (`20260520`) se incluye únicamente con fines docentes y de investigación científica no comercial.
 
-## 1. Consumo en Python (CSV / JSON y validación con JSON Schema)
-
+## 1. Validación JSON Schema (Draft 2020-12)
 ```python
-import json
-import jsonschema
+import json, jsonschema
 from pathlib import Path
 
-dicc = json.loads(Path("semantiar_ontolex_v1_9_diccionario.json").read_text(encoding="utf-8"))
-schema = json.loads(Path("schemas/semantiar_ontolex_v1_9.schema.json").read_text(encoding="utf-8"))
+dicc = json.loads(Path("semantiar_ontolex_v2_0_diccionario.json").read_text(encoding="utf-8"))
+schema = json.loads(Path("schemas/semantiar_ontolex_v2_0.schema.json").read_text(encoding="utf-8"))
 jsonschema.validate(instance=dicc, schema=schema)
-
-print(dicc["resource_title"], "-> entradas:", len(dicc["entries"]), "sentidos:", dicc["counts"]["total_senses"])
+print("Fichas válidas:", len(dicc["concepts"]))
 ```
 
-## 2. Validación RDF / W3C OntoLex-Lemon + SKOS-XL + SHACL
-
+## 2. Validación RDF OntoLex-Lemon / LIME + SHACL estricto
 ```python
-import rdflib
-import pyshacl
+import pyshacl, rdflib
 
-g = rdflib.Graph().parse("ontolex/semantiar_ontolex_ar_v1_9.ttl", format="turtle")
-shapes = rdflib.Graph().parse("ontolex/shapes_v1_9.shacl.ttl", format="turtle")
-conforms, _, report_text = pyshacl.validate(g, shacl_graph=shapes, inference="none")
-assert conforms, report_text
+g = rdflib.Graph().parse("ontolex/semantiar_ontolex_ar_v2_0_enriquecido.ttl", format="turtle")
+sh = rdflib.Graph().parse("ontolex/perfil_v2_0_estricto.shacl.ttl", format="turtle")
+conforms, _, report = pyshacl.validate(g, shacl_graph=sh, inference="none")
+assert conforms, report
 print("Tripletas verificadas:", len(g))
 ```
 
-### Consulta SPARQL de ejemplo (formas breves polisémicas emitibles)
+## 3. HL7 FHIR R4 (experimental)
+- `fhir/fhir_codesystem_semantiar_ar_v2_0.json`: `CodeSystem` (`status: "draft"`, `experimental: true`, `caseSensitive: true`, `2.215` conceptos indexados por `stable_id`).
+- `fhir/fhir_valueset_fichas_codificadas_v2_0.json`: `ValueSet` con las `1.451` fichas codificadas.
+- `fhir/fhir_conceptmap_snomed_ar_v2_0.json`: `ConceptMap` hacia `http://snomed.info/sct` (`targetVersion: http://snomed.info/sct/11000221109/version/20260520`, `equivalence: "relatedto"`, `1.128` emitibles en 3 ramas + `323` fuera de alcance).
+- `fhir/fhir_codesystem_designation_use_v2_0.json`: `CodeSystem` auxiliar de usos de designación.
 
-```sparql
-PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
-PREFIX semantiar: <https://w3id.org/semantiar/ontolex-ar#>
+## 4. Propuestas preparatorias de sinónimos
+- `propuestas_sinonimos/semantiar_propuestas_sinonimos_snomed_ar_v2_0.tsv`: `1.016` filas cotejadas contra SNOMED CT® Argentina `20260520`. **No es un archivo RF2 importable.** Separa en archivos dedicados las `16` coincidencias exactas en español (`sinonimos_existentes_en_snomed_ar_20260520.tsv`) y las `1.000` propuestas nuevas o solo en inglés (`propuestas_descripciones_nuevas_snomed_ar_v2_0.tsv`).
 
-SELECT ?forma (COUNT(DISTINCT ?sense) AS ?n_sentidos)
-WHERE {
-  ?entry a ontolex:LexicalEntry ;
-         ontolex:canonicalForm/ontolex:writtenRep ?forma ;
-         ontolex:sense ?sense .
-  ?sense semantiar:isEmittable true .
-}
-GROUP BY ?forma
-HAVING (COUNT(DISTINCT ?sense) >= 2)
-ORDER BY DESC(?n_sentidos) ?forma
-```
-
-## 3. Recursos HL7 FHIR R4
-
-- `fhir/fhir_codesystem_semantiar_ar.json`: `CodeSystem` con las `2.554` entradas léxicas, expansiones canónicas, variantes y patrones ortográficos (`clinical_ar_v1` y `ES2018`).
-- `fhir/fhir_conceptmap_snomed_ar.json`: `ConceptMap` separado en dos grupos explícitos mediante la extensión `mapping-scope`:
-  1. `emitible_3j`: `1.528` mapeos emitibles hacia conceptos activos de las 3 ramas clínicas de SNOMED CT Argentina `20260520`.
-  2. `fuera_de_alcance_3j_no_emitible`: `360` mapeos documentados hacia conceptos activos de otras ramas (no emitibles).
-
-## 4. Candidato SNOMED CT RF2 (`es-AR`)
-
-- `rf2/rf2_candidate_language_refset_ar.tsv` reúne `1.039` filas correspondientes exclusivamente a formas breves unívocas (`direct`, 1 sentido activo emitible, sin requerimiento de contexto y con respaldo de decisión trazable).
-- Las primeras 7 columnas siguen la estructura estándar de Language Refset RF2 (`id`, `effectiveTime`, `active`, `moduleId`, `refsetId`, `referencedComponentId`, `acceptabilityId`); las columnas adicionales proveen trazabilidad editorial y de validación.
-
-## 5. Análisis de grafos (`graph/`)
-
-- **Gephi / yEd / NetworkX:** importar `graph/semantiar_ontolex_grafo.graphml`.
-- **Cytoscape:** importar `graph/semantiar_ontolex_cytoscape.json`.
-- **Procesamiento nativo:** leer `graph/semantiar_grafo_conocimiento.json`.
+## 5. Grafos
+- `graph/semantiar_ontolex_v2_0_grafo.json`, `graph/semantiar_ontolex_v2_0_grafo.graphml` (todos los atributos preservados) y `graph/semantiar_ontolex_v2_0_cytoscape.json`: `3.666` nodos (`2.215` fichas canónicas + `1.451` conceptos SNOMED CT), `1.663` aristas (`1.451` `denotes_snomed` + `212` `snomed_is_a`).
